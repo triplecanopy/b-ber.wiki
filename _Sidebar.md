@@ -1,4 +1,4 @@
-* [Introduction](Home.md)
+[Introduction](Home.md)
 
 ## Getting Started
 
