@@ -1,5 +1,3 @@
-## Welcome
-
 * [Introduction](Home.md)
 
 ## Getting Started
