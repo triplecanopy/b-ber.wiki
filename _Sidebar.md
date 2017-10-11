@@ -14,8 +14,8 @@
 * [Adding a Cover Image](adding-a-cover-image.md)
 
 ## Publishing Your Project
-
-* [Publish](publishing-your-project/publish.md)
+* [Formats](formats.md)
+* [Publish](publish.md)
 
 ## TK 
 
