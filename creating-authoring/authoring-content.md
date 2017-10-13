@@ -15,7 +15,7 @@ Text goes here.
 
 ```
 
-These directives can be extended with titles, classes, and JS. The full list of directives can be found [here](http://link.com). The full explanation of their structure can be found here.
+These directives can be extended with titles, classes, and javascript. The full list of directives can be found [here](http://link.com). The full explanation of their structure can be found here.
 
 ### Container Directives
 
@@ -43,41 +43,9 @@ Some text goes here
 </section>
 ```
 
-Container directives can also be nested. Here is an example of the `subchapter` directive:
+### Media Directives
 
-#### Input
-```md
-::: chapter:chapter-one
-
-# Chapter One
-
-Outer element
-
-::: subchapter:chapter-one-one
-
-## Subchapter One
-
-Inner element
-
-::: exit:chapter-one-one
-
-::: exit:chapter-one
-```
-
-#### Output
-
-```html
-<section id="_chapter-one" epub:type="bodymatter chapter" class="bodymatter chapter">
-  <h1>Chapter One</h1>
-  <p>Outer element</p>
-  <section id="_chapter-one-one" epub:type="bodymatter chapter" class="bodymatter chapter">
-    <h1>Subchapter One</h1>
-    <p>Inner element</p>
-  </section>
-</section>
-```
-
-### Image Directives
+`b-ber` offers support for including images, videos, and audios. There are a number of options to chose from, but the default system uses a thumbnails that link to a figures section at the back of the `bodymatter` contents. These links and order are automatically generated. The reason we developed this system is to maintain design integrity throughout a project so avoid clipped images and strange formatting that can be introduced when a user modifies viewing preferences. 
 
 #### Figures
 
@@ -93,9 +61,10 @@ TK
 
 - Video
 - Audio
+- Logo TK Link
 
 ### Miscellaneous Directives
 
 - Pullquotes TK Link
 - Dialogue TK Link
-- Logo TK Link
+

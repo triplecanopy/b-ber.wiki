@@ -1,5 +1,3 @@
-::: chapter:themes
-
 # `b-ber` Themes
 
 `b-ber` comes packaged with two themes, `b-ber-theme-serif` and `b-ber-theme-sans`.  A user can activate a theme on the command line using the `bber theme` command.  
@@ -198,8 +196,5 @@ src: _project
 dist: project
 themes_directory: ../my-themes
 ```
-
-::: exit:themes
-
 
   

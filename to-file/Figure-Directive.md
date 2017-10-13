@@ -1,52 +1,52 @@
-::: chapter:figure-directive
+# Figure Directives
 
-# `figure` Directive
+## `figure` Directive
 
-**Note**: The `figure` directive will create new XHTML pages for each of the figures encountered in the Markdown, and add these new pages to the `<type>.yml` files automatically during build.
+The `figure` directive will create new XHTML pages for each of the figures encountered in the Markdown, and add these new pages to the `<type>.yml` files automatically during build.
 
-### Without Caption
+## Without Caption
 
-#### Input
+### Input
 ```
-::: image:foo source:foo.jpg alt:"My Image" classes:"foo bar baz"
+::: figure:figure-ID source:figure.jpg alt:"My Image"
 ```
 
-### With Caption
+## With Caption
 
-#### Input
+### Input
 ```
-::: image:foo source:foo.jpg alt:"My Image" classes:"foo bar baz"
-:: _foo bar_
+::: figure:figure-ID source:figure.jpg alt:"My Image"
+:: Figure Caption
 ::
 ```
 
-#### Output (Inline)
+### Output (Inline)
 ```html
-<div class="foo bar baz landscape figure-sm">
-  <figure id="ref_foo">
-    <a href="loi-1001.xhtml#_foo">
-      <img src="../images/foo.jpg" alt="My Image" />
+<div class="landscape figure-sm">
+  <figure id="figure-ID">
+    <a href="loi-1001.xhtml#_figure-ID">
+      <img src="../images/figure.jpg" alt="My Image" />
     </a>
   </figure>
 </div>
 ```
 
-#### Output (Figures Page)
+### Output (Figures Page)
 ```html
 <div class="figure-lg">
-  <figure id="_foo">
+  <figure id="figure-ID">
     <div class="img-wrap">
-      <a href="001_chapter-one_figures.xhtml#ref_foo">
-        <img class="landscape" alt="My Image" src="../images/foo.jpg" style="max-width: 100%;"/>
+      <a href="001_chapter-one_figures.xhtml#ref_figure-ID">
+        <img class="landscape" alt="My Image" src="../images/figure.jpg" style="max-width: 100%;"/>
       </a>
       <div class="figcaption" style="max-width: 100%;">
-        <p class="small"><em>foo bar</em></p>
+        <p class="small"><em>Figure Caption</em></p>
       </div>
     </div>
   </figure>
 </div>
 ```
 
+## `inline-figure` Directive
 
-
-::: exit:figure-directive
+TK

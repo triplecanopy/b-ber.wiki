@@ -6,7 +6,7 @@ If **b-ber** has been installed globally, you can begin your new project anywher
 $ bber create --name="my-project"
 ```
 
-## Whats Generated on Create
+## What's Generated on Create
 
 `b-ber` will create a "my-project" directory with some basic assets:
 

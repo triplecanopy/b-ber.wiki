@@ -1,16 +1,14 @@
-::: chapter:adding-images
-
 # Adding Images
 
-Images must be added to the `_book/_images` directory, and referenced in the Markdown files using CommonMark syntax.
+If you don't wish to use the `figure` or `figure-inline` directive, you can use the default Markdown syntax. Images must be added to the `_book/_images` directory.
 
-#### Input
+## Input
 
 ```md
 ![My Image](../images/my-image.jpg)
 ```
 
-#### Output
+## Output
 
 ```html
 <p>
@@ -18,4 +16,3 @@ Images must be added to the `_book/_images` directory, and referenced in the Mar
 </p>
 ```
 
-::: exit:adding-images

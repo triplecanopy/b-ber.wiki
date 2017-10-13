@@ -1,5 +1,3 @@
-::: chapter:themes-b-ber-serif
-
 # `b-ber` Themes (Serif)
 
 The user can modify any of the settings in `_project/b-ber-theme-serif/_settings.scss`, and additional styling should take place in the `_project/b-ber-theme-serif/_overrides.scss` file.
@@ -236,5 +234,3 @@ section {
 #### Parameters
 
 Same as CSS padding/margin declarations (`top`, `right`, `bottom`, `left`), with an extra number as the last parameter for the font-size base to do the calculations against.
-
-::: exit:themes-b-ber-serif

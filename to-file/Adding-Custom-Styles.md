@@ -1,7 +1,3 @@
-
-::: chapter:adding-custom-styles
-
-
 # Adding Custom Styles
 
 Custom styles can be added by overriding the current theme defaults.
@@ -13,6 +9,13 @@ When `b-ber` builds the stylesheet, it guarantees that the CSS will be compiled 
  - (theme styles)
  - `styles-overrides.scss`
 
+### variable-overrides.scss
+
+TK description of this file.
+
+### styles-overrides.scss
+
+TK description of this file.
 
 ## Customizing Styles for Specific Builds
 
@@ -58,5 +61,3 @@ SCSS partials can also be conditionally `@import`ed
   @import 'custom-web-styles';
 }
 ```
-
-::: exit:adding-custom-styles

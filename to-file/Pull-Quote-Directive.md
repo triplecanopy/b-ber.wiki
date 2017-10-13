@@ -1,22 +1,23 @@
-::: chapter:pull-quote-directive
-
 # `pull-quote` Directive
 
-#### Input
+TK description of pull-quote directive.
+
+## Input
 ```
-::: pull-quote:foo citation:"Billy Corgan"
+::: pull-quote:ID citation:"Billy Corgan"
 
 The world is a vampire.
 
-::: exit:foo
+::: exit:ID
 ```
 
-#### Output
+## Output
+
+TK shouldn't there be an ID?
+
 ```html
 <section class="pull-quote">
   <p>The world is a vampire.</p> <!-- This text is italicized using the `default` theme -->
   <cite>&#8212;&#160;Billy Corgan</cite>
 </section>
 ```
-
-::: exit:pull-quote-directive

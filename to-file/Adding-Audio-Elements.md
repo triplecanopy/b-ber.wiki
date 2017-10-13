@@ -3,7 +3,7 @@
 
 # Audio Elements
 
-Videos can be added to a project using either the `audio` or `audio-inline` directives.  Audio files can be hosted either locally or remotely.
+Audio files can be added to a project using either the `audio` or `audio-inline` directives. Audio files can be hosted either locally or remotely.
 
 ## Overview
 
@@ -49,9 +49,7 @@ The `audio` directive also supports all of the same attributes as the HTML5 Audi
 * `src`
 * `volume`
 
-**Note**
-
-Using the `src` attribute will conflict with `b-ber`'s file management. Do not use that attribute.
+**Note**: Using the `src` attribute will conflict with `b-ber`'s file management. Do not use that attribute.
 
 ## Markdown Extensions
 
@@ -116,10 +114,8 @@ Add the `audio` directive to the Markdown with the audio file's URL as the `sour
 
 **Note**: iBooks does *not* require .m4a files when the audio is hosted remotely.
 
-::: exit:audio-elements
-
 
 ## Notes on Formatting Files
 
-* For best results, poster images should be sized for a 16:9 aspect ratio (approx. 888 &times; 500 pixels)
-* For web-only projects, it's necessary to include, at minimum, both the `ogg` and `mp3` file formats
+- For best results, poster images should be sized for a 16:9 aspect ratio (approx. 888 &times; 500 pixels)
+- For web-only projects, it's necessary to include, at minimum, both the `ogg` and `mp3` file formats

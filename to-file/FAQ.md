@@ -1,7 +1,6 @@
-
-::: chapter:faq
-
 # FAQ
+
+TK this could be fleshed out a lot. 
 
 ## The cover isn't showing up in iBooks
 
@@ -21,5 +20,3 @@ If that checks out, make sure that the entry for the cover image in `_book/metad
   value: My-Great-Cover.jpg # good
 ```
 
-
-::: exit:faq

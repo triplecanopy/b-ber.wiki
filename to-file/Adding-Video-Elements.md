@@ -1,13 +1,8 @@
-
-::: chapter:video-elements
-
-# Video Elements
-
-Videos can be added to a project using either the `video` or `video-inline` directives.  Video files can be hosted either locally or remotely.
+# Videos
 
 ## Overview
 
-The behaviour of the `video` and `video-inline` directives mimics that of the `audio` and `audio-inline` directives.
+Videos can be added to a project using either the `video` or `video-inline` directives.  Video files can be hosted either locally or remotely.
 
 ## Directive Syntax
 
@@ -119,9 +114,6 @@ Add the `video` directive to the Markdown with the video's URL as the `source` a
 ```
 
 **Note**: iBooks does *not* require .m4v files when videos are hosted remotely.
-
-::: exit:video-elements
-
 
 ## Notes on Formatting Files
 

@@ -1,6 +1,3 @@
-
-::: chapter:build-errors
-
 # Common Build Errors
 
 ## Epub
@@ -49,5 +46,3 @@ Python function terminated unexpectedly: Spine is empty
 __Resolution__:
 
 Check that all the files aren't just listed under `nonLinear` in the `epub.yml`
-
-::: exit:build-errors

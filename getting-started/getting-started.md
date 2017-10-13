@@ -16,7 +16,8 @@ If you are using Linux, we’ll assume you have the proper environment setup for
 ### Dependencies
 
 ### Install `Node.js` and `yarn`
-Or skip to the section below if you already have them available.
+
+TK What about Calibre?
 
 #### OS X
 1. Download and install [Node.js](https://nodejs.org/en/download/)

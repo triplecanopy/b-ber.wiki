@@ -1,9 +1,8 @@
+# Custom JavaScript
 
-::: chapter:custom-js
+TK note about custom JS.
 
-## Custom JavaScript
-
-### Remove Links from Pop-ups in iBooks
+## Remove Links from Pop-ups in iBooks
 
 ```js
 if (document.documentElement.getAttribute('__ibooks_internal_theme')) {
@@ -14,7 +13,7 @@ if (document.documentElement.getAttribute('__ibooks_internal_theme')) {
 }
 ```
 
-### Normalize Link Behaviour on iBooks
+## Normalize Link Behaviour on iBooks
 
 ```js
 function clicked(e) {
@@ -28,4 +27,3 @@ for (var i = 0; i < links.length; i++) {
 }
 ```
 
-::: exit:custom-js

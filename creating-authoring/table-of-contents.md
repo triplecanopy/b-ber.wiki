@@ -12,7 +12,6 @@ The table of contents for each build type will be created with the information i
 
 When you add or remove Markdown files to your project, `b-ber` will automatically update the YAML files to keep everything in sync.
 
-
 ## Reading Order
 
 The reading order of the book will follow the order of the files listed in the YAML file.
@@ -98,7 +97,9 @@ Chapters can be infinitely nested ∞
 
 ## [EPUB] Creating Non-Linear Content
 
-Assign `linear: false` to the file name
+Assign `linear: false` to the file name. 
+
+**Note**: This does not remove the files from the project. It only hides them in the final output.
 
 ```yaml
 - chapter-1.xhtml

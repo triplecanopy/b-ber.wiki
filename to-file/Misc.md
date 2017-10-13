@@ -1,12 +1,8 @@
-
-::: chapter:misc
-
 # Misc.
 
 _**TK: this needs to be broken up into different sections, holding everything here for now though**_
 
 _**TK: core concepts are outlined here, go in-depth elsewhere**_
-
 
 ## What Directives Do
 
@@ -33,5 +29,3 @@ _**TK:**_
 
 ### YAML Frontmatter
 _**TK:**_
-
-::: exit:misc

@@ -1,6 +1,3 @@
-
-::: chapter:configuring-the-build
-
 # Configuring the Build
 
 The build configuration is set in the `config.yml` file in the project's root directory. Supported options are outlined in the table below.
@@ -48,6 +45,3 @@ The build configuration is set in the `config.yml` file in the project's root di
         </tr>
     </tbody>
 </table>
-
-
-::: exit:configuring-the-build

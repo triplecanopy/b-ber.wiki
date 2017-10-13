@@ -1,4 +1,6 @@
-## Add a Logo
+# Add a Logo
+
+TK description of logo directive
 
 **Input**
 ```
