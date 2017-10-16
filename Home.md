@@ -1,8 +1,8 @@
 # b-ber
 
-b-ber is an authoring environment application suite that generates an array of formats—ePubs, Mobis, PDFs, websites, and more—from canonical source documents written in markdown and custom syntax developed by Triple Canopy. 
+**b-ber** is an authoring environment application suite that generates an array of formats—ePubs, Mobis, PDFs, websites, and more—from canonical source documents written in markdown and custom syntax developed by Triple Canopy. 
 
-TK (concept, though this is probably too verbose) The dominant paradigm of desktop publishing since the 80s has been the WYSIWYG (what you see is what you get). This approach privileges the visual and suggests a shared design vocabulary, that TK. **b-ber** departs from this model to focus on a different paradigm: *what you type is what you mean*. Rather than using arbitrary design signifiers in word processing environments, we have developed a custom language (based on the [EPUB 3 Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/)) that describes intent that can be understood by a wide array of actors: writers, editors, designers, technologists, *and* machines. Working with a standards-compliant output reduces overhead in converting between formats and simplifies the process of tagging content with metadata, as well as improving a publication's searchability and its archivability.
+**b-ber** uses MarkdownIT extensions (based on the [EPUB 3 Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/)) that describe intent that can be understood by a wide array of actors: writers, editors, designers, technologists, *and* machines. Working with a standards-compliant output reduces overhead in converting between formats and simplifies the process of tagging content with metadata, as well as improving a publication's searchability and its archivability.
 
 **b-ber** can be run on a personal computer or on a server. This user manual was written for both beginners who would like to author projects, as well as developers who like to contribute to the project. In addition, the repository includes further documentation and the code is heavily commented.
 
@@ -10,15 +10,12 @@ To get started, click [here](http://getstarted.com).
 
 ## Summary of Features
 
-- Builds static websites, pdfs, epubs, and mobi files
-- Generated output follows the EPUB 3.0 spec
-- Creates and embeds rich metadata in JSON-LD
-- Creates metadata that conforms to the `webpub` spec (_**TK: more about this, links etc**_)
-- Creates and embeds cover images
+- Builds static websites, pdfs, epubs, and mobi files;
+- Generated output follows the EPUB 3.0 spec;
+- Creates and embeds rich metadata in JSON-LD;
+- Creates metadata that conforms to the `webpub` spec (_**TK: more about this, links etc**_);
+- It is easy to override styles or build your own themes;
 - Can be used as a utility library by accessing its component modules
-- Includes solid, customizeable base styles (its themeable!) (_**TK: refine this, necessary to mention here?**_)
-- Uses Markdown syntax extensions for fancy behaviour (_**TK: refine this, necessary to mention here?**_)
-- It's hackable! (_**TK: refine**_)
 - _**TK: mention how it's capable of being extended?**_
 
 ## Project Roadmap

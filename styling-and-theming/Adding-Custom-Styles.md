@@ -4,7 +4,7 @@ Custom styles can be added by overriding the current theme defaults.
 
 When running `bber create`, a `style-overrides.scss` and `variable-overrides.scss` are added to `_book/_stylesheets`. The currently selected theme can be overriden in by changing variables in the `variable-overrides.scss` file, and additional SCSS can be added to the `styles-overrides.scss` if creating complex layouts.
 
-When `b-ber` builds the stylesheet, it guarantees that the CSS will be compiled in the following order:
+When **b-ber** builds the stylesheet, it guarantees that the CSS will be compiled in the following order:
  - `variable-overrides.scss`
  - (theme styles)
  - `styles-overrides.scss`

@@ -1,6 +1,3 @@
-
-::: chapter:audio-elements
-
 # Audio Elements
 
 Audio files can be added to a project using either the `audio` or `audio-inline` directives. Audio files can be hosted either locally or remotely.
@@ -29,7 +26,7 @@ The `audio-inline` directive, when rendered into XHTML, will add the audio direc
 
 ## Supported Attributes
 
-The `b-ber` audio element must be declared with an `id` and `source` attribute. The file name in the `b-ber` `source` attribute must not have an extension.
+The **b-ber** audio element must be declared with an `id` and `source` attribute. The file name in the **b-ber** `source` attribute must not have an extension.
 
 ```
 ::: audio:my-id source:my-audio
@@ -90,7 +87,7 @@ Add the `audio` directive to the Markdown.
 
 **Note**: iBooks requires that the `controls` attribute is specifed, or users will be unable to play the audio.
 
-When building the the book, `b-ber` will add the sources that match the file name (without extension) that's defined in the `source` attribute.
+When building the the book, **b-ber** will add the sources that match the file name (without extension) that's defined in the `source` attribute.
 
 ```html
 <audio id="_my-unique-id" controls="controls">

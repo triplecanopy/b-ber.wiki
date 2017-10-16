@@ -2,7 +2,7 @@
 
 ## Figures
 
-In addition to the CommonMark Markdown syntax for adding image elements, `b-ber` uses a directive to include a Figures section.
+In addition to the CommonMark Markdown syntax for adding image elements, **b-ber** uses a directive to include a Figures section.
 
 #### Input
 
@@ -22,7 +22,7 @@ In addition to the CommonMark Markdown syntax for adding image elements, `b-ber`
 </div>
 ```
 
-Since `b-ber` found a `figure` directive, it will create a Figures.xhtml, and a separate figure-0000.xhtml page for the full-size image as well. Read more about using the `figure` directive here **_TK: link_**
+Since **b-ber** found a `figure` directive, it will create a Figures.xhtml, and a separate figure-0000.xhtml page for the full-size image as well. Read more about using the `figure` directive here **_TK: link_**
 
 ## Adding Images
 

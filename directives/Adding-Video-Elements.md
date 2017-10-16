@@ -24,7 +24,7 @@ The `video-inline` directive, when rendered into XHTML, will add the video direc
 
 ## Supported Attributes
 
-The `b-ber` video element must be declared with an `id` and `source` attribute. The file name in the `b-ber` `source` attribute must not have an extension.  The video should also include a `poster` attribute which points to an image in the `_project/_images` directory.
+The **b-ber** video element must be declared with an `id` and `source` attribute. The file name in the **b-ber** `source` attribute must not have an extension.  The video should also include a `poster` attribute which points to an image in the `_project/_images` directory.
 
 ```
 ::: video:my-id source:my-video poster:poster-image.jpg
@@ -90,7 +90,7 @@ Add the `video` directive to the Markdown.
 
 **Note**: iBooks requires that the `controls` attribute is specifed, or users will be unable to play the video.
 
-When building the the book, `b-ber` will add the sources that match the file name (without extension) that's defined in the `source` attribute.
+When building the the book, **b-ber** will add the sources that match the file name (without extension) that's defined in the `source` attribute.
 
 ```html
 <video id="_my-unique-id" controls="controls" poster="../images/poster-image.jpg">

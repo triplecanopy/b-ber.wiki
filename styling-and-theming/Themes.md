@@ -1,6 +1,6 @@
-# `b-ber` Themes
+# **b-ber** Themes
 
-`b-ber` comes packaged with two themes, `b-ber-theme-serif` and `b-ber-theme-sans`.  A user can activate a theme on the command line using the `bber theme` command.  
+**b-ber** comes packaged with two themes, `b-ber-theme-serif` and `b-ber-theme-sans`.  A user can activate a theme on the command line using the `bber theme` command.  
 
 When a theme is activated, it does three things:
 
@@ -8,11 +8,11 @@ When a theme is activated, it does three things:
 1. Copy over any assets in the theme directory (sprites, fonts, etc) to the appropritate top-level directory
 1. Create a `_settings.scss` and `_overrides.scss` in the `_project/_stylesheets/<theme-name>` directory
 
-If `_settings.scss` or `_overrides.scss` already exist in the `_project/_stylesheets/<theme-name>` directory, `b-ber` will not overwrite them.
+If `_settings.scss` or `_overrides.scss` already exist in the `_project/_stylesheets/<theme-name>` directory, **b-ber** will not overwrite them.
 
 ## Setting the Theme
 
-`b-ber` Comes with a `serif` and `sans-serif` theme.  Change them using the `theme` command on the CLI.
+**b-ber** Comes with a `serif` and `sans-serif` theme.  Change them using the `theme` command on the CLI.
 
 ```sh
 $ bber theme --list
@@ -48,7 +48,7 @@ Update the variables to customize the theme.
 
 ## Using the `_overrides.scss` File
 
-`b-ber` guarantees that the styles `_overrides.scss` will be the last entries to the bundled `application.css` that is injected into the XHTML.  Add any custom overrides here.
+**b-ber** guarantees that the styles `_overrides.scss` will be the last entries to the bundled `application.css` that is injected into the XHTML.  Add any custom overrides here.
 
 ## Developing Custom Themes
 
@@ -88,7 +88,7 @@ $white: #fff;
 
 ### 2. Add the Core Theme Styles 
 
-Create an entry-point SCSS file for the styles.  You can `import` other files or libraries as you like, and `b-ber` will pick these up during compilation.
+Create an entry-point SCSS file for the styles.  You can `import` other files or libraries as you like, and **b-ber** will pick these up during compilation.
 
 ```scss
 // application.scss
@@ -141,7 +141,7 @@ my-project
   ...
 ```
 
-### 5. Tell `b-ber` Where you're storing your themes
+### 5. Tell **b-ber** Where you're storing your themes
 
 Do this by adding a `themes_directory` entry to the main `config.yml` file:
 

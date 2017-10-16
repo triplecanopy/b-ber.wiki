@@ -1,4 +1,4 @@
-# `b-ber` Themes (Serif)
+# b-ber Themes (Serif)
 
 The user can modify any of the settings in `_project/b-ber-theme-serif/_settings.scss`, and additional styling should take place in the `_project/b-ber-theme-serif/_overrides.scss` file.
 

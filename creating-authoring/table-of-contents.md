@@ -1,6 +1,6 @@
 # Table of Contents
 
-`b-ber` makes a number of YAML files for you when starting a new project which refer to the different output formats:
+**b-ber** makes a number of YAML files for you when starting a new project which refer to the different output formats:
 
 - `_book/epub.yml`
 - `_book/mobi.yml`
@@ -10,7 +10,7 @@
 
 The table of contents for each build type will be created with the information in the corresponding YAML file. The separate YAML files allow for different book structures across different platforms.
 
-When you add or remove Markdown files to your project, `b-ber` will automatically update the YAML files to keep everything in sync.
+When you add or remove Markdown files to your project, **b-ber** will automatically update the YAML files to keep everything in sync.
 
 ## Reading Order
 

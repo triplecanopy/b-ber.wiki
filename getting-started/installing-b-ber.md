@@ -19,15 +19,15 @@ Commands are now available in the CLI using by invoking `npm`'s `start` script:
 $ yarn start --
 ```
 
-### Running `b-ber` in Development Using `npm link`
+### Running b-ber in Development Using `npm link`
 
-Ensure that you're in the `b-ber-create` repository to link to the `b-ber` CLI commands
+Ensure that you're in the `b-ber-create` repository to link to the **b-ber** CLI commands
 
 ```sh
 $ npm link
 ```
 
-`b-ber` commands are now available globally using `bber`
+**b-ber** commands are now available globally using `bber`
 
 ```sh
 $ pwd
@@ -55,11 +55,11 @@ $ yarn
 $ npm link
 ```
 
-### Running `b-ber` in Development Using a `bash` Alias
+### Running b-ber in Development Using a `bash` Alias
 
-Since `b-ber` requires all ES2015 to be transpiled before running, it's necessary to re-`npm link` every time an ES2015 file is changed. Therefore, creating simple `bash` alias to the `yarn start` command can speed up development.
+Since **b-ber** requires all ES2015 to be transpiled before running, it's necessary to re-`npm link` every time an ES2015 file is changed. Therefore, creating simple `bash` alias to the `yarn start` command can speed up development.
 
-The following aliases `_bber` to the `b-ber` repos `yarn start` command:
+The following aliases `_bber` to the **b-ber** repos `yarn start` command:
 
 ```sh
 $ pwd

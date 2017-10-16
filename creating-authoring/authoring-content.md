@@ -45,7 +45,7 @@ Some text goes here
 
 ### Media Directives
 
-`b-ber` offers support for including images, videos, and audios. There are a number of options to chose from, but the default system uses a thumbnails that link to a figures section at the back of the `bodymatter` contents. These links and order are automatically generated. The reason we developed this system is to maintain design integrity throughout a project so avoid clipped images and strange formatting that can be introduced when a user modifies viewing preferences. 
+**b-ber** offers support for including images, videos, and audios. There are a number of options to chose from, but the default system uses a thumbnails that link to a figures section at the back of the `bodymatter` contents. These links and order are automatically generated. The reason we developed this system is to maintain design integrity throughout a project so avoid clipped images and strange formatting that can be introduced when a user modifies viewing preferences. 
 
 #### Figures
 
