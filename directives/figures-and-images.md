@@ -2,31 +2,60 @@
 
 ## Figures
 
-In addition to the CommonMark Markdown syntax for adding image elements, **b-ber** uses a directive to include a Figures section.
+## `figure` Directive
 
-#### Input
+The `figure` directive will create new XHTML pages for each of the figures encountered in the Markdown, and add these new pages to the `<type>.yml` files automatically during build.
 
-```md
-::: figure:foo source:my-image.jpg
+## Without Caption
+
+### Input
+```
+::: figure:figure-ID source:figure.jpg alt:"My Image"
 ```
 
-#### Output
+## With Caption
 
+### Input
+```
+::: figure:figure-ID source:figure.jpg alt:"My Image"
+:: Figure Caption
+::
+```
+
+### Output (Inline)
 ```html
-<div class="portrait figure-sm">
-  <figure id="ref_foo">
-    <a href="figure-1001.xhtml#_foo">
-      <img src="../images/my-image.jpg" alt="my-image.jpg"/>
+<div class="landscape figure-sm">
+  <figure id="figure-ID">
+    <a href="loi-1001.xhtml#_figure-ID">
+      <img src="../images/figure.jpg" alt="My Image" />
     </a>
   </figure>
 </div>
 ```
 
-Since **b-ber** found a `figure` directive, it will create a Figures.xhtml, and a separate figure-0000.xhtml page for the full-size image as well. Read more about using the `figure` directive here **_TK: link_**
+### Output (Figures Page)
+```html
+<div class="figure-lg">
+  <figure id="figure-ID">
+    <div class="img-wrap">
+      <a href="001_chapter-one_figures.xhtml#ref_figure-ID">
+        <img class="landscape" alt="My Image" src="../images/figure.jpg" style="max-width: 100%;"/>
+      </a>
+      <div class="figcaption" style="max-width: 100%;">
+        <p class="small"><em>Figure Caption</em></p>
+      </div>
+    </div>
+  </figure>
+</div>
+```
 
-## Adding Images
+### `inline-figure` Directive
 
-If you don't wish to use the `figure` or `figure-inline` directive, you can use the default Markdown syntax. Images must be added to the `_book/_images` directory.
+TK
+
+### Including Images via Markdown
+
+If you don't wish to use the `figure` or `inline-figure` directive, you can use the default Markdown syntax. Images must be added to the `_book/_images` directory.
 
 ## Input
 

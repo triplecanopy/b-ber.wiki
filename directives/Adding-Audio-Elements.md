@@ -1,4 +1,4 @@
-# Audio Elements
+# Audio
 
 Audio files can be added to a project using either the `audio` or `audio-inline` directives. Audio files can be hosted either locally or remotely.
 

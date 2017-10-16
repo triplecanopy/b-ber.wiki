@@ -15,11 +15,11 @@ Text goes here.
 
 ```
 
-These directives can be extended with titles, classes, and javascript. The full list of directives can be found [here](http://link.com). The full explanation of their structure can be found here.
+These directives can be extended with titles, classes, and javascript. The full list of directives can be found [here](/triplecanopy/b-ber/wiki/all-directives).
 
 ### Container Directives
 
-The most common directive for authoring content is the container directives. A container directive wraps its content in an HTML `section` element.  This is useful for scoping CSS styles, and maintaining structural semantics throughout the document.  Container directives must always be closed with a corresponding `exit` directive.
+The most common directive for authoring content is the container directives. A container directive wraps its content in an HTML `section` element. This is useful for scoping CSS styles, and maintaining structural semantics throughout the document. Container directives must always be closed with a corresponding `exit` directive.
 
 Here is an example of the `chapter` directive:
 
@@ -45,26 +45,72 @@ Some text goes here
 
 ### Media Directives
 
-**b-ber** offers support for including images, videos, and audios. There are a number of options to chose from, but the default system uses a thumbnails that link to a figures section at the back of the `bodymatter` contents. These links and order are automatically generated. The reason we developed this system is to maintain design integrity throughout a project so avoid clipped images and strange formatting that can be introduced when a user modifies viewing preferences. 
+**b-ber** offers support for including images, videos, and audio. There are a number of options to chose from, but the default system uses a thumbnails that link to a figures section at the back of the `bodymatter` contents. These links and order are automatically generated. The reason we developed this system is to maintain design integrity throughout a project to avoid clipped images and strange formatting that can be introduced when a user modifies viewing preferences. 
 
 #### Figures
 
-TK
+The `figure` directive will create new XHTML pages for each of the figures encountered in the Markdown, and add these new pages to the `<type>.yml` files automatically during build.
+
+## Without Caption
+
+### Input
+```
+::: figure:figure-ID source:figure.jpg alt:"My Image"
+```
+
+## With Caption
+
+### Input
+```
+::: figure:figure-ID source:figure.jpg alt:"My Image"
+:: Figure Caption
+::
+```
+
+### Output (Inline)
+```html
+<div class="landscape figure-sm">
+  <figure id="figure-ID">
+    <a href="loi-1001.xhtml#_figure-ID">
+      <img src="../images/figure.jpg" alt="My Image" />
+    </a>
+  </figure>
+</div>
+```
+
+### Output (Figures Page)
+```html
+<div class="figure-lg">
+  <figure id="figure-ID">
+    <div class="img-wrap">
+      <a href="001_chapter-one_figures.xhtml#ref_figure-ID">
+        <img class="landscape" alt="My Image" src="../images/figure.jpg" style="max-width: 100%;"/>
+      </a>
+      <div class="figcaption" style="max-width: 100%;">
+        <p class="small"><em>Figure Caption</em></p>
+      </div>
+    </div>
+  </figure>
+</div>
+```
+
 
 #### Figures (Inline)
 
 TK
 
-#### Default Markdown
-
 #### Other Media
 
-- Video
-- Audio
-- Logo TK Link
+ * [Video](/triplecanopy/b-ber/wiki/Adding-Video-Elements)
+ * [Audio](/triplecanopy/b-ber/wiki/Adding-Audio-Elements)
+ * [Publisher Logo Directive](/triplecanopy/b-ber/wiki/Logo-Directive)
 
 ### Miscellaneous Directives
 
-- Pullquotes TK Link
-- Dialogue TK Link
+ * [Pull-Quotes](/triplecanopy/b-ber/wiki/Pull-Quote-Directive)
+ * Dialogue TK Link
+
+#### Full Directive Examples & List
+* All directives project repo TK Link
+* [All directives](/triplecanopy/b-ber/wiki/all-directives)
 

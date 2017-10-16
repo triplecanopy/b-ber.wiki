@@ -13,6 +13,4 @@ If there is no cover image specified, one will be generated automatically. To ad
   value: my-new-cover.jpg
 ```
 
-## Formatting Guidelines
-
-TK link to image formatting guidelines...
+See [here](/triplecanopy/b-ber/wiki/Image-Formatting-Guidelines) for cover image formatting guidelines.

@@ -54,5 +54,3 @@ This is a[^1] sentence
 6. Clicking on a **reference** in a mobi file, or an epub file using iBooks, will open a small modal window with the **footnote**.
 7. "notes.xhtml" should **not** appear in the TOC.
 
-<!-- bug -->
-

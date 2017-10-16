@@ -49,4 +49,4 @@ The `figure` directive will create new XHTML pages for each of the figures encou
 
 ## `inline-figure` Directive
 
-TK
+TK  

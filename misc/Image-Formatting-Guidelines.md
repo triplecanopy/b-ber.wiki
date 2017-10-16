@@ -21,3 +21,7 @@ e.g.,
 sample_book-chapter-1-1.jpg
 sample_book-chapter-1-1.jpg
 ```
+
+## Cover Image
+
+TK

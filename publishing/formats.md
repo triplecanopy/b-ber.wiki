@@ -1,7 +1,7 @@
 # Formats
 
 ## EPUB 3.0
-TK description
+A valid [EPUB 3.0](http://idpf.org/epub/30) file.
 
 ## Mobi
 TK description
@@ -15,5 +15,5 @@ TK description
 ## WEB
 TK description
 
-## IDML
+## IDML or TK
 TK description
