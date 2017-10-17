@@ -10,6 +10,13 @@ TK This should be the readme and we can have the sidebar TOC here/quick links.
 
 To get started, click [here](http://getstarted.com).
 
+To see demo projects produced with b-ber that include all of the functionality described in this wiki, click any of the formats below:
+
+- EPUB 3.0
+- Mobi
+- PDF TK
+- Web
+
 ## Summary of Features
 
 - Builds static websites, pdfs, epubs, and mobi files;
