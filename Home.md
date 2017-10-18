@@ -16,6 +16,7 @@ To see demo projects produced with b-ber that include all of the functionality d
 - Mobi
 - PDF TK
 - Web
+- IDML
 
 ## Summary of Features
 
