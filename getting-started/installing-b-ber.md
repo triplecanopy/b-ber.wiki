@@ -2,89 +2,85 @@
 
 ## Basic
 
-TK NPM install
+### With `npm`
+
+```console
+$ npm i -g b-ber
+```
+
+### With `yarn`
+
+```console
+$ yarn global b-ber
+```
 
 ## For Development
 
-Clone the repository and install dependencies:
+The `b-ber` repository is a monorepo that is managed with [Lerna](https://lernajs.io/). This means that a number of `b-ber` packages are published to `npm` from the same codebase.
 
-```sh
-$ git clone https://github.com/triplecanopy/b-ber-creator.git
-$ cd b-ber-creator && yarn
+### Install Lerna
+
+```console
+$ npm i -g lerna
 ```
 
-Commands are now available in the CLI using by invoking `npm`'s `start` script:
+### Clone the Repo and Install Dependencies
 
 ```sh
-$ yarn start --
+$ git clone https://github.com/triplecanopy/b-ber.git
+$ cd b-ber 
+$ yarn
+$ lerna bootstrap
 ```
 
-### Running b-ber in Development Using `npm link`
+### Link the `bber` Command Line Tools
 
-Ensure that you're in the `b-ber-create` repository to link to the **b-ber** CLI commands
+To use to the `bber` CLI commands, either `npm link` ❶, or create a bash alias ❷ to, the the `b-ber-create` package.
 
-```sh
+#### ❶ `npm link` Method
+
+```console
+$ cd b-ber/packages/b-ber-create
 $ npm link
+$ bber # If everything went well, the `bber` command is now available, and you should see the following output
+
+    Usage: bber <command> [options]
+
+    Where <command> is one of:
+
+    ...
 ```
 
-**b-ber** commands are now available globally using `bber`
 
-```sh
-$ pwd
-  /path/to/b-ber-create-repo/
-$ cd ../
-$ bber create --name my-project
-  info: Creating directory my-project
-$ ls -1 my-project
-  README.md
-  _project
-  config.yml
-```
+Make sure to un-link `bber` before pulling any new changes.
 
-Before pulling changes to the b-ber-create repo un-link the global symlink
-
-```sh
-$ npm rm -g bber
+```console
+$ npm rm -g b-ber-create
 $ git pull origin master
 ```
 
-Once changes have been pulled, its necessary to re-install dependencies before re-linking
+Once changes have been pulled, its necessary to re-install dependencies before re-linking.  
 
-```sh
-$ yarn
-$ npm link
+If errors occur during re-linking, it may be necessary to remove `b-ber/node_modules` and `b-ber/packages/b-ber-create/node_modules`
+
+#### ❷ `bash` Alias Method
+
+This method allows you to run `bber` commands without having to re-link the package each time the JavaScript is edited.
+
+```console
+BBER_DEV_PATH="/path/to/b-ber-create"
+alias bber='${BBER_DEV_PATH}/node_modules/.bin/babel-node ${BBER_DEV_PATH}/src/bber-cli/index.es6'
 ```
 
-### Running b-ber in Development Using a `bash` Alias
+Reload the shell, then test that everything is working.
 
-Since **b-ber** requires all ES2015 to be transpiled before running, it's necessary to re-`npm link` every time an ES2015 file is changed. Therefore, creating simple `bash` alias to the `yarn start` command can speed up development.
+```console
+$ bber # If everything went well, the `bber` command is now available, and you should see the following output
 
-The following aliases `_bber` to the **b-ber** repos `yarn start` command:
+    Usage: bber <command> [options]
 
-```sh
-$ pwd
-  /path/to/b-ber-create-repo/
-$ echo alias=_bber=$(pwd)/node_modules/.bin/babel-node $(pwd)/src/bber-cli/index.es6 >> ~/.bash_profile
-$ . ~/.bash_profile
-$ cd ../
-$ _bber
+    Where <command> is one of:
 
-  Usage: bber <command> [options]
-  ...
+    ...
 ```
 
-## Pragmatics
-
-### `import` Rules
-
-All local modules resolve to absolute paths using [babel-plugin-module-resolver](https://github.com/tleunen/babel-plugin-module-resolver):
-
-```js
-// no
-import utils from '../../../bber-utils'
-
-// yes
-import utils from 'bber-utils'
-```
-
-See aliases in the [.babelrc](https://github.com/triplecanopy/b-ber-creator/blob/master/.babelrc) under `module-resolver`.

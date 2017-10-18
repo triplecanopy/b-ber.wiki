@@ -47,6 +47,25 @@ The `figure` directive will create new XHTML pages for each of the figures encou
 </div>
 ```
 
-## `inline-figure` Directive
+## `figure-inline` Directive
 
-TK  
+### Input
+
+```md
+::: figure-inline:figure-ID source:figure.jpg
+```
+
+### Output
+
+```html
+<div class="figure__large figure__inline">
+  <figure id="figure-ID">
+    <div class="img-wrap" style="width: 70%; margin: 0 auto;">
+      <img class="portrait" alt="figure.jpg" src="../images/figure.jpg" style="width: 100%; max-width: 100%; height: auto;" />
+      <div class="figcaption" style="width: 100%; max-width: 100%; height: auto;">
+        <p class="small"></p>
+      </div>
+    </div>
+  </figure>
+</div>
+```

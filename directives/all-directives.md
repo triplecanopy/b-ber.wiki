@@ -24,7 +24,7 @@
 * [`part`](#part)
 * [`dialogue`](#dialogue)
 * [`figure`](#figure)
-* [`inline-figure`](#inline-figure)
+* [`figure-inline`](#figure-inline)
 * [`audio`](#audio)
 * [`audio-inline`](#audio-inline)
 * [`video`](#video)
@@ -3456,7 +3456,7 @@ In the case of figures, for example, a caption can be added by wrapping a line o
 
 
 
-## `inline-figure`
+## `figure-inline`
 
 ### Required Attributes
 
@@ -3492,7 +3492,7 @@ In the case of figures, for example, a caption can be added by wrapping a line o
 ### Syntax
 
 ```md
-::: inline-figure:my-unique-id-5717597689460225 source:my-image.jpg
+::: figure-inline:my-unique-id-5717597689460225 source:my-image.jpg
 ```
 
 ### Output
@@ -3528,7 +3528,7 @@ In the case of figures, for example, a caption can be added by wrapping a line o
 ##### Markdown
 
 ```md
-::: inline-figure:my-unique-id-06924797371707792 source:my-image.jpg title:"foo"
+::: figure-inline:my-unique-id-06924797371707792 source:my-image.jpg title:"foo"
 
 ```
 
@@ -3558,7 +3558,7 @@ In the case of figures, for example, a caption can be added by wrapping a line o
 ##### Markdown
 
 ```md
-::: inline-figure:my-unique-id-8448080971325407 source:my-image.jpg classes:"foo bar baz"
+::: figure-inline:my-unique-id-8448080971325407 source:my-image.jpg classes:"foo bar baz"
 
 ```
 
@@ -3588,7 +3588,7 @@ In the case of figures, for example, a caption can be added by wrapping a line o
 ##### Markdown
 
 ```md
-::: inline-figure:my-unique-id-4385981953470033 source:my-image.jpg pagebreak:after
+::: figure-inline:my-unique-id-4385981953470033 source:my-image.jpg pagebreak:after
 
 ```
 
@@ -3618,7 +3618,7 @@ In the case of figures, for example, a caption can be added by wrapping a line o
 ##### Markdown
 
 ```md
-::: inline-figure:my-unique-id-5717597689460225 source:my-image.jpg alt:"My Alt Text"
+::: figure-inline:my-unique-id-5717597689460225 source:my-image.jpg alt:"My Alt Text"
 
 ```
 

@@ -1,5 +1,7 @@
 # b-ber
 
+[![lerna](https://img.shields.io/badge/maintained%20with-lerna-cc00ff.svg)](https://lernajs.io/)
+
 TK This should be the readme and we can have the sidebar TOC here/quick links.
 
 **b-ber** is an authoring environment application suite that generates an array of formats—ePubs, Mobis, PDFs, websites, and more—from canonical source documents written in markdown and custom syntax developed by Triple Canopy. 

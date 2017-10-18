@@ -3,7 +3,7 @@
 ## General
 - JPG, Maximum Quality, 72 DPI
 - PNG or GIF if the image needs a transparent background
-- No greater than 4,000,000px area (max dimensions should be 2048px on an image's longest side)
+- No greater than 4,000,000px area (max. dimensions should be 2048px on an image's longest side)
 
 ## Naming Conventions
 
@@ -24,4 +24,4 @@ sample_book-chapter-1-1.jpg
 
 ## Cover Image
 
-TK
+The cover image follows the same rules as general images above.

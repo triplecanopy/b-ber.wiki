@@ -2,20 +2,28 @@
 
 Custom styles can be added by overriding the current theme defaults.
 
-When running `bber create`, a `style-overrides.scss` and `variable-overrides.scss` are added to `_book/_stylesheets`. The currently selected theme can be overriden in by changing variables in the `variable-overrides.scss` file, and additional SCSS can be added to the `styles-overrides.scss` if creating complex layouts.
+When running `bber create`, a `_overrides.scss` and `_settings.scss` are added to `_book/_stylesheets`. The currently selected theme can be overriden in by changing variables in the `_settings.scss` file, and additional SCSS can be added to the `_overrides.scss` if creating complex layouts.
 
 When **b-ber** builds the stylesheet, it guarantees that the CSS will be compiled in the following order:
- - `variable-overrides.scss`
+ - `_settings.scss`
  - (theme styles)
- - `styles-overrides.scss`
+ - `_overrides.scss`
 
-### variable-overrides.scss
+### \_settings.scss
 
-TK description of this file.
+`_settings.scss` contains the theme's default variables which can be changed to customize some basic styles like font-family and text color. An example of an `_settings.scss` file might be
 
-### styles-overrides.scss
+```scss
+$white: #fff    !default;
+$black: #222    !default;
+$grey: #eee     !default;
+$info: #5050c5  !default;
+```
 
-TK description of this file.
+### \_overrides.scss
+
+`_overrides.scss` is a blank file to which custom styles can be added to the publication. Add any customizations here!
+
 
 ## Customizing Styles for Specific Builds
 
@@ -30,7 +38,7 @@ $ bber build --web
 __SCSS:__
 
 ```scss
-// styles-overrides.scss
+// _overrides.scss
 h1 {
   @if $build == web {
     color: blue;
@@ -50,7 +58,7 @@ h1 { color: blue; }
 SCSS partials can also be conditionally `@import`ed
 
 ```scss
-// styles-overrides.scss
+// _overrides.scss
 @if $build == epub {
   @import 'custom-epub-styles';
 }

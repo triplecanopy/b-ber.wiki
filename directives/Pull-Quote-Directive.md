@@ -1,23 +1,24 @@
-# `pull-quote` Directive
+# `pullquote` Directive
 
-TK description of pull-quote directive.
+A `pullquote` directive can be used to easily insert cited excerpts in the text. Note that the `pullquote`'s `citation` attribute accepts Markdown.
 
 ## Input
-```
-::: pull-quote:ID citation:"Billy Corgan"
+```md
+::: pullquote:my-unique-id citation:"First Last, *Publication Source*"
 
-The world is a vampire.
+Epigraph duis aute irure dolor in reprehenderit in voluptate.
 
-::: exit:ID
+::: exit:my-unique-id
 ```
 
 ## Output
 
-TK shouldn't there be an ID?
-
 ```html
-<section class="pull-quote">
-  <p>The world is a vampire.</p> <!-- This text is italicized using the `default` theme -->
-  <cite>&#8212;&#160;Billy Corgan</cite>
+<section class="pullquote pullquote bodymatter chapter" epub:type="bodymatter chapter">
+    
+    <p>Epigraph duis aute irure dolor in reprehenderit in voluptate.</p>
+
+    <cite>&#8212;&#160;First Last, <em>Publication Source</em></cite>
+    
 </section>
 ```
