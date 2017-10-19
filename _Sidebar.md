@@ -48,3 +48,5 @@
 * [Custom Javascript](/triplecanopy/b-ber/wiki/Custom-JavaScript)
 * [Common Build Errors](/triplecanopy/b-ber/wiki/Common-Build-Errors)
 * [FAQ](/triplecanopy/b-ber/wiki/FAQ)
+* [Known Issues](/triplecanopy/b-ber/wiki/Known-Issues)
+
