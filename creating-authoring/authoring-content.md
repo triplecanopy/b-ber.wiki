@@ -131,6 +131,6 @@ The `figure` directive will create new XHTML pages for each of the figures encou
  * Dialogue TK Link
 
 #### Full Directive Examples & List
-* All directives project repo TK Link
+* [All directives project repo](https://github.com/triplecanopy/projectprojectproject/tree/master/all-directives-demo)
 * [All directives](/triplecanopy/b-ber/wiki/all-directives)
 
