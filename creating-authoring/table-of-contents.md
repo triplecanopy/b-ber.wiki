@@ -8,7 +8,7 @@
 - `_book/sample.yml`
 - `_book/web.yml`
 
-The table of contents for each build type will be created with the information in the corresponding YAML file. The separate YAML files allow for different book structures across different platforms.
+The table of contents for each build type is be created with the information in the corresponding YAML file. The separate YAML files allow for different book structures across different platforms.
 
 When you add or remove Markdown files to your project, **b-ber** will automatically update the YAML files to keep everything in sync.
 
@@ -27,7 +27,7 @@ The reading order of the book will follow the order of the files listed in the Y
 
 To hide entries from the TOC, add `in_toc: false` to that entry.
 
-**Note**: This does not remove the files from the project. It only prevents them from being listed in the table of contents.
+**Note**: This does not remove the file from the project. It only prevents it from being listed in the table of contents.
 
 ```yaml
 - cover.xhtml:
@@ -39,7 +39,7 @@ To hide entries from the TOC, add `in_toc: false` to that entry.
 
 ## Naming TOC Entries
 
-Add a name to a chapter in the TOC by editing that Markdown file's frontmatter. No changes need to be made to the `<type.yml>` files.
+Add a name to a chapter in the TOC by editing that Markdown file's frontmatter. No changes need to be made to the `<type>.yml` files.
 
 ```md
 ---
@@ -95,9 +95,9 @@ Chapters can be infinitely nested ∞
 ```
 
 
-## [EPUB] Creating Non-Linear Content
+## Epubs: Creating Non-Linear Content
 
-Assign `linear: false` to the file name. 
+Epub 3.0 allows non-linear, or "hidden" pages. Assign `linear: false` to the file name to create this effect.
 
 **Note**: This does not remove the files from the project. It only hides them in the final output.
 

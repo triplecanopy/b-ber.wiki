@@ -2,7 +2,7 @@
 
 ## Markdown & Custom Directives
 
-**b-ber** uses a combination of markdown and custom directives written in MarkdownIt. The custom directives are syntax extensions which output custom (X)HTML tags, as well as modify the contents of the elements within them.
+**b-ber** projects are authord in Markdown, using a combination of the CommonMark syntax, along with a custom **b-ber** syntax extensions called "directives". **b-ber** directives are used to create more complex formatting and relationships in the (X)HTML than is possible with Markdown alone.
 
 The common syntax for these directives are:
 
@@ -15,11 +15,11 @@ Text goes here.
 
 ```
 
-These directives can be extended with titles, classes, and javascript. The full list of directives can be found [here](/triplecanopy/b-ber/wiki/all-directives).
+Directives can be extended with titles, classes, and javascript. The full list of directives can be found [here](/triplecanopy/b-ber/wiki/all-directives).
 
 ### Container Directives
 
-The most common directive for authoring content is the container directives. A container directive wraps its content in an HTML `section` element. This is useful for scoping CSS styles, and maintaining structural semantics throughout the document. Container directives must always be closed with a corresponding `exit` directive.
+The most common directive for authoring content is the container directive. A container directive wraps its content in an HTML `section` element. This is useful for scoping CSS styles, and maintaining structural semantics throughout the document. Container directives must always be closed with a corresponding `exit` directive.
 
 Here is an example of the `chapter` directive:
 

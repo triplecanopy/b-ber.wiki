@@ -65,9 +65,11 @@ If errors occur during re-linking, it may be necessary to remove `b-ber/node_mod
 
 #### ❷ `bash` Alias Method
 
-This method allows you to run `bber` commands without having to re-link the package each time the JavaScript is edited.
+This method allows you to run `bber` commands without having to re-link the package each time the JavaScript is edited. 
 
-```console
+Add the following to your `.bash_profile` / `.zshrc` / or whichever file is loaded at startup
+
+```
 BBER_DEV_PATH="/path/to/b-ber-create"
 alias bber='${BBER_DEV_PATH}/node_modules/.bin/babel-node ${BBER_DEV_PATH}/src/bber-cli/index.es6'
 ```

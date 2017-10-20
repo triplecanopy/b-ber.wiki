@@ -43,7 +43,6 @@ As of October 2017, the following commands **cannot** be invoked directly from t
 
 - `editor` (Due to issues with the editor not shutting down properly);
 - `publish` (Incomplete. See [`src/bber-output/publish.es6`](https://github.com/triplecanopy/b-ber-creator/blob/master/src/bber-output/publish.es6) for details);
-- `serve` (Depends on `site` task);
 - `site` (Incomplete due to questions about `bber-reader` integration).
 
 The following commands can be called from the CLI, but require arguments to function properly. Enter `$ bber <command> --help` for details.
@@ -61,7 +60,7 @@ The following commands can be called from the CLI, but require arguments to func
 - `scripts`
 - `sass`
 - `theme`
-- `watch`
+- `serve`
 - `xml`
 
 ## Complete Command List
@@ -81,9 +80,8 @@ The following commands can be called from the CLI, but require arguments to func
 - `render`
 - `scripts`
 - `sass`
-- `serve`
 - `site`
 - `theme`
-- `watch`
+- `serve`
 - `xml`
 - `create`

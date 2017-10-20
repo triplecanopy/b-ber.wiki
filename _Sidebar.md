@@ -12,7 +12,7 @@
 * [Authoring & Editing Content](/triplecanopy/b-ber/wiki/authoring-content)
 * [Editing the Table of Contents](/triplecanopy/b-ber/wiki/table-of-contents)
 * [Adding a Cover Image](/triplecanopy/b-ber/wiki/adding-a-cover-image)
-* Adding Metadata
+* [Adding Metadata](/triplecanopy/b-ber/wiki/adding-metadata)
 
 ## Publishing Your Project
 * [Formats](/triplecanopy/b-ber/wiki/formats)
