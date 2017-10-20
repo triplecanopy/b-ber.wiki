@@ -42,11 +42,10 @@
 
 ## Misc
 
-* EPUB 3.0 Validation (explanation of validation process)
-* Errors (explanation of errors that are thrown in Terminal as well as in book)
+* [EPUB 3.0 Validation](/triplecanopy/b-ber/wiki/Epub-Validation)
+* [Errors](/triplecanopy/b-ber/wiki/Build-Errors)
 * [Image Formatting Guidelines](/triplecanopy/b-ber/wiki/Image-Formatting-Guidelines)
 * [Custom Javascript](/triplecanopy/b-ber/wiki/Custom-JavaScript)
-* [Common Build Errors](/triplecanopy/b-ber/wiki/Common-Build-Errors)
 * [FAQ](/triplecanopy/b-ber/wiki/FAQ)
 * [Known Issues](/triplecanopy/b-ber/wiki/Known-Issues)
 
