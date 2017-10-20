@@ -128,7 +128,7 @@ The `figure` directive will create new XHTML pages for each of the figures encou
 ### Miscellaneous Directives
 
  * [Pull-Quotes](/triplecanopy/b-ber/wiki/Pull-Quote-Directive)
- * Dialogue TK Link
+ * [Dialogue](/triplecanopy/b-ber/wiki/Dialogue-Directive)
 
 #### Full Directive Examples & List
 * [All directives project repo](https://github.com/triplecanopy/projectprojectproject/tree/master/all-directives-demo)
