@@ -1,16 +1,20 @@
 # b-ber
 
 [![lerna](https://img.shields.io/badge/maintained%20with-lerna-cc00ff.svg)](https://lernajs.io/)
+[![npm Version](https://badge.fury.io/js/b-ber.svg)](https://badge.fury.io/js/b-ber)
+[![Build Status](https://travis-ci.com/triplecanopy/b-ber.svg?token=d5sXqMpXEby4v8y2wENP&branch=master)](https://travis-ci.com/triplecanopy/b-ber)
+[![Coverage Status](https://coveralls.io/repos/triplecanopy/b-ber/badge.svg?branch=master)](https://coveralls.io/r/<account>/<repository>?branch=master)
 
-TK This should be the readme and we can have the sidebar TOC here/quick links.
+
+**TK This should be the readme and we can have the sidebar TOC here/quick links.**
 
 **b-ber** is an authoring environment application suite that generates an array of formats—ePubs, Mobis, PDFs, websites, and more—from canonical source documents written in markdown and custom syntax developed by Triple Canopy. 
 
-**b-ber** uses MarkdownIT extensions (based on the [EPUB 3 Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/)) that describe intent that can be understood by a wide array of actors: writers, editors, designers, technologists, *and* machines. Working with a standards-compliant output reduces overhead in converting between formats and simplifies the process of tagging content with metadata, as well as improving a publication's searchability and its archivability.
+**b-ber** uses MarkdownIt extensions (based on the [EPUB 3 Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/)) that describe intent that can be understood by a wide array of actors: writers, editors, designers, technologists, *and* machines. Working with a standards-compliant output reduces overhead in converting between formats and simplifies the process of tagging content with metadata, as well as improving a publication's searchability and its archivability.
 
 **b-ber** can be run on a personal computer or on a server. This user manual was written for both beginners who would like to author projects, as well as developers who like to contribute to the project. In addition, the repository includes further documentation and the code is heavily commented.
 
-To get started, click [here](http://getstarted.com).
+To get started, click [here](/triplecanopy/b-ber/wiki/getting-started).
 
 To see demo projects produced with b-ber that include all of the functionality described in this wiki, click any of the formats below:
 
@@ -61,4 +65,5 @@ TK
 
 ## License
 
+**TK**  
 **b-ber** is released under license X that lets you do Y.

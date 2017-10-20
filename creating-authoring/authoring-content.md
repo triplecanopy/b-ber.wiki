@@ -2,7 +2,7 @@
 
 ## Markdown & Custom Directives
 
-**b-ber** uses a combination of markdown and custom directives written in MarkdownIT. The custom directives are syntax extensions which output custom (X)HTML tags, as well as modify the contents of the elements within them.
+**b-ber** uses a combination of markdown and custom directives written in MarkdownIt. The custom directives are syntax extensions which output custom (X)HTML tags, as well as modify the contents of the elements within them.
 
 The common syntax for these directives are:
 
