@@ -4,16 +4,13 @@
 A valid [EPUB 3.0](http://idpf.org/epub/30) file.
 
 ## Mobi
-TK description
+A Mobi file with the extension `.mobi`. The Mobi file is a bundle that contains both the Mobi 7 and KF8 formats, which can be read by both older and newer Amazon devices. 
 
 ## PDF
-TK description
-
-## HTML
-TK description
+A PDF file.
 
 ## WEB
-TK description
+A deployment-ready folder with an `index.html` file, and the publication's assets (XHTML, styles, scripts, images, etc.).
 
-## IDML or TK
-TK description
+## XML/IDML
+Am XML file that is optimized for Adobe InDesign.
