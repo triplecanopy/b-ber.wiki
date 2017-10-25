@@ -11,15 +11,15 @@ Image names should not contain spaces or non-ASCII characters. It's also
 useful to name images descriptively.
 
 ```
-<book name>-<position in text>.jpg
-<book name>-<position in text>.jpg
+<project name>-<position in text>.jpg
+<project name>-<position in text>.jpg
 ```
 
 e.g.,
 
 ```
-sample_book-chapter-1-1.jpg
-sample_book-chapter-1-1.jpg
+sample_project-chapter-1-1.jpg
+sample_project-chapter-1-1.jpg
 ```
 
 ## Cover Image

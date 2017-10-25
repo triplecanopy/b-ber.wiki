@@ -10,7 +10,7 @@ The behaviour of the `audio` and `audio-inline` directives mimics that of the `v
 
 ### `audio`
 
-The `audio` directive, when rendered into XHTML, will add the poster image to the body of the book, which, when clicked, links to the corresponding full-size audio in the Figures section of the publication.
+The `audio` directive, when rendered into HTML, will add the poster image to the body of the book, which, when clicked, links to the corresponding full-size audio in the Figures section of the publication.
 
 ```
 ::: audio:my-id source:my-audio poster:poster-image.jpg
@@ -18,7 +18,7 @@ The `audio` directive, when rendered into XHTML, will add the poster image to th
 
 ### `audio-inline`
 
-The `audio-inline` directive, when rendered into XHTML, will add the audio directly into the flow of the publication.
+The `audio-inline` directive, when rendered into HTML, will add the audio directly into the flow of the publication.
 
 ```
 ::: audio-inline:my-id source:my-audio poster:poster-image.jpg
@@ -32,7 +32,7 @@ The **b-ber** audio element must be declared with an `id` and `source` attribute
 ::: audio:my-id source:my-audio
 ```
 
-The `audio` directive also supports all of the same attributes as the HTML5 Audio element. Boolean attributes must be assigned `yes`, or omitted. 
+The `audio` directive also supports all of the same attributes as the HTML5 Audio element. Boolean attributes must be assigned `yes`, or omitted.
 
 * `autoplay`
 * `autobuffer`
@@ -55,18 +55,18 @@ The `audio` directive also supports an optional caption. Captions are added by e
 ## Samples
 
 ```
-::: audio:my-unique-id source:my-audio poster:poster-image.jpg controls:yes 
+::: audio:my-unique-id source:my-audio poster:poster-image.jpg controls:yes
 ```
 
 ```
-::: audio:my-unique-id source:my-audio poster:poster-image.jpg controls:yes 
+::: audio:my-unique-id source:my-audio poster:poster-image.jpg controls:yes
 :: Here is the *caption* for my audio.<br/>Inline HTML is also supported here.
 ::
 ```
 
 ## Adding Local Audio
 
-Add some audio files to the `_media` folder.  Audio files in different formats should all have the same base name. 
+Add some audio files to the `_media` folder.  Audio files in different formats should all have the same base name.
 
 **Note**: iBooks requires an .m4a file.
 
@@ -82,7 +82,7 @@ Add the `audio` directive to the Markdown.
 ```
 # My Audio
 
-::: audio:my-unique-id source:my-audio controls:yes 
+::: audio:my-unique-id source:my-audio controls:yes
 ```
 
 **Note**: iBooks requires that the `controls` attribute is specifed, or users will be unable to play the audio.
@@ -98,6 +98,7 @@ When building the the book, **b-ber** will add the sources that match the file n
 </audio>
 ```
 
+Note that **b-ber** always includes fallback text in case none of the media sources are supported on the end-user's browser or device.
 
 ## Adding Remote Audio
 
@@ -106,7 +107,7 @@ Add the `audio` directive to the Markdown with the audio file's URL as the `sour
 ```
 # My Audio
 
-::: audio:my-unique-id source:'http://techslides.com/demos/samples/sample.mp3' controls:yes 
+::: audio:my-unique-id source:'http://techslides.com/demos/samples/sample.mp3' controls:yes
 ```
 
 **Note**: iBooks does *not* require .m4a files when the audio is hosted remotely.

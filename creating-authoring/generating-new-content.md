@@ -1,6 +1,6 @@
 # Generating New Content
 
-To create additional files for your project, from the command line you can use the `generate` command:
+To create additional HTML pages for your project, use the `generate` command from the command line
 
 ```sh
 $ bber generate

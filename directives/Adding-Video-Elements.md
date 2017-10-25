@@ -30,7 +30,7 @@ The **b-ber** video element must be declared with an `id` and `source` attribute
 ::: video:my-id source:my-video poster:poster-image.jpg
 ```
 
-The `video` directive also supports all of the same attributes as the HTML5 Video element. Boolean attributes must be assigned `yes`, or omitted. 
+The `video` directive also supports all of the same attributes as the HTML5 Video element. Boolean attributes must be assigned `yes`, or omitted.
 
 * `autoplay`
 * `buffered`
@@ -56,11 +56,11 @@ The `video` directive also supports an optional caption. Captions are added by e
 ## Samples
 
 ```
-::: video:my-unique-id source:my-video poster:poster-image.jpg controls:yes 
+::: video:my-unique-id source:my-video poster:poster-image.jpg controls:yes
 ```
 
 ```
-::: video:my-unique-id source:my-video poster:poster-image.jpg controls:yes 
+::: video:my-unique-id source:my-video poster:poster-image.jpg controls:yes
 :: Here is the *caption* for my video.<br/>Inline HTML is also supported here.
 ::
 ```
@@ -68,13 +68,13 @@ The `video` directive also supports an optional caption. Captions are added by e
 
 ## Adding Local Videos
 
-Add some video files to the `_media` folder.  Videos in different formats should all have the same base name. 
+Add some video files to the `_media` folder.  Videos in different formats should all have the same base name.
 
 **Note**: iBooks requires an .m4v file.
 
 ```
 _project/_media
-            ├── my-video.m4v   
+            ├── my-video.m4v
             ├── my-video.mp4
             ├── my-video.ogv
             └── my-video.webm
@@ -85,7 +85,7 @@ Add the `video` directive to the Markdown.
 ```
 # My Video
 
-::: video:my-unique-id source:my-video poster:poster-image.jpg controls:yes 
+::: video:my-unique-id source:my-video poster:poster-image.jpg controls:yes
 ```
 
 **Note**: iBooks requires that the `controls` attribute is specifed, or users will be unable to play the video.
@@ -102,6 +102,7 @@ When building the the book, **b-ber** will add the sources that match the file n
 </video>
 ```
 
+Note that **b-ber** always includes fallback text in case none of the media sources are supported on the end-user's browser or device.
 
 ## Adding Remote Videos
 
@@ -110,7 +111,7 @@ Add the `video` directive to the Markdown with the video's URL as the `source` a
 ```md
 # My Video
 
-::: video:my-unique-id source:'http://techslides.com/demos/sample-videos/small.mp4' poster:poster-image.jpg controls:yes 
+::: video:my-unique-id source:'http://techslides.com/demos/sample-videos/small.mp4' poster:poster-image.jpg controls:yes
 ```
 
 **Note**: iBooks does *not* require .m4v files when videos are hosted remotely.

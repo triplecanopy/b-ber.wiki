@@ -4,8 +4,32 @@
 
 ### Prerequisites (beginner)
 
-#### macOS 
-To begin using **b-ber** you must have Xcode command line tools installed. See here TK for more information and to download.
+#### macOS
+To begin using **b-ber** you must have Xcode command line tools installed.
+
+1. Verify that Xcode is not already installed
+
+```console
+$ xcode-select -p
+```
+
+If you see
+
+```console
+/Applications/Xcode.app/Contents/Developer
+```
+
+then Xcode is installed. Update Xcode by opening the AppStore, check the Updates tab, and update Xcode if it appears there.
+
+Otherwise, download Xcode on the AppStore [here](https://itunes.apple.com/us/app/xcode/id497799835)
+
+2. Install Xcode Command Line Tools
+
+```console
+$ xcode-select --install
+```
+
+Then click Install
 
 #### Windows
 TK

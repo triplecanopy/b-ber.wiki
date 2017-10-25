@@ -21,7 +21,7 @@ The build configuration is set in the `config.yml` file in the project's root di
         </tr>
         <tr>
             <td><code>theme</code></td>
-            <td><code>default</code></td>
+            <td><code>b-ber-theme-serif</code></td>
             <td><code>any</code></td>
             <td>Name of the current theme. Must map to a name of a directory in the <code>themes</code> directory.</td>
         </tr>
@@ -35,7 +35,7 @@ The build configuration is set in the `config.yml` file in the project's root di
             <td><code>dist</code></td>
             <td><code>project</code></td>
             <td><code>any</code></td>
-            <td>Name of the build directory</td>
+            <td>Prefix for the name of the build directory. When building an Epub, the output directory name will be `project-epub`</td>
         </tr>
         <tr>
             <td><code>ibooks_specified_fonts</code></td>

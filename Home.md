@@ -8,7 +8,7 @@
 
 **TK This should be the readme and we can have the sidebar TOC here/quick links.**
 
-**b-ber** is an authoring environment application suite that generates an array of formats—ePubs, Mobis, PDFs, websites, and more—from canonical source documents written in markdown and custom syntax developed by Triple Canopy. 
+**b-ber** is an authoring environment application suite that generates an array of formats—ePubs, Mobis, PDFs, websites, and more—from canonical source documents written in markdown and custom syntax developed by Triple Canopy.
 
 **b-ber** uses MarkdownIt extensions (based on the [EPUB 3 Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/)) that describe intent that can be understood by a wide array of actors: writers, editors, designers, technologists, *and* machines. Working with a standards-compliant output reduces overhead in converting between formats and simplifies the process of tagging content with metadata, as well as improving a publication's searchability and its archivability.
 
@@ -16,23 +16,22 @@
 
 To get started, click [here](/triplecanopy/b-ber/wiki/getting-started).
 
-To see demo projects produced with b-ber that include all of the functionality described in this wiki, click any of the formats below:
+To see demo projects produced with **b-ber** that include all of the functionality described in this wiki, click any of the formats below:
 
-- EPUB 3.0
-- Mobi
+- EPUB 3.0 TK
+- Mobi TK
 - PDF TK
-- Web
-- IDML
+- Web TK
+- IDML TK
 
 ## Summary of Features
 
 - Builds static websites, pdfs, epubs, and mobi files;
 - Generated output follows the EPUB 3.0 spec;
 - Creates and embeds rich metadata in JSON-LD;
-- Creates metadata that conforms to the `webpub` spec (_**TK: more about this, links etc**_);
+- Creates metadata that conforms to the [`webpub` specification](https://w3c.github.io/dpub-pwp-ucr/) for web-based publications
 - It is easy to override styles or build your own themes;
 - Can be used as a utility library by accessing its component modules
-- _**TK: mention how it's capable of being extended?**_
 
 ## Project Roadmap
 
@@ -65,5 +64,5 @@ TK
 
 ## License
 
-**TK**  
+**TK**
 **b-ber** is released under license X that lets you do Y.

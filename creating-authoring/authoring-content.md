@@ -2,9 +2,9 @@
 
 ## Markdown & Custom Directives
 
-**b-ber** projects are authord in Markdown, using a combination of the CommonMark syntax, along with a custom **b-ber** syntax extensions called "directives". **b-ber** directives are used to create more complex formatting and relationships in the (X)HTML than is possible with Markdown alone.
+**b-ber** projects are authord in Markdown, using a combination of the CommonMark syntax, along with a custom **b-ber** syntax extensions called "directives". **b-ber** directives are used to create more complex formatting and relationships in the HTML than is possible with Markdown alone.
 
-The common syntax for these directives are:
+The most common syntax for **b-ber** directives is:
 
 ```md
 ::: directive:unique-ID
@@ -12,10 +12,17 @@ The common syntax for these directives are:
 Text goes here.
 
 ::: exit:unique-ID
-
 ```
 
-Directives can be extended with titles, classes, and javascript. The full list of directives can be found [here](/triplecanopy/b-ber/wiki/all-directives).
+Directives can include attributes which will commonly map to HTML attributes, such as titles or classes. The full list of directives can be found [here](/triplecanopy/b-ber/wiki/all-directives).
+
+```md
+::: directive:unique-ID title:"My Directive"
+
+Text goes here.
+
+::: exit:unique-ID
+```
 
 ### Container Directives
 
@@ -43,13 +50,15 @@ Some text goes here
 </section>
 ```
 
+Note that **b-ber** automatically adds some HTML attributes the output such as classes and epub:types.
+
 ### Media Directives
 
-**b-ber** offers support for including images, videos, and audio. There are a number of options to chose from, but the default system uses a thumbnails that link to a figures section at the back of the `bodymatter` contents. These links and order are automatically generated. The reason we developed this system is to maintain design integrity throughout a project to avoid clipped images and strange formatting that can be introduced when a user modifies viewing preferences. 
+**b-ber** offers support for including images, videos, and audio. There are a number of options to chose from, but the default system uses a thumbnails that link to a figures section at the back of the `bodymatter` contents. The links and page order are automatically generated. The reason we developed this system is to maintain design integrity throughout a project to avoid clipped images and strange formatting that can be introduced when a user modifies viewing preferences.
 
 #### Figures
 
-The `figure` directive will create new XHTML pages for each of the figures encountered in the Markdown, and add these new pages to the `<type>.yml` files automatically during build.
+The `figure` directive will create new HTML pages for each of the figures encountered in the Markdown, and add these new pages to the `<type>.yml` files automatically during build. A `<type>.yml` file is basically the projects table of contents.
 
 ## Without Caption
 

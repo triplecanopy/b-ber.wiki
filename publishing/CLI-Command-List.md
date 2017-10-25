@@ -4,7 +4,7 @@ Making a book will only typically only consist of the `create`, `generate`, and 
 
 ## Logging Output
 
-**b-ber** supports flags to change the verbosity of output during build.  
+**b-ber** supports flags to change the verbosity of output during build.
 
 These can be set with the `log-level` flag, from `0` (quiet) to `4` (verbose).
 
@@ -43,7 +43,6 @@ As of October 2017, the following commands **cannot** be invoked directly from t
 
 - `editor` (Due to issues with the editor not shutting down properly);
 - `publish` (Incomplete. See [`src/bber-output/publish.es6`](https://github.com/triplecanopy/b-ber-creator/blob/master/src/bber-output/publish.es6) for details);
-- `site` (Incomplete due to questions about `bber-reader` integration).
 
 The following commands can be called from the CLI, but require arguments to function properly. Enter `$ bber <command> --help` for details.
 
@@ -80,7 +79,6 @@ The following commands can be called from the CLI, but require arguments to func
 - `render`
 - `scripts`
 - `sass`
-- `site`
 - `theme`
 - `serve`
 - `xml`

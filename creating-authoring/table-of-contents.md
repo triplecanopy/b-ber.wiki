@@ -2,11 +2,11 @@
 
 **b-ber** makes a number of YAML files for you when starting a new project which refer to the different output formats:
 
-- `_book/epub.yml`
-- `_book/mobi.yml`
-- `_book/pdf.yml`
-- `_book/sample.yml`
-- `_book/web.yml`
+- `_project/epub.yml`
+- `_project/mobi.yml`
+- `_project/pdf.yml`
+- `_project/sample.yml`
+- `_project/web.yml`
 
 The table of contents for each build type is be created with the information in the corresponding YAML file. The separate YAML files allow for different book structures across different platforms.
 
@@ -95,7 +95,7 @@ Chapters can be infinitely nested ∞
 ```
 
 
-## Epubs: Creating Non-Linear Content
+## Epub: Creating Non-Linear Content
 
 Epub 3.0 allows non-linear, or "hidden" pages. Assign `linear: false` to the file name to create this effect.
 
