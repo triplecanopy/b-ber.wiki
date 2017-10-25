@@ -22,8 +22,21 @@ $info: #5050c5  !default;
 
 ### \_overrides.scss
 
-`_overrides.scss` is a blank file to which custom styles can be added to the publication. Add any customizations here!
+`_overrides.scss` is a blank file to which custom styles can be added to the publication. Add any new sytles here!
 
+
+## Customizing the Default Themes
+
+The themes that come bundled with **b-ber** — `b-ber-theme-serif` and `b-ber-theme-sans` — include a number of useful SCSS variables and mixins that can be used in the `_settings.scss` and `_overrides.scss` files.
+
+Some of the available mixins include
+
+* [`break`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#break) for media queries
+* [`font-face`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#font-face) for including fonts
+* [`n-lines`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#one-line-two-lines-) and [`n-ems`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#one-line-two-ems-) for vertical and horizontal spacing, respectively. The default **b-ber** themes use [`modular-scale`](http://www.modularscale.com/) for vertical rhythm.
+* [`padding`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#padding) for controlling element padding in relation to the vertical rhythm.
+
+Detailed information about each of the mixins and variables can be found on the [`b-ber-theme-serif`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif) page, or in the [source code](https://github.com/triplecanopy/b-ber/blob/master/packages/b-ber-themes/b-ber-theme-serif/_mixins.scss).
 
 ## Customizing Styles for Specific Builds
 
