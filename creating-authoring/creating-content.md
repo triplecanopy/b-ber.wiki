@@ -1,6 +1,6 @@
 # Creating a Project
 
-If **b-ber** has been installed globally, you can begin your new project anywhere in your file system. Launch Terminal and navigate to where you would like your project to be stored. Then type: 
+If **b-ber** has been installed globally, you can begin your new project anywhere in your file system. Launch Terminal and navigate to where you would like your project to be stored. Then type:
 
 ```sh
 $ bber create --name="my-project"
@@ -12,9 +12,9 @@ $ bber create --name="my-project"
 
 1. `.gitignore` and `README.md` files for version control.
 2. `config.yml` contains the configuration that **b-ber** references during the `build` process.
-3. The `_book/` directory contains all of the source files for the new project, each of which is described below.
+3. The `_project/` directory contains all of the source files for the new project, each of which is described below.
 
-### \_book/\_markdown
+### \_project/\_markdown
 
 This folder will contain all of the text of your project.When starting a new **b-ber** project, you will automatically be provided with three files:
 
@@ -23,23 +23,30 @@ This folder will contain all of the text of your project.When starting a new **b
 3. [An example colophon](https://github.com/triplecanopy/b-ber/blob/master/Demos/my-project/_project/_markdown/project-name_colophon.md).
 
 
-### \_book/\_fonts/
+### \_project/\_fonts/
 
 Custom fonts for the new project are stored here.
 
-### \_book/\_images/
+### \_project/\_images/
 
 Images for the project. (**b-ber** does not currently support external image links, so all the projects images should be located here.)
 
-### \_book/\_javascripts/
+### \_project/\_javascripts/
 
 **b-ber** starts off new projects with a base `application.js` that normalizes some behaviour for e-readers. Additional JavaScript files can be added here, or `application.js` can be customized. **b-ber** does not guarantee in what order the JavaScripts will be injected into the XHTML files after build.
 
-### \_book/\_stylesheets/
+### \_project/\_stylesheets/
 
-**b-ber** includes a default set of styles internally (its `default` 'theme').  The base styles (font-family, colors, etc) can be overridden in `_settings.scss`, and additional custom styles can be added to `_overrides.scss`.  When **b-ber** builds the stylesheet, it guarantees the following order of building the `SCSS`:
-**TK link to files, which currently aren't being generated.**
- - `_settings.scss`
- - (theme styles)
- - `_overrides.scss`
+**b-ber** includes a set of default styles (a default "theme").
 
+When creating a new project, **b-ber** will copy over the active theme's `_settings.scss` file to the `_project/_stylesheets/<theme name>/` directory, and create a blank `_overrides.scss` in the same directory. This also occurs when a user switches themes on the command line using `$ bber --set=<theme name>`
+
+The base styles (font-family, colors, etc) can be overridden in `_project/_stylesheets/_settings.scss`, and additional custom styles can be added to `_project/_stylesheets/_overrides.scss`.
+
+When **b-ber** compiles the SCSS during `bber build`, it guarantees that files will be included in the following order
+
+ - `_project/_stylesheets/<theme name>/_settings.scss`
+ - the selected theme's `application.scss`
+ - `_project/_stylesheets/<theme name>/_overrides.scss`
+
+See the default `b-ber-theme-serif` [`_settings.scss`](https://github.com/triplecanopy/b-ber/blob/master/packages/b-ber-themes/b-ber-theme-serif/_settings.scss) and [`application.scss`](https://github.com/triplecanopy/b-ber/blob/master/packages/b-ber-themes/b-ber-theme-serif/application.scss) for more detailed information.
