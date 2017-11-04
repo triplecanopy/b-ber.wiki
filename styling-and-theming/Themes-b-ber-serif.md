@@ -1,4 +1,4 @@
-# b-ber Themes (Serif)
+# b-ber Themes (`b-ber-theme-serif`)
 
 The user can modify any of the settings in `_project/b-ber-theme-serif/_settings.scss`, and additional styling should take place in the `_project/b-ber-theme-serif/_overrides.scss` file.
 
@@ -145,7 +145,7 @@ Let's say we have this in our `_settings.scss`:
 
 ```
 $font-size-base: 1em;
-$line-height-base: 1.3;      
+$line-height-base: 1.3;
 
 $font-scale: 'minor-second'; // A ratio to calculate steps in font-size
 ```
@@ -154,8 +154,8 @@ Internally, this creates a list which looks like the following:
 
 ```scss
 $font-sizes: (
-    2: 1.138em      // The next step on our font scale 
-    1: 1.067        // The next step on our font scale 
+    2: 1.138em      // The next step on our font scale
+    1: 1.067        // The next step on our font scale
     0: 1em,         // Our base font size that we defined in $font-size-base
     -1: 0.937em     // The previous step using our selected ratio
 );
