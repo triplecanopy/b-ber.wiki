@@ -35,6 +35,7 @@
 * [Adding Custom Styles](/triplecanopy/b-ber/wiki/Adding-Custom-Styles)
 * [Themes](/triplecanopy/b-ber/wiki/Themes)
 * [Themes (Serif)](/triplecanopy/b-ber/wiki/Themes-b-ber-serif)
+* [Creating Custom Themes](/triplecanopy/b-ber/wiki/Creating-Custom-Themes)
 
 ## Developing
 
