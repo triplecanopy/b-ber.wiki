@@ -48,7 +48,7 @@ __SCSS:__
 ```scss
 // _overrides.scss
 h1 {
-  @if $build == web {
+  @if $build == 'web' {
     color: blue;
   }
   @else {
@@ -61,19 +61,4 @@ __Output:__
 
 ```scss
 h1 { color: blue; }
-```
-
-SCSS partials can also be conditionally `@import`ed
-
-```scss
-// _overrides.scss
-@if $build == epub {
-  @import 'custom-epub-styles';
-}
-@else if $build == mobi {
-  @import 'custom-mobi-styles';
-}
-@else {
-  @import 'custom-web-styles';
-}
 ```

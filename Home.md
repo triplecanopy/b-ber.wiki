@@ -5,9 +5,6 @@
 [![Build Status](https://travis-ci.com/triplecanopy/b-ber.svg?token=d5sXqMpXEby4v8y2wENP&branch=master)](https://travis-ci.com/triplecanopy/b-ber)
 [![Coverage Status](https://coveralls.io/repos/triplecanopy/b-ber/badge.svg?branch=master)](https://coveralls.io/r/<account>/<repository>?branch=master)
 
-
-**TK This should be the readme and we can have the sidebar TOC here/quick links.**
-
 **b-ber** is an authoring environment application suite that generates an array of formats—ePubs, Mobis, PDFs, websites, and more—from canonical source documents written in markdown and custom syntax developed by Triple Canopy.
 
 **b-ber** uses MarkdownIt extensions (based on the [EPUB 3 Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/)) that describe intent that can be understood by a wide array of actors: writers, editors, designers, technologists, *and* machines. Working with a standards-compliant output reduces overhead in converting between formats and simplifies the process of tagging content with metadata, as well as improving a publication's searchability and its archivability.
@@ -64,5 +61,5 @@ TK
 
 ## License
 
-**TK**
-**b-ber** is released under license X that lets you do Y.
+TK
+

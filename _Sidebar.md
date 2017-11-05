@@ -1,4 +1,4 @@
-[Home](Home.md)
+[Home](/triplecanopy/b-ber/wiki/Home.md)
 
 ## Getting Started
 

@@ -43,5 +43,17 @@ The build configuration is set in the `config.yml` file in the project's root di
             <td><code>true | false</code></td>
             <td>Sets the <code>ibooks:specified-fonts</code> option in the <code>content.opf</code>. Set this to <code>true</code> if you're including custom fonts.</td>
         </tr>
+        <tr>
+            <td><code>themes_directory</code></td>
+            <td><code>null</code></td>
+            <td><code>String</code></td>
+            <td>Defines the themes directory for user-made themes.</td>
+        </tr>
+        <tr>
+            <td><code>autoprefixer_options</code></td>
+            <td><code>browsers: ['last 2 versions', '> 2%'], flexbox: 'no-2009'</code></td>
+            <td><code>Object<any></code></td>
+            <td>Define the autoprefixer options to be used when parsing SCSS. See [here](https://github.com/postcss/autoprefixer#options) for details.</td>
+        </tr>
     </tbody>
 </table>
