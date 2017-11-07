@@ -20,7 +20,7 @@ $ bber build --epub
 
 ## Mobi
 
-This creates a Mobi file using [calibre](https://calibre-ebook.com/)'s `ebook-convert` tool. calibre must be installed separately, and the `ebook-convert` command must be available in the console. Once calibre is installed, linking can either be done in calibre's settings, or by symlinking the `ebook-convert` command in the console.
+This creates a Mobi file using [calibre](https://calibre-ebook.com/)'s `ebook-convert` tool. *calibre must be installed separately*, and the `ebook-convert` command must be available in the console. Once calibre is installed, linking can either be done in calibre's settings, or by symlinking the `ebook-convert` command in the console.
 
 The Mobi file is created using calibre's `--mobi-file-type=both` flag, so it contains both the Mobi 7 and KF8 formats.
 
