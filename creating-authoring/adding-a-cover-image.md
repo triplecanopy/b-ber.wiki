@@ -5,9 +5,9 @@ A `cover.xhtml` file is created by **b-ber** and added to the output folder (`pr
 If there is no cover image specified, one will be generated automatically.
 
 
-To add a new cover image,
+To add a new cover image:
 
-1. Add the cover image any image format to the `_project/_images` folder
+1. Add the cover image any image format to the `_project/_images` folder;
 2. Update `_project/metadata.yml` with the new cover entry:
 
 ```yaml
