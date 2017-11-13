@@ -2,7 +2,7 @@
 
 ## Markdown & Custom Directives
 
-**b-ber** projects are authord in Markdown, using a combination of the CommonMark syntax, along with a custom **b-ber** syntax extensions called "directives". **b-ber** directives are used to create more complex formatting and relationships in the HTML than is possible with Markdown alone.
+**b-ber** projects are authord in Markdown, using a combination of the CommonMark syntax, along with a custom **b-ber** syntax extensions called "directives." **b-ber** directives are used to create more complex formatting and relationships in the HTML than is possible with Markdown alone.
 
 The most common syntax for **b-ber** directives is:
 
@@ -54,7 +54,7 @@ Note that **b-ber** automatically adds some HTML attributes the output such as c
 
 ### Media Directives
 
-**b-ber** offers support for including images, videos, and audio. There are a number of options to chose from, but the default system uses a thumbnails that link to a figures section at the back of the `bodymatter` contents. The links and page order are automatically generated. The reason we developed this system is to maintain design integrity throughout a project to avoid clipped images and strange formatting that can be introduced when a user modifies viewing preferences.
+**b-ber** offers support for including images, videos, and audio. There are a number of options to chose from, but the default system uses a thumbnails that link to a figures section at the back of the `backmatter` contents. The links and page order are automatically generated. The reason we developed this system is to maintain design integrity throughout a project to avoid clipped images and strange formatting that can be introduced when a user modifies their viewing preferences.
 
 #### Figures
 
