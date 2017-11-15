@@ -68,13 +68,15 @@ The `audio` directive also supports an optional caption. Captions are added by e
 
 Add some audio files to the `_media` folder.  Audio files in different formats should all have the same base name.
 
-**Note**: iBooks requires an .m4a file.
+### A Note on File Formats
+
+**b-ber** suggests using a number of different formats to support various build types. For the `web` build, it's best practice to include the `mp3` and `oga` (OGG audio) formats. For Epub builds, iBooks requires an .m4a file to play audio. Note that, for video, the Apple-specific encoding is not required, although this is not the case with audio for iBooks.
 
 ```
 _project/_media
             ├── my-audio.m4a
             ├── my-audio.mp3
-            ├── my-audio.ogg
+            └── my-audio.oga
 ```
 
 Add the `audio` directive to the Markdown.

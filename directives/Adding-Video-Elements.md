@@ -70,7 +70,9 @@ The `video` directive also supports an optional caption. Captions are added by e
 
 Add some video files to the `_media` folder.  Videos in different formats should all have the same base name.
 
-**Note**: iBooks requires an .m4v file.
+### A Note on File Formats
+
+**b-ber** suggests using a number of different formats to support various build types. For the `web` build, it's best practice to include `mp4`, `ogv` (OGG video), and `webm` formats. For Epub builds, Apple suggests that video formats be in the .m4v format to play in iBooks, although .mp4 videos will also work. 
 
 ```
 _project/_media
