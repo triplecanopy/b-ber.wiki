@@ -2,7 +2,7 @@
 
 ## Prerequisites and Dependencies
 
-#### Prerequisites for macOS
+### Prerequisites for macOS
 To begin using **b-ber** you must have Xcode command line tools installed.
 
 1. Verify that Xcode is not already installed
