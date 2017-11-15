@@ -29,13 +29,7 @@ Otherwise, download Xcode on the AppStore [here](https://itunes.apple.com/us/app
 $ xcode-select --install
 ```
 
-Then click Install
-
-#### Windows
-See [here](http://blog.teamtreehouse.com/install-node-js-npm-windows).
-
-#### Linux
-If you are using Linux, we’ll assume you have the proper environment setup for development!
+Then click Install.
 
 ### Dependencies
 
