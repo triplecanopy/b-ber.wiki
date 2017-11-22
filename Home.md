@@ -13,12 +13,13 @@
 
 To get started, click [here](/triplecanopy/b-ber/wiki/getting-started).
 
-To see demo projects produced with **b-ber** that include all of the functionality described in this wiki, click any of the formats below:
+You can already check out some of the features of **b-ber**'s web output [here](http://b-ber.canopycanopycanopy.com).
+
+Demo projects for the following projects which include all of the functionality described in this wiki are forthcoming:
 
 - EPUB 3.0 TK
 - Mobi TK
 - PDF TK
-- Web TK
 - IDML TK
 
 ## Summary of Features
