@@ -59,7 +59,7 @@ Pull requests are always welcome. It's best to send a quick notification to [b-b
 
 ## Code of Conduct
 
-TK
+We ask people to respect the code of conduct which can be read [here](https://github.com/triplecanopy/b-ber/blob/master/code-of-conduct.md).
 
 ## License
 
