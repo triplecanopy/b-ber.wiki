@@ -13,7 +13,7 @@ The `figure` directive will create new XHTML pages for each of the figures encou
 ::: figure:figure-ID source:figure.jpg alt:"My Image"
 ```
 
-## With Caption
+### With Caption
 
 ### Input
 ```
@@ -49,17 +49,17 @@ The `figure` directive will create new XHTML pages for each of the figures encou
 </div>
 ```
 
-### `figure-inline` Directive
+## `figure-inline` Directive
 
 The `figure-inline` will render a full-size image directly in the HTML without creating a link to the figures section of the publication.
 
-#### Input
+### Input
 
 ```md
 ::: figure-inline:figure-ID source:figure.jpg
 ```
 
-#### Output
+### Output
 
 ```html
 <div class="figure__large figure__inline">
@@ -74,7 +74,7 @@ The `figure-inline` will render a full-size image directly in the HTML without c
 </div>
 ```
 
-### Fullbleed Images (`b-ber-reader` only)
+## Fullbleed Images (`b-ber-reader` only)
 
 A fullbleed image (one that stretches the entire width and height of the screen) can be added by adding the `figure__fullbleed` class to the image. 
 
@@ -83,17 +83,17 @@ A fullbleed image (one that stretches the entire width and height of the screen)
 ```
 
 
-### Including Images via Markdown
+## Including Images via Markdown
 
 If you don't wish to use the `figure` or `figure-inline` directive, you can use the default Markdown syntax. Images must be added to the `_book/_images` directory.
 
-## Input
+### Input
 
 ```md
 ![My Image](../images/my-image.jpg)
 ```
 
-## Output
+### Output
 
 ```html
 <p>
