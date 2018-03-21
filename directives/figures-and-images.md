@@ -6,7 +6,7 @@
 
 The `figure` directive will create new XHTML pages for each of the figures encountered in the Markdown, and add these new pages to the `<type>.yml` files automatically during build.
 
-## Without Caption
+### Without Caption
 
 ### Input
 ```
