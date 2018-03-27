@@ -74,12 +74,31 @@ The `figure-inline` will render a full-size image directly in the HTML without c
 </div>
 ```
 
-## Fullbleed Images (`b-ber-reader` only)
+## Fullbleed Images
 
 A fullbleed image (one that stretches the entire width and height of the screen) can be added by adding the `figure__fullbleed` class to the image. 
 
-```
+The `default-theme-serif` and `default-theme-sans` themes contain CSS to style fullbleed images in the `web` and `reader` builds. Custom CSS can be added to treat fullbleed images for the remaining builds.
+
+### Input
+
+```md
 ::: figure-inline:figure-ID source:figure.jpg classes:figure__fullbleed
+```
+
+### Output
+
+```html
+<div class="figure__large figure__inline figure__fullbleed">
+  <figure id="figure-ID">
+    <div class="img-wrap" style="width: 70%; margin: 0 auto;">
+      <img class="portrait" alt="figure.jpg" src="../images/figure.jpg" style="width: 100%; max-width: 100%; height: auto;" />
+      <div class="figcaption" style="width: 100%; max-width: 100%; height: auto;">
+        <p class="small"></p>
+      </div>
+    </div>
+  </figure>
+</div>
 ```
 
 

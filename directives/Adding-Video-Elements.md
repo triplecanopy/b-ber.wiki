@@ -110,18 +110,22 @@ Note that **b-ber** always includes fallback text in case none of the media sour
 
 Add the `video` directive to the Markdown with the video's URL as the `source` attribute. Don't forget to quote the `source` attribute if the URL contains spaces. For remote videos, the `source` attribute must contain the file extension (.mp4, .ogg, etc).
 
-### Supported Third Party Platforms
-
-`b-ber` additionally supports embedding videos from YouTube and Vimeo. Reader support for `iframe`s is very patchy, however.
-
-```
-::: video:my-unique-id source:'https://https://player.vimeo.com/video/1234567890?api=1&player_id=my_iframe_id' poster:poster-image.jpg
-```
-
 ```md
 # My Video
 
 ::: video:my-unique-id source:'http://techslides.com/demos/sample-videos/small.mp4' poster:poster-image.jpg controls:yes
+```
+
+
+### Supported Third Party Platforms
+
+`b-ber` additionally supports embedding videos from YouTube and Vimeo. Reader support for `iframe`s is very patchy, however.
+
+```md
+
+# My Third-Party Video
+
+::: video:my-unique-id source:'https://https://player.vimeo.com/video/1234567890?api=1&player_id=my_iframe_id' poster:poster-image.jpg
 ```
 
 **Note**: iBooks does *not* require .m4v files when videos are hosted remotely.
