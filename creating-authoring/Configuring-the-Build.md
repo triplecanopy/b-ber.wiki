@@ -37,7 +37,7 @@ Supported options are outlined in the table below.
             <td><code>dist</code></td>
             <td><code>project</code></td>
             <td><code>any</code></td>
-            <td>Prefix for the name of the build directory. When building an Epub, the output directory name will be `project-epub`</td>
+            <td>Prefix for the name of the build directory. When building an Epub, the output directory name will be <code>project-epub</code></td>
         </tr>
         <tr>
             <td><code>ibooks_specified_fonts</code></td>
@@ -67,13 +67,19 @@ Supported options are outlined in the table below.
             <td><code>base_url</code></td>
             <td><code>null</code></td>
             <td><code>String</code></td>
-            <td>The base URL to map assets to during the `web` build.</td>
+            <td>The base URL to map assets to during the <code>web</code> build</td>
         </tr>
         <tr>
             <td><code>remote_url</code></td>
             <td><code>null</code></td>
             <td><code>String</code></td>
-            <td>The URL that the project will be served from when deploying the `reader` build</td>
+            <td>The URL that the project will be served from when deploying the <code>reader</code> build</td>
+        </tr>
+        <tr>
+            <td><code>private</code></td>
+            <td><code>null</code></td>
+            <td><code>true | false</code></td>
+            <td>Injects a <code>robots</code> meta tag into the XHTML <code>head</code> elements during build with <code>follow</code>/<code>nofollow</code> and <code>index</code>/<code>noindex</code></td>
         </tr>
     </tbody>
 </table>
@@ -99,4 +105,5 @@ ignore:
   - _fonts/MaterialIcons-Regular.woff2
 base_url: /demos/my-book
 remote_url: https://example.com/
+private: true
 ```
