@@ -7,6 +7,7 @@
 
 ## Creating and Authoring Content
 
+* [Configuring the Build](/triplecanopy/b-ber/wiki/Configuring-the-Build)
 * [Creating a Project](/triplecanopy/b-ber/wiki/creating-content)
 * [Generating New Content](/triplecanopy/b-ber/wiki/generating-new-content)
 * [Authoring & Editing Content](/triplecanopy/b-ber/wiki/authoring-content)
@@ -33,7 +34,6 @@
 
 ## Styling & Theming
 
-* [Configuring the Build](/triplecanopy/b-ber/wiki/Configuring-the-Build)
 * [Adding Custom Styles](/triplecanopy/b-ber/wiki/Adding-Custom-Styles)
 * [Themes](/triplecanopy/b-ber/wiki/Themes)
 * [Themes (b-ber-theme-serif)](/triplecanopy/b-ber/wiki/Themes-b-ber-serif)
