@@ -1,6 +1,8 @@
 # Configuring the Build
 
-The build configuration is set in the `config.yml` file in the project's root directory. Supported options are outlined in the table below.
+The build configuration is set in the `config.yml` file in the project's root directory. Additionally, build-specific configuration files can be added to the project root to override specific settings if needed.
+
+Supported options are outlined in the table below.
 
 
 <table>
@@ -55,5 +57,46 @@ The build configuration is set in the `config.yml` file in the project's root di
             <td><code>Object<any></code></td>
             <td>Define the autoprefixer options to be used when parsing SCSS. See [here](https://github.com/postcss/autoprefixer#options) for details.</td>
         </tr>
+        <tr>
+            <td><code>ignore</code></td>
+            <td><code>null</code></td>
+            <td><code>Array</code></td>
+            <td>Ignores files or folders. Useful when used with build-specific configuration files for omitting unneeded assets</td>
+        </tr>
+        <tr>
+            <td><code>base_url</code></td>
+            <td><code>null</code></td>
+            <td><code>String</code></td>
+            <td>The base URL to map assets to during the `web` build.</td>
+        </tr>
+        <tr>
+            <td><code>remote_url</code></td>
+            <td><code>null</code></td>
+            <td><code>String</code></td>
+            <td>The URL that the project will be served from when deploying the `reader` build</td>
+        </tr>
     </tbody>
 </table>
+
+A sample configuration file is below for your copy/pasting needs :)
+
+```yaml
+env: development
+src: _project
+dist: project
+ibooks_specified_fonts: false
+theme: b-ber-theme-serif
+themes_directory: ./themes
+autoprefixer_options:
+  browsers:
+    - 'last 2 versions'
+    - '> 2%'
+  flexbox: no-2009
+ignore:
+  - _fonts/MaterialIcons-Regular.eot
+  - _fonts/MaterialIcons-Regular.ttf
+  - _fonts/MaterialIcons-Regular.woff
+  - _fonts/MaterialIcons-Regular.woff2
+base_url: /demos/my-book
+remote_url: https://example.com/
+```
