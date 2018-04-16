@@ -50,7 +50,7 @@ body {
 
 ## 3. Create the `index.js`
 
-List all of the assets that you're theme is using here, and define an entry point for the theme.  The entry point is a relative path to the main SCSS file.
+List all of the assets that your theme is using here, and define an entry point for the theme.  The entry point is a relative path to the main SCSS file.
 
 You can copy, paste, and modify the code below for your own `index.js` file:
 
