@@ -58,7 +58,7 @@ Note that **b-ber** automatically adds some HTML attributes the output such as c
 
 #### Figures
 
-The `figure` directive will create new HTML pages for each of the figures encountered in the Markdown, and add these new pages to the `<type>.yml` files automatically during build. A `<type>.yml` file is basically the projects table of contents.
+The `figure` directive will create new HTML pages for each of the figures encountered in the Markdown, and add these new pages to the `<type>.yml` files automatically during build. A `<type>.yml` file is the projects table of contents.
 
 ## Without Caption
 

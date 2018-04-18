@@ -15,7 +15,7 @@
 * [Creating a Project](creating-content.md)
 * [Generating New Content](generating-new-content.md)
 * [Authoring Content](authoring-content.md)
-* [Table of Contents](table-of-contents.md)
+* [Changing the Reading Order](changing-reading-order.md)
 * [Adding a Cover Image](adding-a-cover-image.md)
 
 ## Publishing Your Project

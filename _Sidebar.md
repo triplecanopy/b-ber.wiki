@@ -11,7 +11,7 @@
 * [Creating a Project](/triplecanopy/b-ber/wiki/creating-content)
 * [Generating New Content](/triplecanopy/b-ber/wiki/generating-new-content)
 * [Authoring & Editing Content](/triplecanopy/b-ber/wiki/authoring-content)
-* [Editing the Table of Contents](/triplecanopy/b-ber/wiki/table-of-contents)
+* [Changing the Reading Order](/triplecanopy/b-ber/wiki/changing-reading-order)
 * [Adding a Cover Image](/triplecanopy/b-ber/wiki/adding-a-cover-image)
 * [Adding Metadata](/triplecanopy/b-ber/wiki/adding-metadata)
 
