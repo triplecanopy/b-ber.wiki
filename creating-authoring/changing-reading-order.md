@@ -56,7 +56,7 @@ This does not remove the file from the project. It only prevents it from being l
 
 ```yaml
 - Cover:
-    in_toc: false   # cover
+    in_toc: false # Will not appear in the table of contents
 - Chapter-One
 - Chapter-Two
 ```
@@ -114,6 +114,17 @@ This does not remove the files from the project. It only hides them in the final
 - chapter-1
 - hidden-page:
     linear: false
+- chapter-2
+- chapter-3
+```
+
+You can also combine this the `in_toc` property discussed above.
+
+```yaml
+- chapter-1
+- hidden-page:
+    linear: false
+    in_toc: false
 - chapter-2
 - chapter-3
 ```
