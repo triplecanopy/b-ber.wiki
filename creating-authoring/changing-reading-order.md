@@ -2,9 +2,9 @@
 
 The reading order is the sequence in which files are arranged when viewing the book. The reading order can be set by updating `YAML` files on a per-build basis. This allows you to have content structured differently for Epubs than for Web builds, for example.
 
-File names are included in the `YAML` in the desired reading order. You can also nest content, like sub-chapters in a book. Figures are are the only exception in how they are handled by `b-ber`. 
+File names are included in the `YAML` in the desired reading order. You can also nest content, like sub-chapters in a book. 
 
-Since `b-ber` creates figures pages during the build step, you only need to include a `figures-titlepage` entry in the `YAML` files to indicate where you'd like the figures to be placed. Find more detailed information below.
+**Figures** are are the only exception in how they are handled by `b-ber`. Since `b-ber` creates figures pages during the build step, you only need to include a `figures-titlepage` entry in the `YAML` files to indicate where you'd like the figures to be placed. Find more detailed information below.
 
 ## YAML Entries and the Reading Order
 
