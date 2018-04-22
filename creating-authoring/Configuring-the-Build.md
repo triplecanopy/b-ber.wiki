@@ -81,6 +81,20 @@ Supported options are outlined in the table below.
             <td><code>true | false</code></td>
             <td>Injects a <code>robots</code> meta tag into the XHTML <code>head</code> elements during build with <code>follow</code>/<code>nofollow</code> and <code>index</code>/<code>noindex</code></td>
         </tr>
+        <tr>
+            <td><code>html_minify_options</code></td>
+            <td><code>collapseWhitespace: true</code><br>
+                <code>collapseInlineTagWhitespace: false</code><br>
+                <code>html5: true</code><br>
+                <code>keepClosingSlash: true</code><br>
+                <code>removeAttributeQuotes: false</code><br>
+                <code>removeComments: true</code><br>
+                <code>removeEmptyAttributes: true</code><br>
+                <code>removeScriptTypeAttributes: true</code>
+                </td>
+            <td><code>Object</code></td>
+            <td>HTML minification options during production build. Supports options from the <a href="https://www.npmjs.com/package/html-minifier"><code>html-minifier</code></a> package</td>
+        </tr>
     </tbody>
 </table>
 
