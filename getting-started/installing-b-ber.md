@@ -103,22 +103,33 @@ If errors occur during re-linking, it may be necessary to remove `b-ber/node_mod
 
 This method allows you to run `bber` commands without having to re-link the package each time the JavaScript is edited. 
 
-Add the following to your `.bash_profile` / `.zshrc` / or whichever file is loaded at startup
+1. Add an alias to `bber` as `_bber` in your `.bash_profile` / `.zshrc` / or whichever file is loaded at startup. `.bash_profile` is used an an example below.
+
+**Note**<br>Take notice of the leading underscore in the alias `_bber`
 
 ```
-BBER_DEV_PATH="/path/to/b-ber-create"
-alias bber='${BBER_DEV_PATH}/node_modules/.bin/babel-node ${BBER_DEV_PATH}/src/bber-cli/index.es6'
+$ cd /path/to/bber/repo
+$ echo "alias _bber=\"$(pwd)/packages/b-ber-cli/dsit/index.js\"" >> ~/.bash_profile
 ```
 
-Reload the shell, then test that everything is working.
+2. Reload the shell
+
+```
+$ source ~/.bash_profile
+```
+
+3. Test that everything is working. 
+
+```
+$ _bber
+```
 
 ```console
-$ bber # If everything went well, the `bber` command is now available, and you should see the following output
 
     Usage: bber <command> [options]
 
     Where <command> is one of:
-
+    
     ...
 ```
 
