@@ -109,7 +109,7 @@ This method allows you to run `bber` commands without having to re-link the pack
 
 ```
 $ cd /path/to/bber/repo
-$ echo "alias _bber=\"$(pwd)/packages/b-ber-cli/dsit/index.js\"" >> ~/.bash_profile
+$ echo "alias _bber=\"$(pwd)/packages/b-ber-cli/dist/index.js\"" >> ~/.bash_profile
 ```
 
 2. Reload the shell
