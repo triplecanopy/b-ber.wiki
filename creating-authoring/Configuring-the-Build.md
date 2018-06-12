@@ -18,31 +18,31 @@ Supported options are outlined in the table below.
         <tr>
             <td><code>env</code></td>
             <td><code>development</code></td>
-            <td><code>development | production</code></td>
-            <td>Current build environemnt</td>
+            <td><code>String&lt;development | production&gt;</code></td>
+            <td>Current build environment</td>
         </tr>
         <tr>
             <td><code>theme</code></td>
             <td><code>b-ber-theme-serif</code></td>
-            <td><code>any</code></td>
+            <td><code>String</code></td>
             <td>Name of the current theme. Must map to a name of a directory in the <code>themes</code> directory.</td>
         </tr>
         <tr>
             <td><code>src</code></td>
             <td><code>_project</code></td>
-            <td><code>any</code></td>
+            <td><code>String</code></td>
             <td>Name of the source directory</td>
         </tr>
         <tr>
             <td><code>dist</code></td>
             <td><code>project</code></td>
-            <td><code>any</code></td>
+            <td><code>String</code></td>
             <td>Prefix for the name of the build directory. When building an Epub, the output directory name will be <code>project-epub</code></td>
         </tr>
         <tr>
             <td><code>ibooks_specified_fonts</code></td>
             <td><code>false</code></td>
-            <td><code>true | false</code></td>
+            <td><code>Bool</code></td>
             <td>Sets the <code>ibooks:specified-fonts</code> option in the <code>content.opf</code>. Set this to <code>true</code> if you're including custom fonts.</td>
         </tr>
         <tr>
@@ -59,8 +59,8 @@ Supported options are outlined in the table below.
         </tr>
         <tr>
             <td><code>ignore</code></td>
-            <td><code>null</code></td>
-            <td><code>Array</code></td>
+            <td><code>[]</code></td>
+            <td><code>Array&lt;String&gt;</code></td>
             <td>Ignores files or folders. Useful when used with build-specific configuration files for omitting unneeded assets</td>
         </tr>
         <tr>
@@ -70,30 +70,58 @@ Supported options are outlined in the table below.
             <td>The base URL to map assets to during the <code>web</code> build</td>
         </tr>
         <tr>
+            <td><code>base_path</code></td>
+            <td><code>null</code></td>
+            <td><code>String</code></td>
+            <td>The path that will be appended to the URL for the <code>reader</code> build</td>
+        </tr>
+        <tr>
             <td><code>remote_url</code></td>
             <td><code>null</code></td>
             <td><code>String</code></td>
-            <td>The URL that the project will be served from when deploying the <code>reader</code> build</td>
+            <td>The URL where the project is hosted for the <code>reader</code> build</td>
+        </tr>
+        <tr>
+            <td><code>reader_url</code></td>
+            <td><code>null</code></td>
+            <td><code>String</code></td>
+            <td>The URL where the remote <code>reader</code> build is located</td>
+        </tr>
+        <tr>
+            <td><code>bucket_url</code></td>
+            <td><code>null</code></td>
+            <td><code>String</code></td>
+            <td>The S3 bucket URL where the remote project is located. Used during the <code>deploy</code> task</td>
         </tr>
         <tr>
             <td><code>private</code></td>
             <td><code>null</code></td>
-            <td><code>true | false</code></td>
+            <td><code>Bool</code></td>
             <td>Injects a <code>robots</code> meta tag into the XHTML <code>head</code> elements during build with <code>follow</code>/<code>nofollow</code> and <code>index</code>/<code>noindex</code></td>
         </tr>
         <tr>
-            <td><code>html_minify_options</code></td>
-            <td><code>collapseWhitespace: true</code><br>
-                <code>collapseInlineTagWhitespace: false</code><br>
-                <code>html5: true</code><br>
-                <code>keepClosingSlash: true</code><br>
-                <code>removeAttributeQuotes: false</code><br>
-                <code>removeComments: true</code><br>
-                <code>removeEmptyAttributes: true</code><br>
-                <code>removeScriptTypeAttributes: true</code>
-                </td>
+            <td><code>builds</code></td>
+            <td><code>null</code></td>
+            <td><code>Array&lt;Object&lt;label: String, url: String&gt;&gt;</code></td>
+            <td>Label and URL for remotely hosted downloads</td>
+        </tr>
+        <tr>
+            <td><code>epub | mobi | pdf | reader | sample | web</code></td>
+            <td><code>null</code></td>
             <td><code>Object</code></td>
-            <td>HTML minification options during production build. Supports options from the <a href="https://www.npmjs.com/package/html-minifier"><code>html-minifier</code></a> package</td>
+            <td>Custom build specific configuration settings. Accepts all properties of the main configuration file</td>
+        </tr>
+        <tr>
+            <td><code>remote_javascripts</code></td>
+            <td><code>null</code></td>
+            <td><code>Array<String></code></td>
+            <td>Remotely hosted JavaScripts. URLs added here will be injected into the HTML before the closing <code>body</code> tag</td>
+        </tr>
+        <tr>
+            <td><code>remote_stylesheets</code></td>
+            <td><code>null</code></td>
+            <td><code>Array<String></code></td>
+            <td>Remotely hosted stylesheets. URLs added here will be injected into the HTML's <code>head</code> element</td>
         </tr>
     </tbody>
 </table>
@@ -113,11 +141,40 @@ autoprefixer_options:
     - '> 2%'
   flexbox: no-2009
 ignore:
-  - _fonts/MaterialIcons-Regular.eot
-  - _fonts/MaterialIcons-Regular.ttf
-  - _fonts/MaterialIcons-Regular.woff
-  - _fonts/MaterialIcons-Regular.woff2
+  - _project/_fonts/
+  - _project/_images/my-image.jpg
 base_url: /demos/my-book
+base_path: /demos/my-book
+reader_url: https://s3.amazonaws.com/my-bucket/my-object/project-reader
+remote_url: https://s3.amazonaws.com/my-bucket/my-object
+bucket_url: s3://my-bucket/my-object
 remote_url: https://example.com/
-private: true
+private: false
+remote_javascripts: 
+  - https://my-analytics.js
+remote_stylesheets: 
+  - https://my-remote-styles-1.css
+  - https://my-remote-styles-2.css
+builds:
+  -
+    url: https://s3.amazonaws.com/my-bucket/my-object/my-book.epub
+    label: My Book (Epub Version)
+  -
+    url: https://s3.amazonaws.com/my-bucket/my-object/my-book.pdf
+    label: My Book (PDF Version)
+
+
+# Build-specific settings
+epub:
+  theme: b-ber-theme-sans
+
+reader:
+  private: true
+  ignore:
+    - _project/_images/my-image.jpg
+    - _project/_images/another-image.jpg
+
+web: 
+  remote_javascripts: 
+    - https://my-analytics.js
 ```
