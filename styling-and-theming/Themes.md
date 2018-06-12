@@ -23,13 +23,12 @@ When creating custom themes, it's necessary to include styles for syntax highlig
 **b-ber** Comes with a `serif` and `sans-serif` theme.  Change them using the `theme` command on the CLI.
 
 ```sh
-$ bber theme --list
+$ bber theme list
 
-The following themes are available:
-  ✔ b-ber-theme-serif
-  - b-ber-theme-sans
-  - another-test-theme
-  - my-test-theme
+b-ber info The following themes are available:
+b-ber info 
+      ✓ b-ber-theme-serif
+      ○ b-ber-theme-sans
 ```
 
 ```sh

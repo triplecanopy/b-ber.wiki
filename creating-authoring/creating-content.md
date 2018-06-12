@@ -3,7 +3,7 @@
 If **b-ber** has been installed globally, you can begin your new project anywhere in your file system. Launch Terminal and navigate to where you would like your project to be stored. Then type:
 
 ```sh
-$ bber create --name="my-project"
+$ bber new "my-project"
 ```
 
 ## What's Generated on `create`
@@ -39,7 +39,7 @@ Images for the project. (**b-ber** does not currently support external image lin
 
 **b-ber** includes a set of default styles (a default "theme").
 
-When creating a new project, **b-ber** will copy over the active theme's `_settings.scss` file to the `_project/_stylesheets/<theme name>/` directory, and create a blank `_overrides.scss` in the same directory. This also occurs when a user switches themes on the command line using `$ bber --set=<theme name>`
+When creating a new project, **b-ber** will copy over the active theme's `_settings.scss` file to the `_project/_stylesheets/<theme name>/` directory, and create a blank `_overrides.scss` in the same directory. This also occurs when a user switches themes on the command line using `$ bber set <theme name>`
 
 The base styles (font-family, colors, etc) can be overridden in `_project/_stylesheets/_settings.scss`, and additional custom styles can be added to `_project/_stylesheets/_overrides.scss`.
 
