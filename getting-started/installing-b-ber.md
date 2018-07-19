@@ -71,12 +71,12 @@ $ lerna bootstrap
 
 ### Link the `bber` Command Line Tools
 
-To use to the `bber` CLI commands, either `npm link` ❶, or create a bash alias ❷ to, the the `b-ber-create` package.
+To use to the `bber` CLI commands, either `npm link` ❶, or create a bash alias ❷ to, the the `b-ber-cli` package.
 
 #### ❶ `npm link` Method
 
 ```console
-$ cd b-ber/packages/b-ber-create
+$ cd b-ber/packages/b-ber-cli
 $ npm link
 $ bber # If everything went well, the `bber` command is now available, and you should see the following output
 
@@ -91,13 +91,13 @@ $ bber # If everything went well, the `bber` command is now available, and you s
 Make sure to un-link `bber` before pulling any new changes.
 
 ```console
-$ npm rm -g b-ber-create
+$ npm rm -g b-ber-cli
 $ git pull origin master
 ```
 
 Once changes have been pulled, its necessary to re-install dependencies before re-linking.  
 
-If errors occur during re-linking, it may be necessary to remove `b-ber/node_modules` and `b-ber/packages/b-ber-create/node_modules`
+If errors occur during re-linking, it may be necessary to remove `b-ber/node_modules` and `b-ber/packages/b-ber-cli/node_modules`
 
 #### ❷ `bash` Alias Method
 
