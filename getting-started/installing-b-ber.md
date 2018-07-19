@@ -17,19 +17,19 @@ $ npm rm -g @canopycanopycanopy/b-ber-cli \
             @canopycanopycanopy/b-ber-themes
 ```
 
-2. Install the latest **canary** `b-ber`
+2. Install the latest **canary** `b-ber`. Replace `[LATEST CANARY VERSION]` in each of the lines below with the version number of the latest canary release (which can be found by visiting a [package page](https://www.npmjs.com/package/@canopycanopycanopy/b-ber-lib) and looking under **Current Tags > Canary**); e.g., `@canopycanopycanopy/b-ber-lib@0.1.0-alpha.5448342b`.
 
 ```
-$ npm i -g @canopycanopycanopy/b-ber-cli@canary \
-           @canopycanopycanopy/b-ber-grammar@canary \
-           @canopycanopycanopy/b-ber-lib@canary \
-           @canopycanopycanopy/b-ber-logger@canary \
-           @canopycanopycanopy/b-ber-reader@canary \
-           @canopycanopycanopy/b-ber-resources@canary \
-           @canopycanopycanopy/b-ber-shapes@canary \
-           @canopycanopycanopy/b-ber-tasks@canary \
-           @canopycanopycanopy/b-ber-templates@canary \
-           @canopycanopycanopy/b-ber-themes@canary
+$ npm i -g @canopycanopycanopy/b-ber-cli@[LATEST CANARY VERSION] \
+           @canopycanopycanopy/b-ber-grammar@[LATEST CANARY VERSION] \
+           @canopycanopycanopy/b-ber-lib@[LATEST CANARY VERSION] \
+           @canopycanopycanopy/b-ber-logger@[LATEST CANARY VERSION] \
+           @canopycanopycanopy/b-ber-reader@[LATEST CANARY VERSION] \
+           @canopycanopycanopy/b-ber-resources@[LATEST CANARY VERSION] \
+           @canopycanopycanopy/b-ber-shapes@[LATEST CANARY VERSION] \
+           @canopycanopycanopy/b-ber-tasks@[LATEST CANARY VERSION] \
+           @canopycanopycanopy/b-ber-templates@[LATEST CANARY VERSION] \
+           @canopycanopycanopy/b-ber-themes@[LATEST CANARY VERSION]
 ```
 
 More updates coming soon.
