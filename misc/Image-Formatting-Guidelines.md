@@ -1,5 +1,3 @@
-# Image Formatting Guidelines
-
 ## General
 - JPG, Maximum Quality, 72 DPI
 - PNG or GIF if the image needs a transparent background
@@ -24,4 +22,4 @@ sample_project-chapter-1-1.jpg
 
 ## Cover Image
 
-The cover image follows the same rules as general images above.
+The cover image follows the same rules as general images above. Our recommended size is `1600px x 2400px`.
