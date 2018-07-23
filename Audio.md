@@ -1,10 +1,4 @@
-# Audio
-
-Audio files can be added to a project using either the `audio` or `audio-inline` directives. Audio files can be hosted either locally or remotely.
-
-## Overview
-
-The behaviour of the `audio` and `audio-inline` directives mimics that of the `video` and `video-inline` directives.
+Audio files can be added to a project using either the `audio` or `audio-inline` directives. Audio files can be hosted either locally or remotely. The behavior of the `audio` and `audio-inline` directives mimics that of the `video` and `video-inline` directives.
 
 ## Directive Syntax
 
