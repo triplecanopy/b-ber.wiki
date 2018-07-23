@@ -1,5 +1,3 @@
-# Changing the Reading Order
-
 The reading order is the sequence in which files are arranged when viewing the book. The reading order can be set by updating `YAML` files on a per-build basis. This allows you to have content structured differently for Epubs than for Web builds, for example.
 
 File names are included in the `YAML` in the desired reading order. You can also nest content, like sub-chapters in a book. 
@@ -31,7 +29,6 @@ Do not include the file extension when listing items here manually.
 - Chapter-Two
 ```
 
-
 ## Setting the Reading Order of Figures
 
 `b-ber` creates figures pages during the build process. Each `figure` directive it encounters will be added to a list of illustrations. You can set the order of the list of illustrations by adding the `figures-titlepage` property to the `<type>.yml` files.
@@ -45,7 +42,6 @@ Do not include the file extension when listing items here manually.
 ```
 
 It is not possible to change the order of the figures as they appear in the figures section, however, `b-ber` guarantees that they will be included in the same order as they are encountered in the project's Markdown files.
-
 
 ## Hiding Content from the Table of Contents
 
