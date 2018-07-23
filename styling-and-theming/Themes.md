@@ -1,5 +1,3 @@
-# **b-ber** Themes
-
 **b-ber** comes packaged with two themes, `b-ber-theme-serif` and `b-ber-theme-sans`.  A user can activate a theme on the command line using the `bber theme` command.
 
 When a theme is activated, it does three things:
