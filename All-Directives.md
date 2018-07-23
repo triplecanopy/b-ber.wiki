@@ -1,6 +1,3 @@
-
-# All Directives
-
 * [`halftitlepage`](#halftitlepage)
 * [`titlepage`](#titlepage)
 * [`dedication`](#dedication)
