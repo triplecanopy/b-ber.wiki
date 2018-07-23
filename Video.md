@@ -1,7 +1,3 @@
-# Videos
-
-## Overview
-
 Videos can be added to a project using either the `video` or `video-inline` directives.  Video files can be hosted either locally or remotely.
 
 ## Directive Syntax
