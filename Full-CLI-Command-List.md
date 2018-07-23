@@ -1,5 +1,3 @@
-# b-ber Command Line
-
 Making a book will only typically only consist of the `create`, `generate`, and `build` commands. For more granular control, it's possible to run helper commands from the CLI.
 
 ## Logging Output
