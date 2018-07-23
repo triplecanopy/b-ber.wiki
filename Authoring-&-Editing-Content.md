@@ -1,5 +1,3 @@
-# Authoring Content
-
 ## Markdown & Custom Directives
 
 **b-ber** projects are authord in Markdown, using a combination of the CommonMark syntax, along with a custom **b-ber** syntax extensions called "directives." **b-ber** directives are used to create more complex formatting and relationships in the HTML than is possible with Markdown alone.
