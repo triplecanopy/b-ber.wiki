@@ -1,6 +1,6 @@
-# Installing b-ber
+## Basic Installation
 
-# `b-ber` is now Available on `npm`!
+### npm
 
 1. Remove any existing `b-ber`s:
 
@@ -36,7 +36,7 @@ More updates coming soon.
 
 ---
 
-## Basic
+## Basic Installation
 
 ### With `npm`
 
