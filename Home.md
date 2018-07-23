@@ -56,7 +56,7 @@ Issues should be [reported](https://github.com/triplecanopy/b-ber/issues) at the
 
 ## Contribution Guidelines
 
-Pull requests are welcome. If you plan on making a contributing to b-ber's development and making a pull request, please send a notification to [b-ber@canopycanopycanopy.com](mailto:b-ber@canopycanopycanopy.com) so that we are aware of work that you are doing. There is no explicit style-guide, but a style of coding that's consistent with the existing codebase should be maintained.
+Pull requests are welcome. If you plan to contribute to b-ber's development please send a notification to [b-ber@canopycanopycanopy.com](mailto:b-ber@canopycanopycanopy.com), so that we are aware of work that you are doing. There is no explicit style-guide, but a style of coding that's consistent with the existing codebase should be maintained.
 
 ## Code of Conduct
 
