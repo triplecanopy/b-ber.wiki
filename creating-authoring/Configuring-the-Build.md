@@ -1,5 +1,3 @@
-# Configuring the Build
-
 The build configuration is set in the `config.yml` file in the project's root directory. Additionally, build-specific configuration files can be added to the project root to override specific settings if needed.
 
 Supported options are outlined in the table below.
@@ -126,7 +124,7 @@ Supported options are outlined in the table below.
     </tbody>
 </table>
 
-A sample configuration file is below for your copy/pasting needs :)
+A sample configuration file is below for your copy and pasting needs:
 
 ```yaml
 env: development
