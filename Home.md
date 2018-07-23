@@ -52,11 +52,11 @@ Demo projects for the following projects which include all of the functionality 
 
 ## Reporting Bugs
 
-Issues should be [reported](https://github.com/triplecanopy/b-ber/issues) at the b-ber project repository on GitHub and be as descriptive as possible. Everyone is asked to use the issue template when creating a new issue. Issues should be tagged with the appropriately scoped label (b-ber/create, b-ber/theme, etc.) if it's clear where the issue originates. Other labels (bug, enhancement, etc.) should also be used when applicable.
+Issues should be [reported](https://github.com/triplecanopy/b-ber/issues) at the b-ber project repository on GitHub and be as descriptive as possible. Please use the template when creating a new issue. Issues should be tagged with the appropriately scoped label (b-ber/create, b-ber/theme, etc.) if it's clear where the issue originates. Other labels (bug, enhancement, etc.) should also be used when applicable.
 
 ## Contribution Guidelines
 
-Pull requests are always welcome. It's best to send a quick notification to [b-ber@canopycanopycanopy.com](mailto:b-ber@canopycanopycanopy.com) in case you would like to contribute so that we are aware of work that you are doing. There is no explicit styleguide, but a style of coding that's consistent with the existing codebase should be maintained.
+Pull requests are welcome. If you plan on making a contributing to b-ber's development and making a pull request, please send a notification to [b-ber@canopycanopycanopy.com](mailto:b-ber@canopycanopycanopy.com) so that we are aware of work that you are doing. There is no explicit style-guide, but a style of coding that's consistent with the existing codebase should be maintained.
 
 ## Code of Conduct
 
@@ -64,5 +64,5 @@ We ask people to respect the code of conduct which can be read [here](https://gi
 
 ## License
 
-TK
+[GNU GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html)
 
