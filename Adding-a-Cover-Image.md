@@ -1,9 +1,6 @@
-# Cover Image
-
 A `cover.xhtml` file is created by **b-ber** and added to the output folder (`project-<type>`) during build.  An entry for the cover image page is also added to the `<type>.yml` file so that it appears in the book's flow.
 
 If there is no cover image specified, one will be generated automatically.
-
 
 To add a new cover image:
 
