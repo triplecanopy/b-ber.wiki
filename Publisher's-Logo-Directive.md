@@ -1,6 +1,6 @@
 The `publishers-logo` directive can be used in the [colophon](https://github.com/triplecanopy/b-ber/blob/master/Demos/my-project/_project/_markdown/project-name_colophon.md).
 
-**Input**
+## Input
 ```
 ::: logo:publishers-logo source:default-publishers-logo.jpg alt:"My Logo"
 ```
