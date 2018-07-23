@@ -1,5 +1,3 @@
-# Custom JavaScript
-
 New projects are initialized with a single JavaScript file that normalizes some e-reader behaviour. The JavaScript can be modified and adapted.
 
 ## Remove Links from Pop-ups in iBooks
