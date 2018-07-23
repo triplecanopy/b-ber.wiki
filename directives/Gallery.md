@@ -1,5 +1,3 @@
-# `gallery` Directive
-
 A `gallery` directive can be used to insert an array of media elements into a containing `figure`. Custom JavaScript and CSS can be applied on a per-build basis to customize the look of the gallery, and can be used with third party tools to create carousels.
 
 The example below assumes that there both the image and video assets exist in the appropriate build directories.
