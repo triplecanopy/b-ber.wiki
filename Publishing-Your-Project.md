@@ -1,5 +1,3 @@
-# Publishing Your Project
-
 To output a project to various formats, you will use the `build` command.
 
 ## All formats
