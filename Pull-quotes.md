@@ -1,5 +1,3 @@
-# `pullquote` Directive
-
 A `pullquote` directive can be used to easily insert excerpts with citations in the text. Note that the `pullquote`'s `citation` attribute accepts Markdown.
 
 ## Input
