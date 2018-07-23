@@ -1,5 +1,3 @@
-# Generating New Content
-
 To create additional HTML pages for your project, use the `generate` command from the command line:
 
 ```sh
