@@ -24,8 +24,8 @@
 
  * [All Directives](/triplecanopy/b-ber/wiki/all-directives)
  * [Figures & Images](/triplecanopy/b-ber/wiki/figures-and-images)
- * [Video](/triplecanopy/b-ber/wiki/Audio)
- * [Audio](/triplecanopy/b-ber/wiki/Video)
+ * [Video](/triplecanopy/b-ber/wiki/Video)
+ * [Audio](/triplecanopy/b-ber/wiki/Audio)
  * [Pull-Quotes](/triplecanopy/b-ber/wiki/Pull-Quote-Directive)
  * [Dialogue ](/triplecanopy/b-ber/wiki/dialogue-directive)
  * [Gallery](/triplecanopy/b-ber/wiki/Gallery)
