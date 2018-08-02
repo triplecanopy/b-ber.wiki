@@ -1,4 +1,27 @@
-New projects are initialized with a single JavaScript file that normalizes some e-reader behaviour. The JavaScript can be modified and adapted.
+New projects are initialised with a single JavaScript file that normalises some e-reader behaviour and provides helpers for other reading environments. The JavaScript can be modified and adapted.
+
+## DOM Ready
+
+Scripts that must fire once the DOM is ready should use the `domReady` function provided in a new project's `application.js`. 
+
+```js
+// Examples for using the domReady function:
+//
+// domReady(fn)
+// domReady(function() {})
+// domReady(fn, context)
+// domReady(function(context) {}, ctx)
+```
+
+This will ensure that the scripts run in all environments, including the b-ber-reader, and e-readers that support JavaScript.
+
+```js
+function domReadyHandler() {
+    console.log('DOM is ready')
+}
+
+domReady(domReadyHandler)
+```
 
 ## Remove Links from Pop-ups in iBooks
 
@@ -22,5 +45,5 @@ function main() {
     }
 }
 
-window.addEventListener('load', main, false)
+domReady(main)
 ```
