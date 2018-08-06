@@ -29,6 +29,7 @@
  * [Pull-Quotes](/triplecanopy/b-ber/wiki/Pull-quotes)
  * [Dialogue ](/triplecanopy/b-ber/wiki/dialogue-directive)
  * [Gallery](/triplecanopy/b-ber/wiki/Gallery)
+ * [Spread](/triplecanopy/b-ber/wiki/Spread)
  * [Publisher Logo Directive](/triplecanopy/b-ber/wiki/Logo-Directive)
  * [Footnotes](/triplecanopy/b-ber/wiki/Adding-Footnotes)
 
