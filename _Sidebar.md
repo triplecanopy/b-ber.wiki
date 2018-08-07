@@ -17,7 +17,7 @@
 
 ## Publishing Your Project
 * [Formats](/triplecanopy/b-ber/wiki/formats)
-* [Publish Your Project](/triplecanopy/b-ber/wiki/Publishing-Your-Project)
+* [Publishing Your Project](/triplecanopy/b-ber/wiki/Publishing-Your-Project)
 * [Full CLI Command List](/triplecanopy/b-ber/wiki/Full-CLI-Command-List)
 
 ## Directives
