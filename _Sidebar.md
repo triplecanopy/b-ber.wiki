@@ -8,37 +8,37 @@
 ## Creating and Authoring Content
 
 * [Configuring the Build](/triplecanopy/b-ber/wiki/Configuring-the-Build)
-* [Creating a Project](/triplecanopy/b-ber/wiki/creating-content)
+* [Creating Content](/triplecanopy/b-ber/wiki/creating-content)
 * [Generating New Content](/triplecanopy/b-ber/wiki/generating-new-content)
-* [Authoring & Editing Content](/triplecanopy/b-ber/wiki/authoring-content)
-* [Changing the Reading Order](/triplecanopy/b-ber/wiki/changing-reading-order)
+* [Authoring & Editing Content](/triplecanopy/b-ber/wiki/Authoring-&-Editing-Content)
+* [Changing the Reading Order](/triplecanopy/b-ber/wiki/Changing-the-Reading-Order)
 * [Adding a Cover Image](/triplecanopy/b-ber/wiki/adding-a-cover-image)
 * [Adding Metadata](/triplecanopy/b-ber/wiki/adding-metadata)
 
 ## Publishing Your Project
 * [Formats](/triplecanopy/b-ber/wiki/formats)
-* [Publish](/triplecanopy/b-ber/wiki/publish)
-* [Full CLI Command List](/triplecanopy/b-ber/wiki/CLI-Command-List)
+* [Publish Your Project](/triplecanopy/b-ber/wiki/Publishing-Your-Project)
+* [Full CLI Command List](/triplecanopy/b-ber/wiki/Full-CLI-Command-List)
 
 ## Directives
 
  * [All Directives](/triplecanopy/b-ber/wiki/all-directives)
- * [Figures & Images](/triplecanopy/b-ber/wiki/figures-and-images)
+ * [Figures & Images](/triplecanopy/b-ber/wiki/Figures-&-Images)
  * [Video](/triplecanopy/b-ber/wiki/Video)
  * [Audio](/triplecanopy/b-ber/wiki/Audio)
  * [Pull-Quotes](/triplecanopy/b-ber/wiki/Pull-quotes)
- * [Dialogue ](/triplecanopy/b-ber/wiki/dialogue-directive)
+ * [Dialogue ](/triplecanopy/b-ber/wiki/Dialogue)
  * [Gallery](/triplecanopy/b-ber/wiki/Gallery)
  * [Spread](/triplecanopy/b-ber/wiki/Spread)
- * [Publisher Logo Directive](/triplecanopy/b-ber/wiki/Logo-Directive)
- * [Footnotes](/triplecanopy/b-ber/wiki/Adding-Footnotes)
+ * [Publisher's Logo](/triplecanopy/b-ber/wiki/Publisher's-Logo-Directive)
+ * [Footnotes](/triplecanopy/b-ber/wiki/Footnotes)
 
 ## Styling & Theming
 
 * [Adding Custom Styles](/triplecanopy/b-ber/wiki/Adding-Custom-Styles)
 * [Themes](/triplecanopy/b-ber/wiki/Themes)
-* [Themes (b-ber-theme-serif)](/triplecanopy/b-ber/wiki/Themes-b-ber-serif)
-* [Themes (b-ber-theme-sans)](/triplecanopy/b-ber/wiki/Themes-b-ber-sans)
+* [Themes: Serif](/triplecanopy/b-ber/wiki/Theme:-Serif)
+* [Themes: Sans](/triplecanopy/b-ber/wiki/Theme:-Sans)
 * [Creating Custom Themes](/triplecanopy/b-ber/wiki/Creating-Custom-Themes)
 
 ## Misc
