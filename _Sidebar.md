@@ -23,22 +23,26 @@
 ## Directives
 
  * [All Directives](/triplecanopy/b-ber/wiki/all-directives)
- * [Figures & Images](/triplecanopy/b-ber/wiki/Figures-&-Images)
- * [Video](/triplecanopy/b-ber/wiki/Video)
- * [Audio](/triplecanopy/b-ber/wiki/Audio)
- * [Pull-Quotes](/triplecanopy/b-ber/wiki/Pull-quotes)
- * [Dialogue ](/triplecanopy/b-ber/wiki/Dialogue)
- * [Gallery](/triplecanopy/b-ber/wiki/Gallery)
- * [Spread](/triplecanopy/b-ber/wiki/Spread)
- * [Publisher's Logo](/triplecanopy/b-ber/wiki/Publisher's-Logo-Directive)
- * [Footnotes](/triplecanopy/b-ber/wiki/Footnotes)
+ * Text
+   * [Pull-Quotes](/triplecanopy/b-ber/wiki/Pull-quotes)
+   * [Dialogue ](/triplecanopy/b-ber/wiki/Dialogue)
+   * [Footnotes](/triplecanopy/b-ber/wiki/Footnotes)
+ * Media
+   * [Figures & Images](/triplecanopy/b-ber/wiki/Figures-&-Images)
+   * [Video](/triplecanopy/b-ber/wiki/Video)
+   * [Audio](/triplecanopy/b-ber/wiki/Audio)
+   * [Gallery](/triplecanopy/b-ber/wiki/Gallery)
+* Misc
+   * [Spread](/triplecanopy/b-ber/wiki/Spread)
+   * [Publisher's Logo](/triplecanopy/b-ber/wiki/Publisher's-Logo-Directive)
+ 
 
 ## Styling & Theming
 
 * [Adding Custom Styles](/triplecanopy/b-ber/wiki/Adding-Custom-Styles)
 * [Themes](/triplecanopy/b-ber/wiki/Themes)
-* [Themes: Serif](/triplecanopy/b-ber/wiki/Theme:-Serif)
-* [Themes: Sans](/triplecanopy/b-ber/wiki/Theme:-Sans)
+  * [Themes: Serif](/triplecanopy/b-ber/wiki/Theme:-Serif)
+  * [Themes: Sans](/triplecanopy/b-ber/wiki/Theme:-Sans)
 * [Creating Custom Themes](/triplecanopy/b-ber/wiki/Creating-Custom-Themes)
 
 ## Misc
