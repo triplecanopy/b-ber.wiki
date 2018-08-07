@@ -121,6 +121,12 @@ Supported options are outlined in the table below.
             <td><code>Array<String></code></td>
             <td>Remotely hosted stylesheets. URLs added here will be injected into the HTML's <code>head</code> element</td>
         </tr>
+        <tr>
+            <td><code>ui_options</code></td>
+            <td><code>'navigation': { 'header_icons': {'info': true, 'home': true, 'downloads': true, 'toc': true}, 'footer_icons': {'chapter': false, 'page': true}}</code></td>
+            <td><code>Object<any></code></td>
+            <td>Define display settings for ui header and footer nav icons. Object labels accept boolean values.</td>
+        </tr>
     </tbody>
 </table>
 
@@ -175,4 +181,15 @@ reader:
 web: 
   remote_javascripts: 
     - https://my-analytics.js
+
+ui_options:
+  navigation:
+    header_icons:
+      home: true
+      toc : true
+      downloads : true
+      info: true
+    footer_icons: 
+      page : true
+      chapter : true
 ```
