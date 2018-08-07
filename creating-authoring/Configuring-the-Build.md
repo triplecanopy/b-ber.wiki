@@ -125,7 +125,7 @@ Supported options are outlined in the table below.
             <td><code>ui_options</code></td>
             <td><code>'navigation': { 'header_icons': {'info': true, 'home': true, 'downloads': true, 'toc': true}, 'footer_icons': {'chapter': false, 'page': true}}</code></td>
             <td><code>Object<any></code></td>
-            <td>Define display settings for ui header and footer nav icons. Object labels accept boolean values.</td>
+            <td>Defines UI display settings for <code>header</code> and <code>footer</code> navigation icons in the <code>reader</code> build. Object labels accept boolean values</td>
         </tr>
     </tbody>
 </table>
