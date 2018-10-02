@@ -41,7 +41,5 @@ Calibre must be added to your system path in order to enable its usage.
 example:
 
 ```bash
-//.bash_profile
-
 export PATH=$PATH:/Applications/calibre.app/Contents/MacOS
 ```
