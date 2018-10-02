@@ -36,11 +36,12 @@ Then click Install.
 1. Install yarn using your preferred method [here](https://yarnpkg.com/lang/en/docs/install/)
 1. Install calibre from [here](https://calibre-ebook.com/download)
 
-`bber` is dependent on a calibre cli command `ebook-convert`. 
+*b-ber* is dependent on a Calibre CLI command `ebook-convert`. 
 Calibre must be added to your system path in order to enable its usage. 
 example:
 
 ```bash
-export PATH=$PATH:/Applications/calibre.app/Contents/MacOS
+//.bash_profile
 
+export PATH=$PATH:/Applications/calibre.app/Contents/MacOS
 ```
