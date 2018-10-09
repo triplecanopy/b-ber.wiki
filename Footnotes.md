@@ -4,7 +4,7 @@ Footnotes should be placed at the end of the markdown file. During build, **b-be
 
 ```md
 <!-- chapter-one.md -->
-Here is some text[^1]. Here is some more text[^2].
+Here is some text.[^1] Here is some more text.[^2]
 
 [^1]: Here is the text for footnote one.
 [^2]: Here is the text for footnote two.
