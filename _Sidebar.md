@@ -7,11 +7,11 @@
 
 ## Creating and Authoring Content
 
-* [Configuring the Build](/triplecanopy/b-ber/wiki/Configuring-the-Build)
 * [Creating Content](/triplecanopy/b-ber/wiki/creating-content)
 * [Generating New Content](/triplecanopy/b-ber/wiki/generating-new-content)
 * [Authoring & Editing Content](/triplecanopy/b-ber/wiki/Authoring-&-Editing-Content)
 * [Changing the Reading Order](/triplecanopy/b-ber/wiki/Changing-the-Reading-Order)
+* [Configuring the Build](/triplecanopy/b-ber/wiki/Configuring-the-Build)
 * [Adding a Cover Image](/triplecanopy/b-ber/wiki/adding-a-cover-image)
 * [Adding Metadata](/triplecanopy/b-ber/wiki/adding-metadata)
 
