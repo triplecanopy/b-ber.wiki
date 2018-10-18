@@ -2,7 +2,7 @@ New projects are initialised with a single JavaScript file that normalises some 
 
 ## DOM Ready
 
-Scripts that must fire once the DOM is ready should use the `domReady` function provided in a new project's `application.js`. 
+Scripts that must fire once the DOM is ready should use the `domReady` function provided in a new project's `application.js`.
 
 ```js
 // Examples for using the domReady function:
@@ -23,25 +23,34 @@ function domReadyHandler() {
 domReady(domReadyHandler)
 ```
 
+To target a specific environment, a user can access the `env` property of the global `window.bber` object:
+
+```js
+function doNotRunInReaderBuilds() {
+    if (window.bber.env === 'reader') return
+    console.log('Not a reader build')
+}
+```
+
 ## Remove Links from Pop-ups in iBooks
 
 ```js
 function clicked(e) {
     // Images wrapped in links still behave like links
-    window.location.href = this.getAttribute('href');
-    return false;
+    window.location.href = this.getAttribute('href')
+    return false
 }
 
 function main() {
     // Normalize link behaviour on iBooks, without interfering with footnotes
     var links = document.getElementsByTagName('a')
-    links = Array.prototype.slice.call(links, 0);
+    links = Array.prototype.slice.call(links, 0)
     links = links.filter(function(l) {
-        return l.classList.contains('footnote-ref') === false;
-    });
+        return l.classList.contains('footnote-ref') === false
+    })
 
     for (var i = 0; i < links.length; i++) {
-        links[i].onclick = clicked;
+        links[i].onclick = clicked
     }
 }
 
