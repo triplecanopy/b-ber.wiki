@@ -42,7 +42,9 @@ function clicked(e) {
 }
 
 function main() {
-    // Normalize link behaviour on iBooks, without interfering with footnotes
+    // Normalize link behaviour on iBooks, without interfering with footnotes,
+    // but don't run in reader builds since it conflicts with the React event handlers.
+    if (window.bber.env === 'reader') return
     var links = document.getElementsByTagName('a')
     links = Array.prototype.slice.call(links, 0)
     links = links.filter(function(l) {
