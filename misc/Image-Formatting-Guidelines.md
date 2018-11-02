@@ -13,13 +13,13 @@ useful to name images descriptively.
 <project name>-<position in text>.jpg
 ```
 
-e.g.,
+For example:
 
 ```
-sample_project-chapter-1-1.jpg
-sample_project-chapter-1-1.jpg
+sample-project_chapter-1_image-name.jpg
+sample-project_chapter-1_image-name.jpg
 ```
 
 ## Cover Image
 
-The cover image follows the same rules as general images above. Our recommended size is `1600px x 2400px`.
+The cover image follows the same rules as above. Our recommended size is `1600px x 2400px`.
