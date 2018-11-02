@@ -12,3 +12,6 @@ A deployment-ready folder with an `index.html` file, and the publication's asset
 
 ## XML/IDML
 Am XML file that is optimized for Adobe InDesign.
+
+## Reader
+A deployment reader browser-based epub reader.
