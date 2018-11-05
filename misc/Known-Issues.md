@@ -12,3 +12,8 @@
 | Device | Issue |
 |---|---|
 | iOS, Desktop | Audio and video do not render, nor are fallbacks displayed to the user. In addition, opening web inspector shows that the A/V elements are stripped entirely from the book.  Google Play support has confirmed that this will not be fixed |
+
+# iBooks
+| Device | Issue |
+|---|---|
+| iOS, Desktop | Outbound links do not function in footnote pop-up windows. Links are highlighted, but do not respond to click events   |
