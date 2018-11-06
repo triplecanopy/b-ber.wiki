@@ -47,6 +47,6 @@ When **b-ber** compiles the SCSS during `bber build`, it guarantees that files w
  - the selected theme's `application.scss`
  - `_project/_stylesheets/<theme name>/_overrides.scss`
 
-See the default `b-ber-theme-serif` [`_settings.scss`](https://github.com/triplecanopy/b-ber/blob/master/packages/b-ber-themes/b-ber-theme-serif/_settings.scss) and [`application.scss`](https://github.com/triplecanopy/b-ber/blob/master/packages/b-ber-themes/b-ber-theme-serif/application.scss) for more detailed information.
+See the default `serif` [`_settings.scss`](https://github.com/triplecanopy/b-ber/blob/master/packages/b-ber-themes/b-ber-theme-serif/_settings.scss) and [`application.scss`](https://github.com/triplecanopy/b-ber/blob/master/packages/b-ber-themes/b-ber-theme-serif/application.scss) for more detailed information.
 
 For more information on custom styles, see [Adding Custom Styles](/triplecanopy/b-ber/wiki/Adding-Custom-Styles).

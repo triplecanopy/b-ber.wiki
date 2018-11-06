@@ -21,7 +21,7 @@ Supported options are outlined in the table below.
         </tr>
         <tr>
             <td><code>theme</code></td>
-            <td><code>b-ber-theme-serif</code></td>
+            <td><code>serif</code></td>
             <td><code>String</code></td>
             <td>Name of the current theme. Must map to a name of a directory in the <code>themes</code> directory.</td>
         </tr>
@@ -137,7 +137,7 @@ env: development
 src: _project
 dist: project
 ibooks_specified_fonts: false
-theme: b-ber-theme-serif
+theme: serif
 themes_directory: ./themes
 autoprefixer_options:
   browsers:
@@ -170,7 +170,7 @@ builds:
 
 # Build-specific settings
 epub:
-  theme: b-ber-theme-sans
+  theme: sans
 
 reader:
   private: true

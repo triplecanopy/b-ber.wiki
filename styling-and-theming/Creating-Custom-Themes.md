@@ -93,7 +93,7 @@ Do this by adding a `themes_directory` entry to the main `config.yml` file:
 
 ```yaml
 env: production
-theme: b-ber-theme-sans
+theme: sans
 src: _project
 dist: project
 themes_directory: ./my-themes

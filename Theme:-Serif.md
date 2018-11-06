@@ -1,6 +1,6 @@
-The user can modify any of the settings in `_project/b-ber-theme-serif/_settings.scss`, and additional styling should take place in the `_project/b-ber-theme-serif/_overrides.scss` file.
+The user can modify any of the settings in `_project/serif/_settings.scss`, and additional styling should take place in the `_project/serif/_overrides.scss` file.
 
-This page covers instructions on using the varaibles and mixins made available by the `b-ber-theme-serif` theme.
+This page covers instructions on using the varaibles and mixins made available by the `serif` theme.
 
 ## Variables
 
