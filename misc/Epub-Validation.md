@@ -1,4 +1,4 @@
-After building an Epub with `bber build --epub`, **b-ber** will run the compiled Epub through the [Epubcheck validator](https://github.com/IDPF/epubcheck).
+After building an Epub with `bber build epub`, **b-ber** will run the compiled Epub through the [Epubcheck validator](https://github.com/IDPF/epubcheck).
 
 Epubcheck is an open source tool developed by the [International Digital Publishing Forum (IDPF)](http://idpf.org/) that's used to ensure the quality of Epub files. Third party vendors will almost always require that any Epub files submitted to them pass Epubcheck without errors.
 

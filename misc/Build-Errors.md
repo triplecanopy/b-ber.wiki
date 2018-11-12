@@ -5,7 +5,7 @@ Errors will either be thrown by **b-ber**, or by third-party tools such as Epubc
 **b-ber** will notify the user that an error was encoutered, along with the line number in the Markdown, and a description of what went wrong. The following tells us that we've omitted an `id` for our directive in `project-name-chapter-01.md` at line 8.
 
 ```console
-$ bber build --epub
+$ bber build epub
 
     ...
     
@@ -21,7 +21,7 @@ $ bber build --epub
 Epubcheck errors are much clearer since the earlier versions of Epubcheck. They will include the name of the file where the error was encountered, the line number where the error was encoutered in parenthesis, and a description of what went wrong:
 
 ```console
-$ bber build --epub
+$ bber build epub
 
     ...
 

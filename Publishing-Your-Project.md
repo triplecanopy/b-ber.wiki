@@ -13,7 +13,7 @@ $ bber build
 This will create an Epub 3.0 file, and validate the book with the latest version of Epubcheck. Epubcheck is bundled with the core **b-ber** library, so does not need to be installed separately.
 
 ```sh
-$ bber build --epub
+$ bber build epub
 ```
 
 ## Mobi
@@ -23,7 +23,7 @@ This creates a Mobi file using [calibre](https://calibre-ebook.com/)'s `ebook-co
 The Mobi file is created using calibre's `--mobi-file-type=both` flag, so it contains both the Mobi 7 and KF8 formats.
 
 ```sh
-$ bber build --mobi
+$ bber build mobi
 ```
 
 ## PDF
@@ -31,7 +31,7 @@ $ bber build --mobi
 This creates a PDF file using PhantomJS, which comes bundled with **b-ber**.
 
 ```sh
-$ bber build --pdf
+$ bber build pdf
 ```
 
 ## WEB
@@ -39,7 +39,7 @@ $ bber build --pdf
 This creates a deployment-ready site. **b-ber** creates an additional `index.html` file as an entry point to the publication, and inserts the navigation and some base styles into each XHTML page.
 
 ```sh
-$ bber build --web
+$ bber build web
 ```
 
 ## XML/IDML

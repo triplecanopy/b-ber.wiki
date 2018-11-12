@@ -38,7 +38,7 @@ It may be necessary to include/omit some styles depending on the output format (
 __Input:__
 
 ```
-$ bber build --web
+$ bber build web
 ```
 
 __SCSS:__
