@@ -4,65 +4,79 @@ Supported options are outlined below.
 
 
 
-## ```env```
+## `env`
 #### Description
 Current build environment
 #### Default Value
-```development```
+```
+development
+```
 #### Supported values
-```String<development | production>```
+`String<development | production>`
 
 
-## ```theme```
+## `theme`
 #### Description
 of the current theme. Must map to a name of a directory in the `themes` directory.
 #### Default Value
-```serif```
+```
+serif
+```
 #### Supported values
-```String```
+`String`
 
 
-## ```src```
+## `src`
 #### Description
 of the source directory
 #### Default Value
-```_project```
+```
+_project
+```
 #### Supported values
-```String```
+`String`
 
 
-## ```dist```
+## `dist`
 #### Description
 Prefix for the name of the build directory. When building an Epub, the output directory name will be `project-epub`
 #### Default Value
-```project```
+```
+project
+```
 #### Supported values
-```String```
+`String`
 
 
-## ```ibooks_specified_fonts```
+## `ibooks_specified_fonts`
 #### Description
 the `ibooks:specified-fonts` option in the `content.opf`. Set this to `true` if you're including custom fonts.
 #### Default Value
-```false```
+```
+false
+```
 #### Supported values
-```Bool```
+`Bool`
 
 
-## ```themes_directory```
+## `themes_directory`
 #### Description
 Defines the themes directory for user-made themes.
 #### Default Value
-```./themes```
+```./
+themes
+```
 #### Supported values
-```String```
+`String`
 
 
-## ```autoprefixer_options```
+## `autoprefixer_options`
 #### Description
 Define the autoprefixer options to be used when parsing SCSS. See [here](https://github.com/postcss/autoprefixer#options) for details.
 #### Default Value
-```yaml
+```
+
+yaml
   browsers:
     - 'last 2 versions'
     - '> 2%'
@@ -72,106 +86,130 @@ Define the autoprefixer options to be used when parsing SCSS. See [here](https:/
 ```Object```
 
 
-## ```ignore```
+## `ignore`
 #### Description
 Ignores files or folders. Useful when used with build-specific configuration files for omitting unneeded assets
 #### Default Value
-```[]```
+
+```
+[]
+```
+
 #### Supported values
-```Array<String>```
+`Array<String>`
 
 
-## ```base_url```
+## `base_url`
 #### Description
 URL to map assets to during the `web` build
 #### Default Value
-```null```
+```
+null
+```
 #### Supported values
-```String```
+`String`
 
 
-## ```base_path```
+## `base_path`
 #### Description
 Path that will be appended to the URL for the `reader` build
 #### Default Value
-```null```
+```
+null
+```
 #### Supported values
-```String```
+`String`
 
 
-## ```remote_url```
+## `remote_url`
 #### Description
 URL where the project is hosted for the `reader` build
 #### Default Value
-```null```
+```
+null
+```
 #### Supported values
-```String```
+`String`
 
 
-## ```reader_url```
+## `reader_url`
 #### Description
 URL where the remote `reader` build is located
 #### Default Value
-```null```
+```
+null
+```
 #### Supported values
-```String```
+`String`
 
 
-## ```bucket_url```
+## `bucket_url`
 #### Description
 S3 bucket URL where the remote project is located. Used during the `deploy` task
 #### Default Value
-```null```
+```
+null
+```
 #### Supported values
-```String```
+`String`
 
 
-## ```private```
+## `private`
 #### Description
 Injects a `robots` meta tag into the XHTML `head` elements during build with `follow/`nofollow` and `index`/`noindex`
 #### Default Value
-```false```
+```
+false
+```
 ## Supported values
 ```Bool```
 
 
-## ```builds```
+## `builds`
 #### Description
 Label and URL for remotely hosted downloads
 #### Default Value
-```null```
+```
+null
+```
 #### Supported values
-```Array<Object<label: String, url: String>>```
+`Array<Object<label: String, url: String>>`
 
 
-## ```epub | mobi | pdf | reader | sample | web```
+## `epub | mobi | pdf | reader | sample | web`
 #### Description
 Custom build specific configuration settings. Accepts all properties of the main configuration file
 #### Default Value
-```null```
+```
+null
+```
 #### Supported values
-```Object```
+`Object`
 
 
-## ```remote_javascripts```
+## `remote_javascripts`
 #### Description
 Remotely hosted JavaScripts. URLs added here will be injected into the HTML before the closing `body` tag
 #### Default Value
-```null```
+```
+null
+```
 #### Supported values
-```Array<String>```
+`Array<String>`
 
 
-## ```remote_stylesheets```
+## `remote_stylesheets`
 #### Description
 Remotely hosted stylesheets. URLs added here will be injected into the HTML's `head` element
 #### Default Value
-```null```
+```
+null
+```
 #### Supported values
-```Array<String>```
+`Array<String>`
 
 
-## ```ui_options```
+## `ui_options`
 #### Description
 Defines UI display settings for `header` and `footer` navigation icons in the `reader` build. Object labels accept ##boolean values
 #### Default Value
@@ -188,7 +226,7 @@ navigation:
     chapter : true
 ```
 #### Supported values
-```Object```
+`Object`
 
 
 A sample configuration file is below for your copy and pasting needs:
