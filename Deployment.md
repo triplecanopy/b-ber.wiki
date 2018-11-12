@@ -1,0 +1,31 @@
+**b-ber** projects can be deployed to remote hosts using the `deploy` command. Deployment will upload all the copmlied projects (epub, mobi, reader, etc.), allow the public to view the reader and web builds as well as download the epub, mobi, and PDFs of the project.
+
+To deploy a project, you'll need a server, and access to the server via the console. The `deploy` command currently only supports uploading to Amazon's S3.
+
+The steps below assume that you're using Amazon's S3 to host **b-ber** projects, that you have already created a bucket for your **b-ber** project, and that the permissions of that bucket allow for web hosting. 
+
+1. Update the config.yml with the bucket information. See the documentation [here](/triplecanopy/b-ber/wiki/Configuring-the-Build) for more information about each of the properties.
+
+```yaml
+# config.yml
+
+remote_url: https://example.com/
+base_path: /books/my-book
+bucket_url: s3://my-bucket/my-object
+remote_url: https://s3.amazonaws.com/my-bucket/my-object
+reader_url: https://s3.amazonaws.com/my-bucket/my-object/project-reader
+```
+
+2. Ensure the proper environment variables are available in the shell:
+    - `AWS_ACCESS_KEY_ID`; This can be found in the Security Credentials sub-menu of the AWS console
+    - `AWS_SECRET_ACCESS_KEY`; This can be found in the Security Credentials sub-menu of the AWS console
+    - `BBER_BUCKET_REGION`; The region of your bucket, which should be set to `us-east-1` to allow web hosting
+
+**Pro tip**   
+Add the environment variables to a shell script that you can source outside of your **b-ber** project directory as a time saver. 
+
+3. Deploy
+
+```
+$ bber deploy
+```

@@ -7,11 +7,11 @@ A Mobi file with the extension `.mobi`. The Mobi file is a bundle that contains 
 ## PDF
 A PDF file.
 
-## WEB
+## Web
 A deployment-ready folder with an `index.html` file, and the publication's assets (XHTML, styles, scripts, images, etc.).
-
-## XML/IDML
-Am XML file that is optimized for Adobe InDesign.
 
 ## Reader
 A deployment reader browser-based epub reader.
+
+## XML/IDML
+Am XML file that is optimized for Adobe InDesign.

@@ -1,4 +1,4 @@
-To output a project to various formats, you will use the `build` command.
+To output a project to various formats, you will use the `build` command. More information about the output formats can be found in [Output Formats](/triplecanopy/b-ber/wiki/formats).
 
 ## All formats
 
@@ -34,12 +34,20 @@ This creates a PDF file using PhantomJS, which comes bundled with **b-ber**.
 $ bber build pdf
 ```
 
-## WEB
+## Web
 
 This creates a deployment-ready site. **b-ber** creates an additional `index.html` file as an entry point to the publication, and inserts the navigation and some base styles into each XHTML page.
 
 ```sh
 $ bber build web
+```
+
+## Reader
+
+This creates a deployment-ready site that renders content with the **b-ber** reader, a side-scrolling reading application.
+
+```sh
+$ bber build reader
 ```
 
 ## XML/IDML
