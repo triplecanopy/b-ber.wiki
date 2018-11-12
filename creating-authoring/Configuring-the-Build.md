@@ -1,187 +1,250 @@
 The build configuration is set in the `config.yml` file in the project's root directory. Additionally, build-specific configuration files can be added to the project root to override specific settings if needed.
 
-Supported options are outlined in the table below.
+Supported options are outlined below.
 
 
-<table>
-    <thead>
-        <tr>
-            <th>Property</th>
-            <th>Default Value</th>
-            <th>Supported values</th>
-            <th>Description</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td><code>env</code></td>
-            <td><code>development</code></td>
-            <td><code>String&lt;development | production&gt;</code></td>
-            <td>Current build environment</td>
-        </tr>
-        <tr>
-            <td><code>theme</code></td>
-            <td><code>serif</code></td>
-            <td><code>String</code></td>
-            <td>Name of the current theme. Must map to a name of a directory in the <code>themes</code> directory.</td>
-        </tr>
-        <tr>
-            <td><code>src</code></td>
-            <td><code>_project</code></td>
-            <td><code>String</code></td>
-            <td>Name of the source directory</td>
-        </tr>
-        <tr>
-            <td><code>dist</code></td>
-            <td><code>project</code></td>
-            <td><code>String</code></td>
-            <td>Prefix for the name of the build directory. When building an Epub, the output directory name will be <code>project-epub</code></td>
-        </tr>
-        <tr>
-            <td><code>ibooks_specified_fonts</code></td>
-            <td><code>false</code></td>
-            <td><code>Bool</code></td>
-            <td>Sets the <code>ibooks:specified-fonts</code> option in the <code>content.opf</code>. Set this to <code>true</code> if you're including custom fonts.</td>
-        </tr>
-        <tr>
-            <td><code>themes_directory</code></td>
-            <td><code>null</code></td>
-            <td><code>String</code></td>
-            <td>Defines the themes directory for user-made themes.</td>
-        </tr>
-        <tr>
-            <td><code>autoprefixer_options</code></td>
-            <td><code>browsers: ['last 2 versions', '> 2%'], flexbox: 'no-2009'</code></td>
-            <td><code>Object<any></code></td>
-            <td>Define the autoprefixer options to be used when parsing SCSS. See [here](https://github.com/postcss/autoprefixer#options) for details.</td>
-        </tr>
-        <tr>
-            <td><code>ignore</code></td>
-            <td><code>[]</code></td>
-            <td><code>Array&lt;String&gt;</code></td>
-            <td>Ignores files or folders. Useful when used with build-specific configuration files for omitting unneeded assets</td>
-        </tr>
-        <tr>
-            <td><code>base_url</code></td>
-            <td><code>null</code></td>
-            <td><code>String</code></td>
-            <td>The base URL to map assets to during the <code>web</code> build</td>
-        </tr>
-        <tr>
-            <td><code>base_path</code></td>
-            <td><code>null</code></td>
-            <td><code>String</code></td>
-            <td>The path that will be appended to the URL for the <code>reader</code> build</td>
-        </tr>
-        <tr>
-            <td><code>remote_url</code></td>
-            <td><code>null</code></td>
-            <td><code>String</code></td>
-            <td>The URL where the project is hosted for the <code>reader</code> build</td>
-        </tr>
-        <tr>
-            <td><code>reader_url</code></td>
-            <td><code>null</code></td>
-            <td><code>String</code></td>
-            <td>The URL where the remote <code>reader</code> build is located</td>
-        </tr>
-        <tr>
-            <td><code>bucket_url</code></td>
-            <td><code>null</code></td>
-            <td><code>String</code></td>
-            <td>The S3 bucket URL where the remote project is located. Used during the <code>deploy</code> task</td>
-        </tr>
-        <tr>
-            <td><code>private</code></td>
-            <td><code>null</code></td>
-            <td><code>Bool</code></td>
-            <td>Injects a <code>robots</code> meta tag into the XHTML <code>head</code> elements during build with <code>follow</code>/<code>nofollow</code> and <code>index</code>/<code>noindex</code></td>
-        </tr>
-        <tr>
-            <td><code>builds</code></td>
-            <td><code>null</code></td>
-            <td><code>Array&lt;Object&lt;label: String, url: String&gt;&gt;</code></td>
-            <td>Label and URL for remotely hosted downloads</td>
-        </tr>
-        <tr>
-            <td><code>epub | mobi | pdf | reader | sample | web</code></td>
-            <td><code>null</code></td>
-            <td><code>Object</code></td>
-            <td>Custom build specific configuration settings. Accepts all properties of the main configuration file</td>
-        </tr>
-        <tr>
-            <td><code>remote_javascripts</code></td>
-            <td><code>null</code></td>
-            <td><code>Array<String></code></td>
-            <td>Remotely hosted JavaScripts. URLs added here will be injected into the HTML before the closing <code>body</code> tag</td>
-        </tr>
-        <tr>
-            <td><code>remote_stylesheets</code></td>
-            <td><code>null</code></td>
-            <td><code>Array<String></code></td>
-            <td>Remotely hosted stylesheets. URLs added here will be injected into the HTML's <code>head</code> element</td>
-        </tr>
-        <tr>
-            <td><code>ui_options</code></td>
-            <td><code>'navigation': { 'header_icons': {'info': true, 'home': true, 'downloads': true, 'toc': true}, 'footer_icons': {'chapter': false, 'page': true}}</code></td>
-            <td><code>Object<any></code></td>
-            <td>Defines UI display settings for <code>header</code> and <code>footer</code> navigation icons in the <code>reader</code> build. Object labels accept boolean values</td>
-        </tr>
-    </tbody>
-</table>
+
+## ```env```
+#### Description
+Current build environment
+#### Default Value
+```development```
+#### Supported values
+```String<development | production>```
+
+
+## ```theme```
+#### Description
+of the current theme. Must map to a name of a directory in the `themes` directory.
+#### Default Value
+```serif```
+#### Supported values
+```String```
+
+
+## ```src```
+#### Description
+of the source directory
+#### Default Value
+```_project```
+#### Supported values
+```String```
+
+
+## ```dist```
+#### Description
+Prefix for the name of the build directory. When building an Epub, the output directory name will be `project-epub`
+#### Default Value
+```project```
+#### Supported values
+```String```
+
+
+## ```ibooks_specified_fonts```
+#### Description
+the `ibooks:specified-fonts` option in the `content.opf`. Set this to `true` if you're including custom fonts.
+#### Default Value
+```false```
+#### Supported values
+```Bool```
+
+
+## ```themes_directory```
+#### Description
+Defines the themes directory for user-made themes.
+#### Default Value
+```./themes```
+#### Supported values
+```String```
+
+
+## ```autoprefixer_options```
+#### Description
+Define the autoprefixer options to be used when parsing SCSS. See [here](https://github.com/postcss/autoprefixer#options) for details.
+#### Default Value
+```yaml
+  browsers:
+    - 'last 2 versions'
+    - '> 2%'
+  flexbox: no-2009
+```
+## Supported values
+```Object```
+
+
+## ```ignore```
+#### Description
+Ignores files or folders. Useful when used with build-specific configuration files for omitting unneeded assets
+#### Default Value
+```[]```
+#### Supported values
+```Array<String>```
+
+
+## ```base_url```
+#### Description
+URL to map assets to during the `web` build
+#### Default Value
+```null```
+#### Supported values
+```String```
+
+
+## ```base_path```
+#### Description
+Path that will be appended to the URL for the `reader` build
+#### Default Value
+```null```
+#### Supported values
+```String```
+
+
+## ```remote_url```
+#### Description
+URL where the project is hosted for the `reader` build
+#### Default Value
+```null```
+#### Supported values
+```String```
+
+
+## ```reader_url```
+#### Description
+URL where the remote `reader` build is located
+#### Default Value
+```null```
+#### Supported values
+```String```
+
+
+## ```bucket_url```
+#### Description
+S3 bucket URL where the remote project is located. Used during the `deploy` task
+#### Default Value
+```null```
+#### Supported values
+```String```
+
+
+## ```private```
+#### Description
+Injects a `robots` meta tag into the XHTML `head` elements during build with `follow/`nofollow` and `index`/`noindex`
+#### Default Value
+```false```
+## Supported values
+```Bool```
+
+
+## ```builds```
+#### Description
+Label and URL for remotely hosted downloads
+#### Default Value
+```null```
+#### Supported values
+```Array<Object<label: String, url: String>>```
+
+
+## ```epub | mobi | pdf | reader | sample | web```
+#### Description
+Custom build specific configuration settings. Accepts all properties of the main configuration file
+#### Default Value
+```null```
+#### Supported values
+```Object```
+
+
+## ```remote_javascripts```
+#### Description
+Remotely hosted JavaScripts. URLs added here will be injected into the HTML before the closing `body` tag
+#### Default Value
+```null```
+#### Supported values
+```Array<String>```
+
+
+## ```remote_stylesheets```
+#### Description
+Remotely hosted stylesheets. URLs added here will be injected into the HTML's `head` element
+#### Default Value
+```null```
+#### Supported values
+```Array<String>```
+
+
+## ```ui_options```
+#### Description
+Defines UI display settings for `header` and `footer` navigation icons in the `reader` build. Object labels accept ##boolean values
+#### Default Value
+
+```yaml
+navigation:
+  header_icons:
+    home: true
+    toc : true
+    downloads : true
+    info: true
+  footer_icons: 
+    page : true
+    chapter : true
+```
+#### Supported values
+```Object```
+
 
 A sample configuration file is below for your copy and pasting needs:
 
 ```yaml
+# ------------------------------------------------------------------------------
+# Build Settings
+# ------------------------------------------------------------------------------
+
+# Minify and uglify scripts and stylesheets for production 
 env: development
+
+# ------------------------------------------------------------------------------
+# File System Settings
+# ------------------------------------------------------------------------------
+
+# Location of the source directory which contains all project assets
 src: _project
+
+# Output directory for the compiled project
 dist: project
-ibooks_specified_fonts: false
+
+# Ignored files or folders
+ignore:
+  - _project/_fonts/
+  - _project/_images/my-image.jpg
+
+# Remotly hosted assets to be injected into builds
+remote_javascripts: 
+  - https://my-analytics.js
+
+remote_stylesheets: 
+  - https://my-remote-styles-1.css
+  - https://my-remote-styles-2.css
+
+# ------------------------------------------------------------------------------
+# Display Settings
+# ------------------------------------------------------------------------------
+
+# Selected theme name. Show installed themes by running `bber theme ls`
 theme: serif
+
+# Directory where user themes are stored
 themes_directory: ./themes
+
+# iBooks setting for enabling third-party fonts
+ibooks_specified_fonts: false
+
+# Autoprefixer. See complete list of options here: https://github.com/postcss/autoprefixer#options
 autoprefixer_options:
   browsers:
     - 'last 2 versions'
     - '> 2%'
   flexbox: no-2009
-ignore:
-  - _project/_fonts/
-  - _project/_images/my-image.jpg
-base_url: /demos/my-book
-base_path: /demos/my-book
-reader_url: https://s3.amazonaws.com/my-bucket/my-object/project-reader
-remote_url: https://s3.amazonaws.com/my-bucket/my-object
-bucket_url: s3://my-bucket/my-object
-remote_url: https://example.com/
-private: false
-remote_javascripts: 
-  - https://my-analytics.js
-remote_stylesheets: 
-  - https://my-remote-styles-1.css
-  - https://my-remote-styles-2.css
-builds:
-  -
-    url: https://s3.amazonaws.com/my-bucket/my-object/my-book.epub
-    label: My Book (Epub Version)
-  -
-    url: https://s3.amazonaws.com/my-bucket/my-object/my-book.pdf
-    label: My Book (PDF Version)
 
-
-# Build-specific settings
-epub:
-  theme: sans
-
-reader:
-  private: true
-  ignore:
-    - _project/_images/my-image.jpg
-    - _project/_images/another-image.jpg
-
-web: 
-  remote_javascripts: 
-    - https://my-analytics.js
-
+# Show or hide various UI buttons for the reader build
 ui_options:
   navigation:
     header_icons:
@@ -192,4 +255,40 @@ ui_options:
     footer_icons: 
       page : true
       chapter : true
+
+# ------------------------------------------------------------------------------
+# Deployment Settings
+# ------------------------------------------------------------------------------
+
+# Add a no-follow tag to the web build for private projects
+private: false
+
+# Location of assets for the web build. This is necessary since the web build is
+# a static website, and requires correct remote path names to load assets
+base_url: /demos/my-book
+
+# Path that will be prepended to the URL when rendering the reader. This is
+# useful for creating logical URL structures in an existing application, e.g.,
+# on a website hosting books, the `base_path` could be changed to `/book` so
+# that all reader projects are served at `/book/my-project`
+base_path: /demos/my-book
+
+# Location of the remotely hosted project
+remote_url: https://s3.amazonaws.com/my-bucket/my-object
+
+# Location of the reader directory in the remotely hosted project
+reader_url: https://s3.amazonaws.com/my-bucket/my-object/project-reader
+
+# Location of the S3 bucket where a build is hosted. This is used during the `bber deploy`
+bucket_url: s3://my-bucket/my-object
+remote_url: https://example.com/
+
+# URLs for remote downloads. These are available to download in the web and reader interfaces
+builds:
+  -
+    url: https://s3.amazonaws.com/my-bucket/my-object/my-book.epub
+    label: My Book (Epub Version)
+  -
+    url: https://s3.amazonaws.com/my-bucket/my-object/my-book.pdf
+    label: My Book (PDF Version)
 ```
