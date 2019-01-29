@@ -4,7 +4,7 @@ A `metadata.yml` is created for each project automatically after starting a new 
 
 **b-ber** uses the Dublin [Core Metadata Element Set (DCMES)](http://dublincore.org/documents/dces/), which is used by both Epub 2 and Epub 3. Terms should be added to the file following the [DCMI Terms](http://dublincore.org/documents/dcmi-terms/) specifications.
 
-A simple sample follows. Notice the duplicated output in the XML, which uses both `dc:term` and `meta refines`; this is done to provide compatibility with both Epub 2 and Epub 3 reading systems.
+A simple sample follows. Notice the duplicated output in the XML, which uses both `dc:term` and `meta refines`; this is done to provide compatibility with both Epub 2 and Epub 3 reading systems. (The full list of MARC Code List for Relators can be found [here](https://www.loc.gov/marc/relators/relaterm.html).)
 
 ### Input
 
@@ -24,7 +24,7 @@ A simple sample follows. Notice the duplicated output in the XML, which uses bot
     value: en-US
 -
     term: rights
-    value: Author Name © 2017
+    value: Author Name © 2018
 -
     term: identifier
     value: 18106c580620cf201a21530b32e983bb8b595598
@@ -46,7 +46,7 @@ A simple sample follows. Notice the duplicated output in the XML, which uses bot
     <dc:language id="_5102f04ffcfe482ecd86eac1327d9ff736e00600">en-US</dc:language>
     <meta property="dcterms:language">en-US</meta>
 
-    <dc:rights id="_8bb6065be66629be52d71d42417a69a3817d7c5c">Author Name © 2017</dc:rights>
+    <dc:rights id="_8bb6065be66629be52d71d42417a69a3817d7c5c">Author Name © 2018</dc:rights>
     <meta property="dcterms:rights">Author Name © 2017</meta>
 
     <dc:identifier id="uuid">18106c580620cf201a21530b32e983bb8b595598</dc:identifier>
