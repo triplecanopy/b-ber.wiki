@@ -4,6 +4,7 @@
 
 * [Getting Started](/triplecanopy/b-ber/wiki/getting-started)
 * [Installing b-ber](/triplecanopy/b-ber/wiki/installing-b-ber)
+* [Installing b-ber for Development](/triplecanopy/b-ber/wiki/installing-b-ber-development)
 
 ## Creating and Authoring Content
 
