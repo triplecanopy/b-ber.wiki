@@ -14,7 +14,8 @@ $ npm i -g lerna
 $ git clone https://github.com/triplecanopy/b-ber.git
 $ cd b-ber 
 $ yarn
-$ yarn bootstrap
+$ lerna bootstrap
+$ yarn build
 ```
 
 ### Link the `b-ber` Command Line Tools
