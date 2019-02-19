@@ -69,3 +69,12 @@ $ _bber
 ```
 
 After creating the symlink, you can `yarn watch` the `b-ber` repository directory for speedier development.
+
+
+### Updating `b-ber`
+
+```
+$ git pull origin master
+$ lerna bootstrap
+$ yarn build
+```
