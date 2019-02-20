@@ -16,9 +16,9 @@ $ bber build epub
 
 ```
 
-## Epubcheck Errors
+## EPUBcheck Errors
 
-Epubcheck errors are much clearer since the earlier versions of Epubcheck. They will include the name of the file where the error was encountered, the line number where the error was encoutered in parenthesis, and a description of what went wrong:
+EPUBcheck errors are much clearer since the earlier versions of EPUBcheck. They will include the name of the file where the error was encountered, the line number where the error was encountered in parenthesis, and a description of what went wrong:
 
 ```console
 $ bber build epub
