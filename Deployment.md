@@ -1,4 +1,4 @@
-**b-ber** projects can be deployed to remote hosts using the `deploy` command. Deployment will upload all the copmlied projects (epub, mobi, reader, etc.), allow the public to view the reader and web builds as well as download the epub, mobi, and PDFs of the project.
+**b-ber** projects can be deployed to remote hosts using the `deploy` command. Deployment will upload all the compiled projects (EPUB, Mobi, Reader, etc.), allow the public to view the reader and web builds as well as download the EPUB, Mobi, and PDFs of the project.
 
 To deploy a project, you'll need a server, and access to the server via the console. The `deploy` command currently only supports uploading to Amazon's S3.
 
@@ -21,8 +21,7 @@ reader_url: https://s3.amazonaws.com/my-bucket/my-object/project-reader
     - `AWS_SECRET_ACCESS_KEY`; This can be found in the Security Credentials sub-menu of the AWS console
     - `BBER_BUCKET_REGION`; The region of your bucket, which should be set to `us-east-1` to allow web hosting
 
-**Pro tip**   
-Add the environment variables to a shell script that you can source outside of your **b-ber** project directory as a time saver. 
+**Tip**: Add the environment variables to a shell script that you can source outside of your **b-ber** project directory as a time saver. 
 
 3. Deploy
 
