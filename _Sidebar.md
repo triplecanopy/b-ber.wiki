@@ -18,7 +18,7 @@
 * [Adding Metadata](/triplecanopy/b-ber/wiki/adding-metadata)
 
 ## Publishing Your Project
-* [Compiling Your Project](/triplecanopy/b-ber/wiki/Compiling-Your-Project)
+* [Building Your Project](/triplecanopy/b-ber/wiki/Building-Your-Project)
 * [Output Formats](/triplecanopy/b-ber/wiki/formats)
 * [Deployment](/triplecanopy/b-ber/wiki/Deployment)
 * [Full CLI Command List](/triplecanopy/b-ber/wiki/Full-CLI-Command-List)
