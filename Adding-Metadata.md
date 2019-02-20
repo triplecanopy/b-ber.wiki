@@ -1,10 +1,10 @@
-A `metadata.yml` is created for each project automatically after starting a new project with `bber create`. The metadata in this file is added to the publication during the build process both as XML which you can see in the `content.opf`, as well as in the XHTML itself in the `JSON+LD` format.
+A `metadata.yml` is created for each project automatically after starting a new project with `bber create`. The metadata in this file is added to the publication during the build process both as XML which you can see in the `content.opf`, as well as in the XHTML in the `JSON+LD` format.
 
 ## Editing Metadata
 
-**b-ber** uses the Dublin [Core Metadata Element Set (DCMES)](http://dublincore.org/documents/dces/), which is used by both Epub 2 and Epub 3. Terms should be added to the file following the [DCMI Terms](http://dublincore.org/documents/dcmi-terms/) specifications.
+**b-ber** uses the [Dublin Core Metadata Element Set (DCMES)](http://dublincore.org/documents/dces/), which is used by both EPUB 2 and EPUB 3. Terms should be added to the file following the [DCMI Terms](http://dublincore.org/documents/dcmi-terms/) specifications.
 
-A simple sample follows. Notice the duplicated output in the XML, which uses both `dc:term` and `meta refines`; this is done to provide compatibility with both Epub 2 and Epub 3 reading systems. (The full list of MARC Code List for Relators can be found [here](https://www.loc.gov/marc/relators/relaterm.html).)
+A simple sample follows. Notice the duplicated output in the XML, which uses both `dc:term` and `meta refines`; this is done to provide compatibility with both EPUB 2 and EPUB 3 reading systems. The full list of MARC Code List for Relators can be found [here](https://www.loc.gov/marc/relators/relaterm.html).
 
 ### Input
 
