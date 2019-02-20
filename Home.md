@@ -42,9 +42,7 @@ Demo projects for the following projects which include all of the functionality 
 - Modularize b-ber:
     - b-ber packages can continue to be extracted from the core b-ber package for maintainability and customizability.
 - Improve logger for more granular control (and to look nicer).
-- Readium integration:
-    - Including necessary changes (if any) for supporting Readium2 streamer;
-    - Update styles in b-ber themes to tie in more seamlessly with Readium's web reader;
+- Improve online discoverability and metadata:
     - Generate WebPub manifests during build;
     - Update generated metadata to take better advantage of the WebPub (or other) schemas.
 - Create integrations for third-party tools:
