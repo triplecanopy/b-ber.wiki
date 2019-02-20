@@ -1,4 +1,4 @@
-The reading order is the sequence in which files are arranged when viewing the book. The reading order can be set by updating `YAML` files on a per-build basis. This allows you to have content structured differently for Epubs than for Web builds, for example.
+The reading order is the sequence in which files are arranged when viewing the book. The reading order can be set by updating `YAML` files on a per-build basis. This allows you to have content structured differently for EPUBs than for Web builds, for example.
 
 File names are included in the `YAML` in the desired reading order. You can also nest content, like sub-chapters in a book. 
 
@@ -99,12 +99,9 @@ Chapters can be infinitely nested ∞
 ```
 
 
-## Epub: Creating Non-Linear Content
+## EPUB: Creating Non-Linear Content
 
-Epub 3.0 allows non-linear, or "hidden" pages. Assign `linear: false` to the file name to create this effect.
-
-**Note**:   
-This does not remove the files from the project. It only hides them in the final output.
+EPUB 3.0 allows non-linear, or "hidden" pages. Assign `linear: false` to the file name to create this effect. This does not remove the files from the project. It only hides them in the final output.
 
 ```yaml
 - chapter-1
