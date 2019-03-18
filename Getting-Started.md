@@ -3,7 +3,7 @@
 ### Prerequisites for macOS
 To begin using **b-ber** you must have Xcode command line tools installed.
 
-1. Verify that Xcode is not already installed
+1. Open up Termnail.app and verify that Xcode is not already installed
 
 ```console
 $ xcode-select -p
