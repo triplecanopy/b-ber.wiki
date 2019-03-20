@@ -103,6 +103,7 @@ The `figure` directive will create new HTML pages for each of the figures encoun
 
 
 #### Figures (Inline)
+Figures (Inline) display an image in the flow of the project on its own page or column. 
 
 #### Input
 
