@@ -135,7 +135,7 @@ Figures (Inline) display an image in the flow of the project on its own page or 
 
 ### Miscellaneous Directives
 
- * [Pull Quotes and Blockquotes](/triplecanopy/b-ber/wiki/Pull-Quote-Directive)
+ * [Pull Quotes and Blockquotes](/triplecanopy/b-ber/wiki/Pull-Quotes-and-Block-Quotes)
  * [Dialogue](/triplecanopy/b-ber/wiki/Dialogue-Directive)
 
 #### Full Directive Examples & List
