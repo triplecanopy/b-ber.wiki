@@ -15,19 +15,19 @@ $ npm rm -g @canopycanopycanopy/b-ber-cli \
             @canopycanopycanopy/b-ber-themes
 ```
 
-2. Install the latest **canary** `b-ber`
+2. Install the latest `b-ber`. For testing out new features, it may be necessary to install `canary` versions. Do so by replacing `@latest` with `@canary` below.
 
 ```
-$ npm i -g @canopycanopycanopy/b-ber-cli@canary \
-           @canopycanopycanopy/b-ber-grammar@canary \
-           @canopycanopycanopy/b-ber-lib@canary \
-           @canopycanopycanopy/b-ber-logger@canary \
-           @canopycanopycanopy/b-ber-reader@canary \
-           @canopycanopycanopy/b-ber-resources@canary \
-           @canopycanopycanopy/b-ber-shapes@canary \
-           @canopycanopycanopy/b-ber-tasks@canary \
-           @canopycanopycanopy/b-ber-templates@canary \
-           @canopycanopycanopy/b-ber-themes@canary
+$ npm i -g @canopycanopycanopy/b-ber-cli@latest \
+           @canopycanopycanopy/b-ber-grammar@latest \
+           @canopycanopycanopy/b-ber-lib@latest \
+           @canopycanopycanopy/b-ber-logger@latest \
+           @canopycanopycanopy/b-ber-reader@latest \
+           @canopycanopycanopy/b-ber-resources@latest \
+           @canopycanopycanopy/b-ber-shapes@latest \
+           @canopycanopycanopy/b-ber-tasks@latest \
+           @canopycanopycanopy/b-ber-templates@latest \
+           @canopycanopycanopy/b-ber-themes@latest
 ```
 
 3. Test that `bber` is available on the command line
