@@ -266,7 +266,7 @@ remote_stylesheets:
 # Display Settings
 # ------------------------------------------------------------------------------
 
-# Selected theme name. Show installed themes by running `bber theme ls`
+# Selected theme name. Show installed themes by running `bber theme list`
 theme: serif
 
 # Directory where user themes are stored

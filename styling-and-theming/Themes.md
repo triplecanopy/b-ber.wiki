@@ -1,4 +1,4 @@
-**b-ber** comes packaged with two themes, `serif` and `sans`.  A user can activate a theme on the command line using the `bber theme` command.
+**b-ber** comes packaged with two themes, `b-ber-theme-serif` and `b-ber-theme-sans`.  A user can activate a theme on the command line using the `bber theme` command.
 
 When a theme is activated, it does three things:
 
@@ -12,25 +12,24 @@ If `_settings.scss` or `_overrides.scss` already exist in the `_project/_stylesh
 
 ### Syntax Highlighting
 
-**b-ber** parses code blocks using [highlight.js](https://highlightjs.org/), and the default **b-ber** themes (`serif` and `sans`) come packaged with `highlight.js` CSS files. The default code highlighting theme is `tomorrow`, and cannot currently be changed by user settings.
+**b-ber** parses code blocks using [highlight.js](https://highlightjs.org/), and the default **b-ber** themes (`b-ber-theme-serif` and `b-ber-theme-sans`) come packaged with `highlight.js` CSS files. The default code highlighting theme is `tomorrow`, and cannot currently be changed by user settings.
 
 When creating custom themes, it's necessary to include styles for syntax highlighting in the theme's SCSS.
 
 ## Setting the Theme
 
-**b-ber** Comes with a `serif` and `sans-serif` theme.  Change them using the `theme` command on the CLI.
+Change them using the `theme` command on the CLI.
 
 ```sh
 $ bber theme list
   b-ber info The following themes are available:
-    ○ serif
-    ○ sans
-    ✓ tc
+    ○ b-ber-theme-sans
+    ✓ b-ber-theme-serif
 ```
 
 ```sh
-$ bber theme set sans
-  b-ber info Updated theme to sans
+$ bber theme set b-ber-theme-sans
+  b-ber info Updated theme to b-ber-theme-sans
 ```
 
 ## Using the `_settings.scss` File
@@ -54,4 +53,19 @@ Update the variables to customize the theme.
 ```scss
 // _overrides.scss
 $white: #eee;
+```
+
+## Installing New Themes
+
+Themes can either be added directly to the `_project/themes` directory, or can be installed using `npm`. If duplicate themes exist (a directory in the `_project/themes` has the same name as an installed npm package), `b-ber` will load the theme in the `themes` directory. Additionally, a notice will be displayed to the user.
+
+```
+$ bber theme list
+    The following themes are available:
+      ○ b-ber-theme-serif
+      ○ b-ber-theme-sans
+      ✓ b-ber-theme-crimson (duplicate)
+
+    Duplicate themes have been found in both the node_modules and _project/themes directory
+    Resolve this issue by either removing the duplicate directory from _project/themes or by running npm rm <location> <package>
 ```
