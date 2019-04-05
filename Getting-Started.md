@@ -29,11 +29,10 @@ Then click Install.
 
 ### Dependencies
 
-### Install `Node.js` and `yarn`, and Calibre
+### Install `NodeJS` and Calibre
 
 #### macOS, Linux, Windows
 1. Download and install [Node.js](https://nodejs.org/en/download/)
-1. Install yarn using your preferred method [here](https://yarnpkg.com/lang/en/docs/install/)
 1. Install Calibre from [here](https://calibre-ebook.com/download)
 
 **b-ber** is dependent on a [Calibre CLI](https://manual.calibre-ebook.com/generated/en/cli-index.html) command, `ebook-convert`. 

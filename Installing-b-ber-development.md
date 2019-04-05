@@ -13,9 +13,9 @@ $ npm i -g lerna
 ```
 $ git clone https://github.com/triplecanopy/b-ber.git
 $ cd b-ber 
-$ yarn
+$ npm i
 $ lerna bootstrap
-$ yarn build
+$ npm run build
 ```
 
 ### Link the `b-ber` Command Line Tools
@@ -29,8 +29,8 @@ $ cd path/to/b-ber/packages/b-ber-cli
 $ npm unlink
 $ cd path/to/b-ber
 $ git pull origin master
-$ yarn
-$ yarn bootstrap
+$ npm i
+$ lerna bootstrap
 $ cd path/to/b-ber/packages/b-ber-cli
 $ npm link
 ```
@@ -38,7 +38,7 @@ $ npm link
 If errors occur during re-linking, it may be necessary to remove all `node_modules` directories and re-install each packages dependencies. After removing the `node_modules` directories, run the following
 
 ```
-$ yarn
+$ npm i
 ```
 
 #### `bash` Alias Method
@@ -52,7 +52,7 @@ This method allows you to run `bber` commands without having to re-link the pack
 ```
 $ cd path/to/b-ber
 $ git pull origin master
-$ yarn
+$ npm i
 $ echo "alias _bber=\"$(pwd)/packages/b-ber-cli/dist/index.js\"" >> ~/.bash_profile
 ```
 
@@ -68,7 +68,7 @@ $ source ~/.bash_profile
 $ _bber
 ```
 
-After creating the symlink, you can `yarn watch` the `b-ber` repository directory for speedier development.
+After creating the symlink, you can `npm run watch` the `b-ber` repository directory for speedier development.
 
 
 ### Updating `b-ber`
@@ -76,5 +76,5 @@ After creating the symlink, you can `yarn watch` the `b-ber` repository director
 ```
 $ git pull origin master
 $ lerna bootstrap
-$ yarn build
+$ npm run build
 ```
