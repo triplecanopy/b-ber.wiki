@@ -1,4 +1,4 @@
-## Installing `b-ber` for Development
+## Installing `b-ber` for Development TEST
 
 The `b-ber` repository is a monorepo that is managed with [Lerna](https://lernajs.io/). This means that a number of `b-ber` packages are published to `npm` from the same codebase.
 
@@ -20,7 +20,7 @@ $ npm run build
 
 ### Link the `b-ber` Command Line Tools
 
-To use to the `bber` CLI, use either [`npm link`](#npm-link-method), or [create an alias](#bash-alias-method) to the the `b-ber-cli` package.
+To use to the `bber` CLI, use either [`npm link`](#npm-link-method), or [create an alias](#bash-alias-method) to the `b-ber-cli` package.
 
 #### `npm link` Method
 
@@ -35,7 +35,7 @@ $ cd path/to/b-ber/packages/b-ber-cli
 $ npm link
 ```
 
-If errors occur during re-linking, it may be necessary to remove all `node_modules` directories and re-install each packages dependencies. After removing the `node_modules` directories, run the following
+If errors occur during re-linking, it may be necessary to remove all `node_modules` directories and reinstall each packages' dependencies. After removing the `node_modules` directories, run the following:
 
 ```
 $ npm i
@@ -56,7 +56,7 @@ $ npm i
 $ echo "alias _bber=\"$(pwd)/packages/b-ber-cli/dist/index.js\"" >> ~/.bash_profile
 ```
 
-2. Reload the shell
+2. Reload the shell.
 
 ```
 $ source ~/.bash_profile
