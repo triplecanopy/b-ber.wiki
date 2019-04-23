@@ -1,6 +1,6 @@
 ## Installing `b-ber`
 
-1. Remove any existing `b-ber`s
+1. Remove any existing `b-ber`'s.
 
 ```
 $ npm rm -g @canopycanopycanopy/b-ber-cli \
@@ -30,7 +30,7 @@ $ npm i -g @canopycanopycanopy/b-ber-cli@latest \
            @canopycanopycanopy/b-ber-themes@latest
 ```
 
-3. Test that `bber` is available on the command line
+3. Test that `bber` is available on the command line.
 
 ```
 $ bber
