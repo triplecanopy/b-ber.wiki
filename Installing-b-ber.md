@@ -1,6 +1,6 @@
 ## Installing `b-ber`
 
-1. Remove any existing `b-ber`s TEST
+1. Remove any existing `b-ber`s
 
 ```
 $ npm rm -g @canopycanopycanopy/b-ber-cli \
