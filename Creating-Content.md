@@ -1,3 +1,5 @@
+# Creating Content
+
 If **b-ber** has been installed globally, you can begin your new project anywhere in your file system. Launch Terminal and navigate to where you would like your project to be stored. Then type:
 
 ```sh
