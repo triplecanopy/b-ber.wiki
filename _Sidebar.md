@@ -42,10 +42,10 @@
 
 ## Styling & Theming
 
-* [Adding Custom Styles](/triplecanopy/b-ber/wiki/Adding-Custom-Styles)
 * [Themes](/triplecanopy/b-ber/wiki/Themes)
   * [Themes: Serif](/triplecanopy/b-ber/wiki/Theme:-Serif)
   * [Themes: Sans](/triplecanopy/b-ber/wiki/Theme:-Sans)
+* [Adding Custom Styles](/triplecanopy/b-ber/wiki/Adding-Custom-Styles)
 * [Creating Custom Themes](/triplecanopy/b-ber/wiki/Creating-Custom-Themes)
 
 ## Misc
