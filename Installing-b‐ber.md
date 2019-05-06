@@ -1,4 +1,4 @@
-## Installing `b-ber`
+# Installing `b-ber`
 
 1. Remove any existing `b-ber`'s.
 
