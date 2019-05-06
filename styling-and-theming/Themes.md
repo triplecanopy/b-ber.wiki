@@ -62,7 +62,10 @@ Themes can either be added directly to the `_project/themes` directory, or can b
 ```
 $ bber theme list
     The following themes are available:
-      ✓ b-ber-theme-serif
+      ○ b-ber-theme-serif
       ○ b-ber-theme-sans
+      ✓ b-ber-theme-crimson (duplicate)
 
+    Duplicate themes have been found in both the node_modules and _project/themes directory
+    Resolve this issue by either removing the duplicate directory from _project/themes or by running npm rm <location> <package>
 ```
