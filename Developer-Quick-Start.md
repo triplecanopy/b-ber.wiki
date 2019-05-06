@@ -1,4 +1,4 @@
-## Developer Quick-Start
+## Developer Quick Start
 
 The `b-ber` repository is a monorepo that is managed with [Lerna](https://lernajs.io/). This means that a number of `b-ber` packages are published to `npm` from the same codebase.
 
