@@ -1,4 +1,4 @@
-## Installing `b-ber` for Development
+# Installing b-ber for Development
 
 The `b-ber` repository is a monorepo that is managed with [Lerna](https://lernajs.io/). This means that a number of `b-ber` packages are published to `npm` from the same codebase.
 
