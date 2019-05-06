@@ -1,3 +1,6 @@
+# All Directives
+**b-ber** has a number of custom **directives** using [markdown-it](https://github.com/markdown-it/markdown-it) extensions (based on the [EPUB 3 Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/) ) that can be found below.
+***
 * [`halftitlepage`](#halftitlepage)
 * [`titlepage`](#titlepage)
 * [`dedication`](#dedication)
