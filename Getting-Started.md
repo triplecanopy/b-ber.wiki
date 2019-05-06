@@ -1,3 +1,5 @@
+# Getting Started
+
 ## Prerequisites and Dependencies
 
 ### Prerequisites for macOS
