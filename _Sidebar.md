@@ -1,4 +1,4 @@
-## [b-ber](/triplecanopy/b-ber/wiki/Home)
+## [b-ber](/triplecanopy/b-ber/wiki/b‐ber)
 
 ## Getting Started
 
