@@ -1,6 +1,8 @@
+# Creating Custom Themes
+
 Themes are written in SCSS.  Currently there is no support for alternative CSS pre-processers.
 
-Adding custom themes is a five step process.  The code below can be used as a template (i.e., copy/pasted) for developing new themes
+Adding custom themes is a five step process.  The code below can be used as a template (i.e., copy/pasted) for developing new themes:
 
 1. Create the `_settings.scss` file
 1. Add the core theme SCSS, as well as any fonts and images that the theme uses
