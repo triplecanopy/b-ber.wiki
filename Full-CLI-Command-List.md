@@ -1,12 +1,10 @@
 # Full CLI Command List
 
-Making a book will only typically only consist of the `create`, `generate`, and `build` commands. For more granular control, it's possible to run helper commands from the CLI.
+Creating and publishing a project will typically only consist of the `create`, `generate`, and `build` commands. For more granular control it is possible to run helper commands from the CLI.
 
 ## Logging Output
 
-**b-ber** supports flags to change the verbosity of output during build.
-
-These can be set with the `log-level` flag, from `0` (quiet) to `4` (verbose).
+**b-ber** supports flags to change the verbosity of output during build. These can be set with the `log-level` flag, from `0` (quiet) to `4` (verbose).
 
 ```console
 $ bber build epub --log-level=0 # quiet
@@ -37,7 +35,7 @@ $ bber build epub --summarize --quiet
 
 ## Under Development
 
-As **b-ber** is still in active development, some commands are not fully implemented, or are, but can not be run directly from the CLI (e.g., they depend on prior sequence of commands which are called internally).
+As **b-ber** is still in active development, some commands are not fully implemented or can't be run directly from the CLI (e.g., they depend on prior sequence of commands which are called internally).
 
 As of June 2019, the following commands **cannot** be invoked directly from the command line:
 
