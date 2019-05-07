@@ -1,6 +1,8 @@
-# Installing `b-ber`
+# Installing b-ber
 
-1. Remove any existing `b-ber`'s.
+These instructions are for installing *b-ber* via [npm](https://www.npmjs.com/). For instructions on how to install *b-ber* for development, see [here](https://github.com/triplecanopy/b-ber/wiki/Installing-b%E2%80%90ber-for-Development).
+
+1. Remove any existing `b-ber` installations.
 
 ```
 $ npm rm -g @canopycanopycanopy/b-ber-cli \
@@ -15,7 +17,7 @@ $ npm rm -g @canopycanopycanopy/b-ber-cli \
             @canopycanopycanopy/b-ber-themes
 ```
 
-2. Install the latest `b-ber`. For testing out new features, it may be necessary to install `canary` versions. Do so by replacing `@latest` with `@canary` below.
+2. Install the latest **b-ber** packages. For testing out new features, it may be necessary to install `canary` versions. This can be done by replacing `@latest` with `@canary` before executing the commands.
 
 ```
 $ npm i -g @canopycanopycanopy/b-ber-cli@latest \
