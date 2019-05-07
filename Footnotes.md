@@ -1,6 +1,6 @@
 # Footnotes
 
-Footnotes should be placed at the end of the markdown file. During build, **b-ber** collects the notes and put them all in a `notes.xhtml` file and links them appropriately.
+Footnotes should be placed at the end of the markdown file where the footnote needs to be included. During build, **b-ber** collects the notes and put them in a `notes.xhtml` file and links them appropriately.
 
 ## Markdown (Input)
 
@@ -46,11 +46,10 @@ This is a[^1] sentence
 
 ### Behaviour
 
-1. A "notes.xhtml" page is automatically generated when running `bber build`.
+1. A `notes.xhtml` page is automatically generated when running `bber build`.
 2. All **footnotes** will appear in "notes.xhtml" under the chapter heading where their **references** appear.
-3. All **footnotes** in "notes.xhtml" will have a link back to their **references**. `bber build` does this automatically.
-4. "notes.xhtml" will be given the attribute `linear=no` in the `content.opf`, so that it is hidden from the regular flow of an epub.
-5. "notes.xhtml" will appear in the regular flow of a mobi, since mobi does not support `linear=no`).
-6. Clicking on a **reference** in a mobi file, or an epub file using iBooks, will open a small modal window with the **footnote**.
-7. "notes.xhtml" should **not** appear in the TOC.
+3. All **footnotes** in `notes.xhtml` will have a link back to their **references**. `bber build` does this automatically.
+4. `notes.xhtml` will be given the attribute `linear=no` in the `content.opf`, so that it is hidden from the regular flow of an EPUB. Please note: `notes.xhtml` will appear in the regular flow of the Mobi, since Mobi does not support `linear=no`.
+5. Clicking on a **reference** in a Mobi file, or an EPUB file if this behavior is supported in the reading software, will open a small modal window with the **footnote**.
+7. `notes.xhtml` should **not** appear in the TOC.
 
