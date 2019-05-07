@@ -1,3 +1,5 @@
+# Building Your Project
+
 To output a project to various formats, you will use the `build` command. More information about the output formats can be found in [Output Formats](/triplecanopy/b-ber/wiki/formats).
 
 ## All formats
