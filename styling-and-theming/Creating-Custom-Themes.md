@@ -2,13 +2,13 @@
 
 Themes are written in SCSS.  Currently there is no support for alternative CSS pre-processers.
 
-Adding custom themes is a five step process.  The code below can be used as a template (i.e., copy/pasted) for developing new themes:
+Adding custom themes is a five step process.  The code below can be used as a template for developing new themes:
 
-1. Create the `_settings.scss` file
-1. Add the core theme SCSS, as well as any fonts and images that the theme uses
-1. Create an `index.js` with a list of the theme's assets
-1. Add a themes directory to the project containing the new theme
-1. Add a `themes_directory` entry to the `config.yml`
+1. Create the `_settings.scss` file;
+1. Add the core theme SCSS, as well as any fonts and images that the theme uses;
+1. Create an `index.js` with a list of the theme's assets;
+1. Add a themes directory to the project containing the new theme;
+1. Add a `themes_directory` entry to the `config.yml`.
 
 A completed theme's structure will look something like this:
 
@@ -25,7 +25,7 @@ my-theme
 
 ## 1. Create the `_settings.scss`
 
-List all the variables and mixins that you want to be made available to the end-user
+List all the variables and mixins that you want to be made available to the end-user.
 
 ```scss
 // _settings.scss
@@ -36,7 +36,7 @@ $white: #fff;
 
 ## 2. Add the Core Theme Styles
 
-Create an entry-point SCSS file for the styles.  You can `import` other files or libraries as you like, and **b-ber** will pick these up during compilation.
+Create an entry-point SCSS file for the styles.  You can `import` other files or libraries as you like and **b-ber** will add these up during compilation.
 
 ```scss
 // application.scss
@@ -50,7 +50,7 @@ body {
 
 ## 3. Create the `index.js`
 
-List all of the assets that your theme is using here, and define an entry point for the theme.  The entry point is a relative path to the main SCSS file.
+This should list all of the assets that your theme is using and define an entry point for the theme. The entry point is a relative path to the main SCSS file.
 
 You can copy, paste, and modify the code below for your own `index.js` file:
 
@@ -67,9 +67,9 @@ module.exports = {
 }
 ```
 
-## 4. Add a Themes Directory
+## 4. Add a Themes Directory.
 
-The themes directory can live in a project, or anywhere on your computer.  In this case, we're including it in the project itself:
+The themes directory can live in a project, or anywhere on your computer. In this case we're including it in the project itself:
 
 ```
 my-project
@@ -89,9 +89,9 @@ my-project
   ...
 ```
 
-## 5. Tell **b-ber** Where you're storing your themes
+## 5. Tell **b-ber** Where you're storing your themes.
 
-Do this by adding a `themes_directory` entry to the main `config.yml` file:
+This is done by adding a `themes_directory` entry to the main `config.yml` file:
 
 ```yaml
 env: production
