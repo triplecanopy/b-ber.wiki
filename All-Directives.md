@@ -31,6 +31,8 @@
 * [`video-inline`](#video-inline)
 * [`logo`](#logo)
 
+***
+
 ## `halftitlepage`
 
 ### Required Attributes
