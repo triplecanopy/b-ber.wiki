@@ -54,6 +54,6 @@
 * [Errors](/triplecanopy/b-ber/wiki/Build-Errors)
 * [Image Formatting Guidelines](/triplecanopy/b-ber/wiki/Image-Formatting-Guidelines)
 * [Custom Javascript](/triplecanopy/b-ber/wiki/Custom-JavaScript)
-* [FAQ](/triplecanopy/b-ber/wiki/Glossary-&-FAQ)
+* [Glossary & FAQ](/triplecanopy/b-ber/wiki/Glossary-&-FAQ)
 * [Known Issues](/triplecanopy/b-ber/wiki/Known-Issues)
 
