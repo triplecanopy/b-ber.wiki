@@ -1,4 +1,4 @@
-## Markdown & Custom Directives
+# Authoring & Editing Content
 
 **b-ber** projects are authored in Markdown, using a combination of the CommonMark syntax, along with a custom **b-ber** syntax extensions called "directives." **b-ber** directives are used to create more complex formatting and relationships in the HTML than is possible with Markdown alone.
 
@@ -22,13 +22,13 @@ Text goes here.
 ::: exit:unique-ID
 ```
 
-### Container Directives
+## Container Directives
 
 The most common directive for authoring content is the container directive. A container directive wraps its content in an HTML `section` element. This is useful for scoping CSS styles, and maintaining structural semantics throughout the document. Container directives must always be closed with a corresponding `exit` directive.
 
 Here is an example of the `chapter` directive:
 
-#### Input
+### Input
 ```md
 ::: chapter:chapter-one
 
@@ -39,7 +39,7 @@ Some text goes here
 ::: exit:chapter-one
 ```
 
-#### Output
+### Output
 
 ```html
 <section id="_chapter-one" epub:type="bodymatter chapter" class="bodymatter chapter">
@@ -50,31 +50,31 @@ Some text goes here
 
 Note: **b-ber** automatically adds some HTML attributes the output such as classes and epub:types.
 
-### Media Directives
+## Media Directives
 
 **b-ber** offers support for including images, videos, and audio. There are a number of options to chose from, but the default system uses a thumbnail that links to a figures section at the back of the `backmatter` contents. The links and page order are automatically generated. The reason we developed this system is to maintain design integrity throughout a project to avoid clipped images and strange formatting that can be introduced when a user modifies their viewing preferences.
 
-#### Figures
+### Figures
 
 The `figure` directive will create new HTML pages for each of the figures encountered in the Markdown, and add these new pages to the `<type>.yml` files automatically during build. A `<type>.yml` file is the projects table of contents.
 
-## Without Caption
+#### Without Caption
 
-### Input
+##### Input
 ```
 ::: figure:figure-ID source:figure.jpg alt:"My Image"
 ```
 
-## With Caption
+#### With Caption
 
-### Input
+##### Input
 ```
 ::: figure:figure-ID source:figure.jpg alt:"My Image"
 :: Figure Caption
 ::
 ```
 
-### Output (Inline)
+#### Output (Inline)
 ```html
 <div class="landscape figure-sm">
   <figure id="figure-ID">
@@ -85,7 +85,7 @@ The `figure` directive will create new HTML pages for each of the figures encoun
 </div>
 ```
 
-### Output (Figures Page)
+##### Output (Figures Page)
 ```html
 <div class="figure-lg">
   <figure id="figure-ID">
@@ -102,8 +102,8 @@ The `figure` directive will create new HTML pages for each of the figures encoun
 ```
 
 
-#### Figures (Inline)
-Figures (Inline) display an image in the flow of the project on its own page or column. 
+### Inline Figures
+Inline figures display an image in the flow of the project on its own page or column. 
 
 #### Input
 
@@ -125,20 +125,18 @@ Figures (Inline) display an image in the flow of the project on its own page or 
   </figure>
 </div>
 ```
-
-
-#### Other Media
+## Other Media Directives
 
  * [Video](/triplecanopy/b-ber/wiki/Adding-Video-Elements)
  * [Audio](/triplecanopy/b-ber/wiki/Adding-Audio-Elements)
  * [Publisher Logo Directive](/triplecanopy/b-ber/wiki/Logo-Directive)
 
-### Miscellaneous Directives
+## Miscellaneous Directives
 
  * [Pull Quotes and Blockquotes](/triplecanopy/b-ber/wiki/Pull-Quotes-and-Block-Quotes)
  * [Dialogue](/triplecanopy/b-ber/wiki/Dialogue-Directive)
 
-#### Full Directive Examples & List
-* [All directives project repo](https://github.com/triplecanopy/projectprojectproject/tree/master/all-directives-demo)
+## Full Directive List & Examples
+* [All directives project repository](https://github.com/triplecanopy/projectprojectproject/tree/master/all-directives-demo)
 * [All directives](/triplecanopy/b-ber/wiki/all-directives)
 
