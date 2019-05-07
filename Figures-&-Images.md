@@ -1,3 +1,5 @@
+# Figures & Images
+
 ## Figures
 
 ## `figure` Directive
