@@ -1,6 +1,6 @@
 # Dialogue
 
-A `dialogue` directive can be used to create sections with multiple speakers, such as an interview. The markup that is generated wraps the speakers names in `span` elements, and adds HTML classes to their enclosing `p` elements to easily style them.
+A `dialogue` directive can be used to create sections with multiple speakers. The markup that is generated wraps the speakers names in `span` elements, and adds HTML classes to their enclosing `p` elements to allow for easy styling.
 
 ## Input
 ```md
@@ -10,7 +10,7 @@ A `dialogue` directive can be used to create sections with multiple speakers, su
 
 ::Speaker Two:: Ut tortor urna, consequat a libero eget, tincidunt venenatis dui. 
 
-::One:: Proin tempor suscipit nisi nec faucibus.
+::Speaker One:: Proin tempor suscipit nisi nec faucibus.
 
 ::: exit:interview-part-one
 ```
@@ -24,6 +24,6 @@ A `dialogue` directive can be used to create sections with multiple speakers, su
 
     <p class="interlocutor-parent"><span class="interlocutor">Speaker Two</span> Ut tortor urna, consequat a libero eget, tincidunt venenatis dui.</p>
     
-    <p class="interlocutor-parent"><span class="interlocutor">One</span> Proin tempor suscipit nisi nec faucibus.</p>
+    <p class="interlocutor-parent"><span class="interlocutor">Speaker One</span> Proin tempor suscipit nisi nec faucibus.</p>
 </section>
 ```
