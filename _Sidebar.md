@@ -19,7 +19,7 @@
 
 ## Publishing Your Project
 * [Building Your Project](/triplecanopy/b-ber/wiki/Building-Your-Project)
-* [Output Formats](/triplecanopy/b-ber/wiki/formats)
+* [Output Formats](/triplecanopy/b-ber/wiki/Output-Formats)
 * [Deployment](/triplecanopy/b-ber/wiki/Deployment)
 * [Full CLI Command List](/triplecanopy/b-ber/wiki/Full-CLI-Command-List)
 
