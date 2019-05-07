@@ -9,11 +9,11 @@
 
 ## Reporting Bugs
 
-Issues should be [reported](https://github.com/triplecanopy/b-ber/issues) at the b-ber project repository. Please use the template when creating a new issue. Issues should be tagged with the appropriately scoped label (b-ber/create, b-ber/theme, etc.) if it's clear where the issue originates. Other labels (bug, enhancement, etc.) should also be used when applicable.
+Issues should be [reported](https://github.com/triplecanopy/b-ber/issues) in the **b-ber** project repository. Please use the template when creating a new issue. Issues should be tagged with the appropriately scoped label ([b-ber/create](https://github.com/triplecanopy/b-ber/labels/b-ber%2Fcreate), [b-ber/themes](https://github.com/triplecanopy/b-ber/labels/b-ber%2Fthemes), etc.) if it is clear where the issue originates. Other labels ([bug](https://github.com/triplecanopy/b-ber/labels/bug), [enhancement](https://github.com/triplecanopy/b-ber/labels/enhancement), etc.) should also be used when applicable.
 
 ## Contribution Guidelines
 
-Pull requests are welcome. If you plan to contribute to b-ber's development please send a notification to [b-ber@canopycanopycanopy.com](mailto:b-ber@canopycanopycanopy.com), so that we are aware of any contributions you plan on making. There is no explicit style-guide, but a style of coding that's consistent with the existing codebase should be maintained.
+Pull requests are welcome. If you plan to contribute to **b-ber's** development please send an email to [b-ber@canopycanopycanopy.com](mailto:b-ber@canopycanopycanopy.com), so that we are aware of any contributions you plan on making. There is no explicit style-guide, but a style of coding that's consistent with the existing codebase should be maintained.
 
 ## Code of Conduct
 
