@@ -39,7 +39,7 @@ $ bber build epub --summarize --quiet
 
 As **b-ber** is still in active development, some commands are not fully implemented, or are, but can not be run directly from the CLI (e.g., they depend on prior sequence of commands which are called internally).
 
-As of October 2017, the following commands **cannot** be invoked directly from the command line:
+As of June 2019, the following commands **cannot** be invoked directly from the command line:
 
 - `editor` (Due to issues with the editor not shutting down properly);
 - `publish` (Incomplete. See [`src/bber-output/publish.es6`](https://github.com/triplecanopy/b-ber-creator/blob/master/src/bber-output/publish.es6) for details);
