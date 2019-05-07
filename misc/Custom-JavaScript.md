@@ -1,4 +1,6 @@
-New projects are initialised with a single JavaScript file that normalises some e-reader behaviour and provides helpers for other reading environments. The JavaScript can be modified and adapted.
+# Custom JavaScript
+
+New projects are initialized with a single JavaScript file that normalizes some e-reader behavior and provides helpers for other reading environments. The JavaScript can be modified and adapted.
 
 ## DOM Ready
 
