@@ -4,17 +4,12 @@ Errors will either be thrown by **b-ber**, or by third-party tools such as [Epub
 
 ## b-ber Errors
 
-**b-ber** will notify the user that an error was encountered, along with the line number in the Markdown, and a description of what went wrong. The following tells us that we've omitted an `id` for our directive in `project-name-chapter-01.md` at line 8.
+**b-ber** will notify the user that an error was encountered, along with the line number in the Markdown, and a description of what went wrong. The following tells us that we have a duplicate `id` for our directive in `project-name-chapter-01.md` at line 14.
 
 ```
 $ bber build epub
 
-    ...
-    
-    Starting [render]
-    Using [bber-output/render]
-
-    ERROR  Missing [id] attribute for directive at project-name-chapter-01.md:8
+b-ber ERR! Duplicate id attribute project-name_chapter-one. id must be unique at project-name-chapter-01.md:14
 
 ```
 
@@ -25,16 +20,15 @@ EPUBcheck errors will include the name of the file where the error was encounter
 ```
 $ bber build epub
 
-    ...
+Validating against EpubCheck 4.0.2
+Messages: 0 fatal / 1 errors
 
-    Validating against EpubCheck 4.0.2
-    Messages: 0 fatal / 2 errors
+epubcheck completed
 
-    epubcheck completed
+Command failed: java -jar epubcheck.jar -e 123456789.epub
+ERROR(RSC-007): 123456789.epub/OPS/text/project-name-colophon.xhtml(31,101): Referenced resource 'OPS/images/b-ber-logo.png' could not be found in the EPUB.
 
-    Command failed: java -jar /Users/maxwellsimmer/Sites/ccc/b-ber/packages/b-ber-create/node_modules/epub-zipper/vendor/epubcheck.jar -e 2017-10-20T18-59-51.172Z.epub
-    ERROR(RSC-007): 2017-10-20T18-59-51.172Z.epub/OPS/text/project-name-chapter-01.xhtml(15,165): Referenced resource 'OPS/text/broken-link' could not be found in the EPUB.
-    ERROR(RSC-007): 2017-10-20T18-59-51.172Z.epub/OPS/text/project-name_colophon.xhtml(31,101): Referenced resource 'OPS/images/b-ber-logo.png' could not be found in the EPUB.
+Check finished with errors
 ```
 
 
@@ -43,14 +37,9 @@ $ bber build epub
 If `ebook-convert` throws errors, it's likely due to an improperly installed version of Calibre, or un-linked/improperly linked version of Calibre's `ebook-convert`. Ensure that Calibre is [installed](/triplecanopy/b-ber/wiki/getting-started#dependencies) and the `ebook-convert` command is available in the console:
 
 ```
-$ ebook-convert # Should produce the following output
+$ ebook-convert
 
-    Usage: ebook-convert input_file output_file [options]
-
-    Convert an e-book from one format to another.
-
-    ...
-
+Usage: ebook-convert input_file output_file [options]
 ```
 
 If you receive `command not found` after running `ebook-convert`

@@ -18,18 +18,15 @@ This text will span the both columns in the reader view.
 ::: exit:spread-one
 
 ::: exit:spread-example
-
 ```
 
 ## Output
 
 ```html
 <section id="spread-example" epub:type="bodymatter chapter" class="bodymatter chapter">
-    <div class="spread">
-        <div class="spread__content">
-            <h1>Spread One</h1>
-            <p>This text will span the both columns in the reader view.</p>
-        </div>
-    </div>
+    <section id="spread-one" class=" spread">
+        <h1>Spread One</h1>
+        <p>This text will span the both columns in the reader view.</p>
+    </section>
 </section>
 ```

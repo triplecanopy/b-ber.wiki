@@ -1,5 +1,7 @@
 # Image Formatting Guidelines
 
+To ensure best results for all build types, images should conform to the following rules.
+
 ## General
 - JPG, Maximum Quality, 150 DPI;
 - PNG or GIF if the image requires a transparent background;
@@ -23,4 +25,4 @@ sample-project_chapter-1_image-name.jpg
 
 ## Cover Image
 
-The cover image follows the same rules as above. Our recommended size is `1600px x 2400px`.
+The cover image follows the same rules as above. Our recommended size is 1600px &times; 2400px.

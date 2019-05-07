@@ -23,7 +23,7 @@ my-theme
   ├── index.js
 ```
 
-## 1. Create the `_settings.scss`
+## 1. Create `_settings.scss`
 
 List all the variables and mixins that you want to be made available to the end-user.
 
@@ -48,7 +48,7 @@ body {
 }
 ```
 
-## 3. Create the `index.js`
+## 3. Create `index.js`
 
 This should list all of the assets that your theme is using and define an entry point for the theme. The entry point is a relative path to the main SCSS file.
 

@@ -1,6 +1,6 @@
 # Installing b-ber
 
-These instructions are for installing b-ber via [npm](https://www.npmjs.com/) using a CLI. For instructions on how to install b-ber for development, please see [Installing b-ber for development](https://github.com/triplecanopy/b-ber/wiki/Installing-b%E2%80%90ber-for-Development).
+These instructions are for installing b-ber via [npm](https://www.npmjs.com/) using a CLI. For instructions on how to install b-ber for development, please see [Installing b-ber for development](https://github.com/triplecanopy/b-ber/wiki/Installing-b-ber-for-Development).
 
 1. Remove any existing b-ber installations.
 

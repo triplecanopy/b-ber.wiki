@@ -8,55 +8,64 @@ Scripts that must fire once the DOM is ready should use the `domReady` function 
 
 ```js
 // Examples for using the domReady function:
-//
-// domReady(fn)
-// domReady(function() {})
-// domReady(fn, context)
-// domReady(function(context) {}, ctx)
+
+domReady(fn);
+
+domReady(function() {});
+
+domReady(fn, context);
+
+domReady(function(context) {}, ctx);
 ```
 
 This will ensure that the scripts run in all environments, including the b-ber-reader, and e-readers that support JavaScript.
 
 ```js
-function domReadyHandler() {
-    console.log('DOM is ready')
+function doStuff() {
+    // 
 }
 
-domReady(domReadyHandler)
+domReady(doStuff);
 ```
 
 To target a specific environment, a user can access the `env` property of the global `window.bber` object:
 
 ```js
-function doNotRunInReaderBuilds() {
-    if (window.bber.env === 'reader') return
-    console.log('Not a reader build')
+function readerOnly() {
+    if (window.bber.env !== 'reader') {
+        return;
+    }
+    
+    // Do something reader-specific
 }
 ```
 
 ## Remove Links from Pop-ups in iBooks
 
 ```js
-function clicked(e) {
+function handleClick(e) {
     // Images wrapped in links still behave like links
-    window.location.href = this.getAttribute('href')
-    return false
+    window.location.href = this.getAttribute('href');
+    return false;
 }
 
 function main() {
-    // Normalize link behaviour on iBooks, without interfering with footnotes,
-    // but don't run in reader builds since it conflicts with the React event handlers.
-    if (window.bber.env === 'reader') return
-    var links = document.getElementsByTagName('a')
-    links = Array.prototype.slice.call(links, 0)
+    // Normalize link behaviour on iBooks, without interfering with footnotes, but don't run in reader builds since it conflicts with the React event handlers.
+    if (window.bber.env === 'reader') return;
+
+    var links = document.getElementsByTagName('a');
+
+    links = Array.prototype.slice.call(links, 0);
     links = links.filter(function(l) {
-        return l.classList.contains('footnote-ref') === false
-    })
+        return l.classList.contains('footnote-ref') === false;
+    });
 
     for (var i = 0; i < links.length; i++) {
-        links[i].onclick = clicked
+        links[i].onclick = handleClick;
     }
 }
 
-domReady(main)
+domReady(function() {
+    main();
+});
 ```

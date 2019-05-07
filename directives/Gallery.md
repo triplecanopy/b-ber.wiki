@@ -19,27 +19,21 @@ The example below assumes that there are both the image and video assets exist i
 ## Output
 
 ```html
-<div class="figure__large figure__inline figure__fullbleed">
-    <figure id="my-gallery">
-        <div class="figure__items">
-            <div class="gallery__item" data-gallery-item="one">
-                <img data-image="my-image-jpg" src="../images/my-image.jpg" alt="my-image.jpg" />
-                <div class="figcaption" data-caption="my-image-jpg">
-                    <p class="small">Image caption</p>
-                </div>
-            </div>
+<section id="my-gallery" class=" gallery">
+    <div class="gallery__item" data-gallery-item="one">
+        <img data-image="my-image-jpg" src="../images/my-image.jpg" alt="my-image.jpg" />
+        <div class="figcaption" data-caption="my-image-jpg">
+            <p class="small">Image caption</p>
         </div>
-
-        <div class="figure__items">
-            <div class="gallery__item" data-gallery-item="two">
-                <section class="video">
-                    <video data-video="my-video">
-                        <source src="../media/my-video.mp4" type="video/mp4" />
-                    </video>
-                    <button data-media-controls="my-video" class="media__controls media__controls--play" />
-                </section>
-            </div>
+    </div>
+    <div class="gallery__item" data-gallery-item="two">
+        <section class="video">
+            <video data-video="my-video"></video>
+            <button data-media-type="video" data-media-controls="my-video"
+                class="media__controls media__controls--play" />
+        </section>
+        <div class="figcaption" data-caption="my-video">
+            <p class="small">Video caption</p>
         </div>
-    </figure>
-</div>
-```
+    </div>
+</section>

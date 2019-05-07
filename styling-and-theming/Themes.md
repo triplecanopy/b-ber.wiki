@@ -34,7 +34,7 @@ $ bber theme set b-ber-theme-sans
   b-ber info Updated theme to b-ber-theme-sans
 ```
 
-## Using the `_settings.scss` File
+## Using `_settings.scss`
 
 The `_settings.scss` file contains a list of variables for adjusting the appearance of the theme.
 
@@ -48,7 +48,7 @@ $info: #5050c5  !default;
 
 Update the variables to customize the theme.
 
-## Using the `_overrides.scss` File
+## Using `_overrides.scss`
 
 **b-ber** guarantees that the styles `_overrides.scss` will be the last entries to the bundled `application.css` that is injected into the XHTML. Add any custom overrides to this file.
 

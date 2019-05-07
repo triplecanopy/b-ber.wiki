@@ -22,7 +22,7 @@ $ npm run build
 
 To use to the b-ber CLI, use either [`npm link`](#npm-link-method), or [create an alias](#bash-alias-method) to the `b-ber-cli` package.
 
-### npm link method
+### Linking with npm
 
 ```
 $ cd path/to/b-ber/packages/b-ber-cli
@@ -41,7 +41,7 @@ If errors occur during re-linking, it may be necessary to remove all `node_modul
 $ npm i
 ```
 
-### `bash` Alias Method
+### Creating a `bash` Alias
 
 This method allows you to run `bber` commands without having to re-link the package whenever a file changes.
 
