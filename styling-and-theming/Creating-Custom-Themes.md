@@ -67,7 +67,7 @@ module.exports = {
 }
 ```
 
-## 4. Add a Themes Directory.
+## 4. Add a Themes Directory
 
 The themes directory can live in a project, or anywhere on your computer. In this case we're including it in the project itself:
 
@@ -89,7 +89,7 @@ my-project
   ...
 ```
 
-## 5. Tell **b-ber** Where you're storing your themes.
+## 5. Tell **b-ber** Where you're storing your themes
 
 This is done by adding a `themes_directory` entry to the main `config.yml` file:
 
