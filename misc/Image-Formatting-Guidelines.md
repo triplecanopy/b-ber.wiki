@@ -1,3 +1,5 @@
+# Image Formatting Guidelines
+
 ## General
 - JPG, Maximum Quality, 150 DPI;
 - PNG or GIF if the image requires a transparent background;
