@@ -1,3 +1,5 @@
+# Footnotes
+
 Footnotes should be placed at the end of the markdown file. During build, **b-ber** collects the notes and put them all in a `notes.xhtml` file and links them appropriately.
 
 ## Markdown (Input)
