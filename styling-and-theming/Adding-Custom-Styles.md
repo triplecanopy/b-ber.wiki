@@ -1,12 +1,12 @@
 # Adding Custom Styles
 
-Custom styles can be added by overriding the current theme defaults.
+Custom styles can be added by overriding the currently selected theme defaults.
 
-When running `bber create`, a `_settings.scss` and an `_overrides.scss` are created and added to `_project/_stylesheets/<theme name>`. The currently selected theme can be overriden in by changing variables in the new `_settings.scss` file, and additional SCSS can be added to the new `_overrides.scss` if creating complex layouts.
+When running `bber create`, a `_settings.scss` and an `_overrides.scss` are created and added to `_project/_stylesheets/<theme name>`. The currently selected theme can be overridden by changing variables in the newly generated `_settings.scss` file, and additional SCSS can be added to the new `_overrides.scss`.
 
 ### \_settings.scss
 
-`_settings.scss` contains the theme's default variables which can be changed to customize some basic styles like font-family and text color. An example of an `_settings.scss` file might be
+`_settings.scss` contains the theme's default variables which can be changed to customize some basic styles like font-family and text color. An example of an `_settings.scss` file would include:
 
 ```scss
 $white: #fff    !default;
@@ -17,14 +17,13 @@ $info: #5050c5  !default;
 
 ### \_overrides.scss
 
-`_overrides.scss` is a blank file to which custom styles can be added to the publication. Add any new sytles here!
-
+`_overrides.scss` is a blank file in custom styles can be added to the project.
 
 ## Customizing the Default Themes
 
-The themes that come bundled with **b-ber** — `serif` and `sans` — include a number of useful SCSS variables and mixins that can be used in the `_settings.scss` and `_overrides.scss` files.
+The themes that come bundled with **b-ber** — `b-ber-theme-serif` and `b-ber-theme-sans` — include a number of useful SCSS variables and mixins that can be used in the `_settings.scss` and `_overrides.scss` files.
 
-Some of the available mixins include
+Some of the available mixins include:
 
 * [`break`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#break) for media queries
 * [`font-face`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#font-face) for including fonts
@@ -35,30 +34,27 @@ Detailed information about each of the mixins and variables can be found on the 
 
 ## Customizing Styles for Specific Builds
 
-It may be necessary to include/omit some styles depending on the output format (epub, mobi, or web). Platform-specific styles can be managed by wrapping SCSS in the global `$build` variable by checking it against one of the three output formats
-
-__Input:__
-
-```
-$ bber build web
-```
+It may be necessary to include or omit some styles depending on the [output format](/triplecanopy/b-ber/wiki/Output-Formats). Format-specific styles can be managed by wrapping SCSS in the global `$build` variable by checking it against one of the three output formats where this functionality is supported:
 
 __SCSS:__
 
 ```scss
 // _overrides.scss
-h1 {
-  @if $build == 'web' {
-    color: blue;
-  }
-  @else {
-    color: red;
-  }
+@if $build == 'epub' {
+    body {
+        color: black;
+    }
+}
+@if $build == 'reader' {
+    body {
+        color: purple;
+    }
+}
+@if $build == 'web' {
+    body {
+        color: blue;
+    }
 }
 ```
+In the above example, the EPUB body font color would be `black`; the Reader body font color would be `purple`; the Web body font color would be `blue`
 
-__Output:__
-
-```scss
-h1 { color: blue; }
-```
