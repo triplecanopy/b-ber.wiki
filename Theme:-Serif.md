@@ -1,12 +1,12 @@
-# Theme: Serif
+# Theme: b-ber-theme-serif
 
-The user can modify any of the settings in `_project/serif/_settings.scss`, and additional styling should take place in the `_project/serif/_overrides.scss` file.
+The user can modify any of the settings in `_project/serif/_settings.scss` and additional styling should take place in the `_project/serif/_overrides.scss` file.
 
-This page covers instructions on using the varaibles and mixins made available by the `serif` theme.
+This page covers instructions on using the variables and mixins made available by the `b-ber-theme-serif` theme.
 
 ## Variables
 
-The following is not exhaustive.  It covers the non-standard variables listed the `_settings.scss` file only.
+The following list is not exhaustive. It covers the non-standard variables listed the `_settings.scss` file only.
 
 <table>
     <thead>
@@ -60,7 +60,7 @@ The following list is not exhaustive.  It shows only the most commonly used mixi
 
 ### `break`
 
-Add media queries
+Add media queries.
 
 #### Example
 
@@ -89,7 +89,7 @@ Add media queries
 
 ### `font-face`
 
-Short-hand for CSS @font-face declaration
+Short-hand for CSS @font-face declaration.
 
 #### Example
 
@@ -119,7 +119,7 @@ Short-hand for CSS @font-face declaration
 
 ### `one-line`, `two-lines`, `...`
 
-Add some vertical space
+Add vertical space.
 
 #### Example
 
@@ -139,9 +139,7 @@ section {
 
 #### Parameters
 
-A single integer, which represents the base size used to calculate the resulting measuerment.  Explanation below.
-
-Let's say we have this in our `_settings.scss`:
+A single integer, which represents the base size used to calculate the resulting measurement.  For example, the following is in the `_settings.scss`:
 
 ```
 $font-size-base: 1em;
@@ -150,7 +148,7 @@ $line-height-base: 1.3;
 $font-scale: 'minor-second'; // A ratio to calculate steps in font-size
 ```
 
-Internally, this creates a list which looks like the following:
+Internally, this creates a list which would appear as the following:
 
 ```scss
 $font-sizes: (
@@ -161,7 +159,7 @@ $font-sizes: (
 );
 ```
 
-When we pass `0` into `one-line`, it calculates the line-height for `$font-sizes(0)`, or 1em:
+When we pass `0` into `one-line` it calculates the line-height for `$font-sizes(0)`, or 1em:
 
 ```
 1em * 1.3 = 1.3em
@@ -177,8 +175,7 @@ section {
 }
 ```
 
-
-For simplicity, the following convenience mixins are also available, which also all take a single argument for the base size:
+For simplicity, the following mixins are also available, which also take a single argument for the base size:
 
 * `two-lines()`
 * `three-lines()`
@@ -187,7 +184,7 @@ For simplicity, the following convenience mixins are also available, which also 
 
 ### `one-em`, `two-ems`, `...`
 
-Same as the `n-lines` mixin, but used for horizontal space. There are also the following convenience methods available:
+This is the same as the `n-lines` mixin, but used for horizontal space. There are also the following methods available:
 
 * `two-ems()`
 * `three-ems()`
@@ -233,4 +230,4 @@ section {
 
 #### Parameters
 
-Same as CSS padding/margin declarations (`top`, `right`, `bottom`, `left`), with an extra number as the last parameter for the font-size base to do the calculations against.
+This is the same as CSS padding/margin declarations (`top`, `right`, `bottom`, `left`), with an extra number as the last parameter for the font-size base to do the calculations against.
