@@ -8,7 +8,7 @@ The **b-ber** video element must be declared with an `id` and `source` attribute
 
 ### `video`
 
-The `video` directive, when rendered into XHTML, will add the poster image to the body of the book, which when clicked, links to the corresponding full-size video in the Figures section of the project.
+The `video` directive, when rendered into XHTML, will add the poster image to the body of the project, which when clicked, links to the corresponding full-size video in the Figures section of the project.
 
 ```
 ::: video:my-id source:my-video poster:poster-image.jpg
@@ -64,7 +64,7 @@ Add video files to the `_media` folder.  Videos in different formats should all 
 
 ### A Note on File Formats
 
-**b-ber** suggests using a number of different formats to support various build types. For the `web` build, it's best practice to include `mp4`, `ogv` (OGG video), and `webm` formats. For EPUB builds, Apple suggests that video formats be in the .m4v format to play in Books on macOS and iOS, although .mp4 videos will also work. 
+**b-ber** suggests using a number of different formats to support various build types. For the `web` build, it's best practice to include `mp4`, `ogv` (OGG video), and `webm` formats. For EPUB builds, Apple suggests that video formats be in the .m4v format to play in the Books app on macOS and iOS, although .mp4 videos will also work. 
 
 ```
 _project/_media
@@ -82,9 +82,9 @@ Add the `video` directive to the Markdown.
 ::: video:my-unique-id source:my-video poster:poster-image.jpg controls:yes
 ```
 
-**Note**: Books requires that the `controls` attribute is specified or users will be unable to play the video.
+**Note**: The Books app on macOS and iOS requires that the `controls` attribute is specified or users will be unable to play the video.
 
-When building the the book, **b-ber** will add the sources that match the file name (without the extension) that's defined in the `source` attribute.
+When building the the project, **b-ber** will add the sources that match the file name (without the extension) that's defined in the `source` attribute.
 
 ```html
 <video id="_my-unique-id" controls="controls" poster="../images/poster-image.jpg">
@@ -119,7 +119,7 @@ Add the `video` directive to the Markdown with the video's URL as the `source` a
 ::: video:my-unique-id source:'https://https://player.vimeo.com/video/1234567890?api=1&player_id=my_iframe_id' poster:poster-image.jpg
 ```
 
-**Note**: iBooks does *not* require .m4v files when videos are hosted remotely.
+**Note**: The Books app on macOS and iOS does *not* require .m4v files when videos are hosted remotely.
 
 ## Notes on Formatting Files
 
