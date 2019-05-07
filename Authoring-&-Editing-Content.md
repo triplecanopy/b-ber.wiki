@@ -1,6 +1,6 @@
 # Authoring & Editing Content
 
-**b-ber** projects are authored in Markdown, using a combination of the CommonMark syntax, along with a custom **b-ber** syntax extensions called "directives." **b-ber** directives are used to create more complex formatting and relationships in the HTML than is possible with Markdown alone.
+**b-ber** projects are authored in [Markdown](https://en.wikipedia.org/wiki/Markdown), using a combination of the [CommonMark](https://commonmark.org/) syntax, along with a custom **b-ber** syntax extensions called "directives." **b-ber** directives are used to create more complex formatting and relationships in the HTML than is possible with Markdown alone.
 
 The most common syntax for **b-ber** directives is:
 
@@ -24,7 +24,7 @@ Text goes here.
 
 ## Container Directives
 
-The most common directive for authoring content is the container directive. A container directive wraps its content in an HTML `section` element. This is useful for scoping CSS styles, and maintaining structural semantics throughout the document. Container directives must always be closed with a corresponding `exit` directive.
+The most common directive for authoring content is the container directive. A container directive wraps its content in an HTML `section` element. This maintains structural semantics throughout the document and is useful for scoping CSS styles. Container directives must always be closed with a corresponding `exit` directive.
 
 Here is an example of the `chapter` directive:
 
@@ -125,18 +125,18 @@ Inline figures display an image in the flow of the project on its own page or co
   </figure>
 </div>
 ```
-## Other Media Directives
+## Other Directives
 
- * [Video](/triplecanopy/b-ber/wiki/Adding-Video-Elements)
- * [Audio](/triplecanopy/b-ber/wiki/Adding-Audio-Elements)
- * [Publisher Logo Directive](/triplecanopy/b-ber/wiki/Logo-Directive)
-
-## Miscellaneous Directives
-
- * [Pull Quotes and Blockquotes](/triplecanopy/b-ber/wiki/Pull-Quotes-and-Block-Quotes)
- * [Dialogue](/triplecanopy/b-ber/wiki/Dialogue-Directive)
-
-## Full Directive List & Examples
-* [All directives project repository](https://github.com/triplecanopy/projectprojectproject/tree/master/all-directives-demo)
-* [All directives](/triplecanopy/b-ber/wiki/all-directives)
+* [All Directives](/triplecanopy/b-ber/wiki/all-directives)
+ * Text
+   * [Pull Quotes and Blockquotes](/triplecanopy/b-ber/wiki/Pull-Quotes-and-Block-Quotes)
+   * [Dialogue ](/triplecanopy/b-ber/wiki/Dialogue)
+   * [Footnotes](/triplecanopy/b-ber/wiki/Footnotes)
+ * Media
+   * [Video](/triplecanopy/b-ber/wiki/Video)
+   * [Audio](/triplecanopy/b-ber/wiki/Audio)
+   * [Gallery](/triplecanopy/b-ber/wiki/Gallery)
+* Misc
+   * [Spread](/triplecanopy/b-ber/wiki/Spread)
+   * [Publisher's Logo](/triplecanopy/b-ber/wiki/Publisher's-Logo-Directive)
 
