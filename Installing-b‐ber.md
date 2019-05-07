@@ -1,8 +1,8 @@
 # Installing b-ber
 
-These instructions are for installing **b-ber** via [npm](https://www.npmjs.com/). For instructions on how to install *b-ber* for development, see [here](https://github.com/triplecanopy/b-ber/wiki/Installing-b%E2%80%90ber-for-Development).
+These instructions are for installing **b-ber** via [npm](https://www.npmjs.com/). For instructions on how to install **b-ber** for development, please see [here](https://github.com/triplecanopy/b-ber/wiki/Installing-b%E2%80%90ber-for-Development).
 
-1. Remove any existing `b-ber` installations.
+1. Remove any existing **b-ber** installations.
 
 ```
 $ npm rm -g @canopycanopycanopy/b-ber-cli \
