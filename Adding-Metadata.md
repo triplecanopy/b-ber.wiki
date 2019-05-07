@@ -1,3 +1,5 @@
+# Adding Metadata
+
 A `metadata.yml` is created for each project automatically after starting a new project with `bber create`. The metadata in this file is added to the publication during the build process both as XML which you can see in the `content.opf`, as well as in the XHTML in the `JSON+LD` format.
 
 ## Editing Metadata
