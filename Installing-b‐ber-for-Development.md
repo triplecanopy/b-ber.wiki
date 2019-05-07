@@ -1,14 +1,14 @@
 # Installing b-ber for Development
 
-The `b-ber` repository is a monorepo that is managed with [Lerna](https://lernajs.io/). This means that a number of `b-ber` packages are published to `npm` from the same codebase.
+The **b-ber** repository is a monorepo that is managed with [Lerna](https://lernajs.io/). This means that a number of **b-ber** packages are published to npm from the same codebase.
 
-### Install Lerna
+## Install Lerna
 
 ```
 $ npm i -g lerna
 ```
 
-### Clone the Repo and Install Dependencies
+## Clone the Repository and Install Dependencies
 
 ```
 $ git clone https://github.com/triplecanopy/b-ber.git
@@ -18,11 +18,11 @@ $ lerna bootstrap
 $ npm run build
 ```
 
-### Link the `b-ber` Command Line Tools
+## Link the b-ber Command Line Tools
 
 To use to the `bber` CLI, use either [`npm link`](#npm-link-method), or [create an alias](#bash-alias-method) to the `b-ber-cli` package.
 
-#### `npm link` Method
+### npm link Method
 
 ```
 $ cd path/to/b-ber/packages/b-ber-cli
@@ -41,7 +41,7 @@ If errors occur during re-linking, it may be necessary to remove all `node_modul
 $ npm i
 ```
 
-#### `bash` Alias Method
+### `bash` Alias Method
 
 This method allows you to run `bber` commands without having to re-link the package whenever a file changes.
 
@@ -70,8 +70,7 @@ $ _bber
 
 After creating the symlink, you can `npm run watch` the `b-ber` repository directory for speedier development.
 
-
-### Updating `b-ber`
+## Updating `b-ber`
 
 ```
 $ git pull origin master
