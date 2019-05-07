@@ -6,7 +6,7 @@ Supported options are outlined below.
 
 ## `env`
 #### Description
-Current build environment
+Current build environment.
 #### Default Value
 ```
 development
@@ -28,7 +28,7 @@ serif
 
 ## `src`
 #### Description
-of the source directory
+of the source directory.
 #### Default Value
 ```
 _project
@@ -39,7 +39,7 @@ _project
 
 ## `dist`
 #### Description
-Prefix for the name of the build directory. When building an Epub, the output directory name will be `project-epub`
+Prefix for the name of the build directory. When building an EPUB, the output directory name will be `project-epub`.
 #### Default Value
 ```
 project
@@ -88,7 +88,7 @@ yaml
 
 ## `ignore`
 #### Description
-Ignores files or folders. Useful when used with build-specific configuration files for omitting unneeded assets
+Ignores files or folders. This is useful when used with build-specific configuration files for omitting unneeded assets.
 #### Default Value
 
 ```
@@ -101,7 +101,7 @@ Ignores files or folders. Useful when used with build-specific configuration fil
 
 ## `base_url`
 #### Description
-URL to map assets to during the `web` build
+URL to map assets to during the `web` build.
 #### Default Value
 ```
 null
@@ -112,7 +112,7 @@ null
 
 ## `base_path`
 #### Description
-Path that will be appended to the URL for the `reader` build
+Path that will be appended to the URL for the `reader` build.
 #### Default Value
 ```
 null
@@ -123,7 +123,7 @@ null
 
 ## `remote_url`
 #### Description
-URL where the project is hosted for the `reader` build
+URL where the project is hosted for the `reader` build.
 #### Default Value
 ```
 null
@@ -134,7 +134,7 @@ null
 
 ## `reader_url`
 #### Description
-URL where the remote `reader` build is located
+URL where the remote `reader` build is located.
 #### Default Value
 ```
 null
@@ -145,7 +145,7 @@ null
 
 ## `bucket_url`
 #### Description
-S3 bucket URL where the remote project is located. Used during the `deploy` task
+S3 bucket URL where the remote project is located. Used during the `deploy` task.
 #### Default Value
 ```
 null
@@ -156,7 +156,7 @@ null
 
 ## `private`
 #### Description
-Injects a `robots` meta tag into the XHTML `head` elements during build with `follow/`nofollow` and `index`/`noindex`
+Injects a `robots` meta tag into the XHTML `head` elements during build with `follow/`nofollow` and `index`/`noindex`.
 #### Default Value
 ```
 false
@@ -167,7 +167,7 @@ false
 
 ## `builds`
 #### Description
-Label and URL for remotely hosted downloads
+Label and URL for remotely hosted downloads.
 #### Default Value
 ```
 null
@@ -178,7 +178,7 @@ null
 
 ## `epub | mobi | pdf | reader | sample | web`
 #### Description
-Custom build specific configuration settings. Accepts all properties of the main configuration file
+Custom build specific configuration settings. Accepts all properties of the main configuration file.
 #### Default Value
 ```
 null
@@ -189,7 +189,7 @@ null
 
 ## `remote_javascripts`
 #### Description
-Remotely hosted JavaScripts. URLs added here will be injected into the HTML before the closing `body` tag
+Remotely hosted JavaScripts. URLs added here will be injected into the HTML before the closing `body` tag.
 #### Default Value
 ```
 null
@@ -200,7 +200,7 @@ null
 
 ## `remote_stylesheets`
 #### Description
-Remotely hosted stylesheets. URLs added here will be injected into the HTML's `head` element
+Remotely hosted stylesheets. URLs added here will be injected into the HTML's `head` element.
 #### Default Value
 ```
 null
@@ -211,7 +211,7 @@ null
 
 ## `ui_options`
 #### Description
-Defines UI display settings for `header` and `footer` navigation icons in the `reader` build. Object labels accept ##boolean values
+Defines UI display settings for `header` and `footer` navigation icons in the `reader` build. Object labels accept ##boolean values.
 #### Default Value
 
 ```yaml
@@ -298,26 +298,26 @@ ui_options:
 # Deployment Settings
 # ------------------------------------------------------------------------------
 
-# Add a no-follow tag to the web build for private projects
+# Add a no-follow tag to the web build for private projects.
 private: false
 
 # Location of assets for the web build. This is necessary since the web build is
-# a static website, and requires correct remote path names to load assets
+# a static website, and requires correct remote path names to load assets.
 base_url: /demos/my-book
 
 # Path that will be prepended to the URL when rendering the reader. This is
 # useful for creating logical URL structures in an existing application, e.g.,
 # on a website hosting books, the `base_path` could be changed to `/book` so
-# that all reader projects are served at `/book/my-project`
+# that all reader projects are served at `/book/my-project`.
 base_path: /demos/my-book
 
-# Location of the remotely hosted project
+# Location of the remotely hosted project.
 remote_url: https://s3.amazonaws.com/my-bucket/my-object
 
-# Location of the reader directory in the remotely hosted project
+# Location of the reader directory in the remotely hosted project.
 reader_url: https://s3.amazonaws.com/my-bucket/my-object/project-reader
 
-# Location of the S3 bucket where a build is hosted. This is used during the `bber deploy`
+# Location of the S3 bucket where a build is hosted. This is used during the `bber deploy`.
 bucket_url: s3://my-bucket/my-object
 remote_url: https://example.com/
 
