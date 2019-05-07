@@ -1,12 +1,14 @@
 # Audio
 
-Audio files can be added to a project using either the `audio` or `audio-inline` directives. Audio files can be hosted either locally or remotely. The behavior of the `audio` and `audio-inline` directives mimics that of the `video` and `video-inline` directives.
+Audio files can be added to a project using either the `audio` or `audio-inline` directives. Audio files can be hosted either locally or remotely. The behavior of the `audio` and `audio-inline` directives mimics that of the `video` and `video-inline` [directives](/triplecanopy/b-ber/wiki/Video).
 
-## Directive Syntax
+The **b-ber** audio element must be declared with an `id` and `source` attribute. The file name in the **b-ber** `source` attribute must not have an extension.
+
+## Directives
 
 ### `audio`
 
-The `audio` directive, when rendered into HTML, will add the poster image to the body of the book, which, when clicked, links to the corresponding full-size audio in the Figures section of the publication.
+The `audio` directive, when rendered into HTML, will add the poster image to the body of the project, which when clicked, links to the corresponding audio player in the [Figures](/triplecanopy/b-ber/wiki/Figures-&-Images) section of the project.
 
 ```
 ::: audio:my-id source:my-audio poster:poster-image.jpg
@@ -14,7 +16,7 @@ The `audio` directive, when rendered into HTML, will add the poster image to the
 
 ### `audio-inline`
 
-The `audio-inline` directive, when rendered into HTML, will add the audio directly into the flow of the publication.
+The `audio-inline` directive, when rendered into HTML, will add the audio player directly into the flow of the project.
 
 ```
 ::: audio-inline:my-id source:my-audio poster:poster-image.jpg
@@ -22,13 +24,7 @@ The `audio-inline` directive, when rendered into HTML, will add the audio direct
 
 ## Supported Attributes
 
-The **b-ber** audio element must be declared with an `id` and `source` attribute. The file name in the **b-ber** `source` attribute must not have an extension.
-
-```
-::: audio:my-id source:my-audio
-```
-
-The `audio` directive also supports all of the same attributes as the HTML5 Audio element. Boolean attributes must be assigned `yes`, or omitted.
+The `audio` directive supports all of the same attributes as the [HTML5 Audio](https://www.w3schools.com/html/html5_audio.asp) element. Boolean attributes must be assigned `yes`, or omitted.
 
 * `autoplay`
 * `autobuffer`
@@ -62,11 +58,11 @@ The `audio` directive also supports an optional caption. Captions are added by e
 
 ## Adding Local Audio
 
-Add some audio files to the `_media` folder.  Audio files in different formats should all have the same base name.
+Add audio files to the `_media` folder.  Audio files in different formats should all have the **same base name**.
 
 ### A Note on File Formats
 
-**b-ber** suggests using a number of different formats to support various build types. For the `web` build, it's best practice to include the `mp3` and `oga` (OGG audio) formats. For Epub builds, iBooks requires an .m4a file to play audio. Note that, for video, the Apple-specific encoding is not required, although this is not the case with audio for iBooks.
+**b-ber** suggests using a number of different formats to support various build types. For the `web` build, it's best practice to include the `mp3` and `oga` (OGG audio) formats. For EPUB builds, the Books app on macOS and iOS requires an .m4a file to play audio. Note that, for video, the Apple-specific encoding is not required, although this is not the case with audio for the Books app on macOS and iOS.
 
 ```
 _project/_media
@@ -83,9 +79,9 @@ Add the `audio` directive to the Markdown.
 ::: audio:my-unique-id source:my-audio controls:yes
 ```
 
-**Note**: iBooks requires that the `controls` attribute is specifed, or users will be unable to play the audio.
+**Note**: The Books app on macOS and iOS requires that the `controls` attribute is specifed, or users will be unable to play the audio.
 
-When building the the book, **b-ber** will add the sources that match the file name (without extension) that's defined in the `source` attribute.
+When building the the project, **b-ber** will add the sources that match the file name (without extension) that's defined in the `source` attribute.
 
 ```html
 <audio id="_my-unique-id" controls="controls">
@@ -108,7 +104,7 @@ Add the `audio` directive to the Markdown with the audio file's URL as the `sour
 ::: audio:my-unique-id source:'http://techslides.com/demos/samples/sample.mp3' controls:yes
 ```
 
-**Note**: iBooks does *not* require .m4a files when the audio is hosted remotely.
+**Note**: The Books app on macOS and iOS does *not* require .m4a files when the audio is hosted remotely.
 
 
 ## Notes on Formatting Files
