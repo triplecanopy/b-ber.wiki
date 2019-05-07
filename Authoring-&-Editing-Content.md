@@ -69,35 +69,36 @@ The `figure` directive will create new HTML pages for each of the figures encoun
 
 ##### Input
 ```
-::: figure:figure-ID source:figure.jpg alt:"My Image"
-:: Figure Caption
-::
+::: figure:image-square source:square.jpg alt:"Inline Square Image caption."
+:: *Square Image* caption.
+:::
 ```
 
 #### Output (Inline)
 ```html
-<div class="landscape figure-sm">
-  <figure id="figure-ID">
-    <a href="loi-1001.xhtml#_figure-ID">
-      <img src="../images/figure.jpg" alt="My Image" />
-    </a>
-  </figure>
+<div class="figure__small figure__small--square">
+    <figure id="refimage-square">
+        <a href="figureimage-square.xhtml#image-square">
+            <img src="../images/square.jpg" alt="Inline Square Image caption." />
+        </a>
+    </figure>
 </div>
 ```
 
 ##### Output (Figures Page)
 ```html
-<div class="figure-lg">
-  <figure id="figure-ID">
-    <div class="img-wrap">
-      <a href="001_chapter-one_figures.xhtml#ref_figure-ID">
-        <img class="landscape" alt="My Image" src="../images/figure.jpg" style="max-width: 100%;"/>
-      </a>
-      <div class="figcaption" style="max-width: 100%;">
-        <p class="small"><em>Figure Caption</em></p>
-      </div>
-    </div>
-  </figure>
+<div class="figure__large">
+    <figure id="image-square">
+        <div class="figure__items" style="width:85%;margin:0 auto;">
+            <a href="images.xhtml#refimage-square">
+                <img class="square" alt="Inline Square Image caption." src="../images/square.jpg" style="width:100%;max-width:100%;height:auto;" />
+            </a>
+            <div class="figcaption" style="width:100%;max-width:100%;height:auto;">
+                <p class="small"> <em>Square Image</em> caption.
+                </p>
+            </div>
+        </div>
+    </figure>
 </div>
 ```
 
@@ -108,21 +109,27 @@ Inline figures display an image in the flow of the project on its own page or co
 #### Input
 
 ```md
-::: figure-inline:figure-ID source:figure.jpg
+::: figure-inline:inline-image-square source:square.jpg alt:"Inline Portrait Square Image caption."
+:: *Inline Square Image* caption.
+::
 ```
 
 #### Output
 
 ```html
-<div class="figure__large figure__inline">
-  <figure id="figure-ID">
-    <div class="img-wrap" style="width: 70%; margin: 0 auto;">
-      <img class="portrait" alt="figure.jpg" src="../images/figure.jpg" style="width: 100%; max-width: 100%; height: auto;" />
-      <div class="figcaption" style="width: 100%; max-width: 100%; height: auto;">
-        <p class="small"></p>
-      </div>
-    </div>
-  </figure>
+<div class="figure__large figure__inline figure__inline--square">
+    <figure id="inline-image-square">
+        <div class="figure__items" style="width:85%;margin:0 auto;">
+
+            <img class="square" alt="Inline Portrait Square Image caption." src="../images/square.jpg"
+                style="width:100%;max-width:100%;height:auto;" />
+
+            <div class="figcaption" style="width:100%;max-width:100%;height:auto;">
+                <p class="small"> <em>Inline Square Image</em> caption.
+                </p>
+            </div>
+        </div>
+    </figure>
 </div>
 ```
 ## Other Directives

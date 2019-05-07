@@ -5,16 +5,16 @@
 When a theme is activated, it does three things:
 
 1. Updates the `config.yml` file with the new theme name;
-1. Copy over any assets in the theme directory to the appropriate top-level directory;
-1. Create a `_settings.scss` and `_overrides.scss` in the `_project/_stylesheets/<theme-name>` directory.
+1. Copies over any assets in the theme directory to the appropriate top-level directory;
+1. Creates a `_settings.scss` and `_overrides.scss` in the `_project/_stylesheets/<theme-name>` directory.
 
-If `_settings.scss` or `_overrides.scss` already exist in the `_project/_stylesheets/<theme-name>` directory, **b-ber** will not overwrite them.
+If `_settings.scss` or `_overrides.scss` already exist in the `_project/_stylesheets/<theme-name>` directory, **b-ber** will not overwrite it.
 
 ## Features
 
 ### Syntax Highlighting
 
-**b-ber** parses code blocks using [highlight.js](https://highlightjs.org/), and the default **b-ber** themes (`b-ber-theme-serif` and `b-ber-theme-sans`) come packaged with `highlight.js` CSS files. The default code highlighting theme is `tomorrow`, and cannot currently be changed by user settings.
+**b-ber** parses code blocks using [highlight.js](https://highlightjs.org/), and the default **b-ber** themes (`b-ber-theme-serif` and `b-ber-theme-sans`) come packaged with `highlight.js`. The default code highlighting theme is `tomorrow`, and cannot currently be changed by user settings.
 
 When [creating custom themes](/triplecanopy/b-ber/wiki/Creating-Custom-Themes), it's necessary to include styles for syntax highlighting in the theme's SCSS.
 
@@ -70,4 +70,35 @@ $ bber theme list
 
     Duplicate themes have been found in both the node_modules and _project/themes directory
     Resolve this issue by either removing the duplicate directory from _project/themes or by running npm rm <location> <package>
+```
+
+Locally installed themes can also be used in multiple projects from a higher-level directory:
+
+```
+├── my-projects
+│       ├── my-first-project
+│       │     ├── config.yml
+│       │     ├── _project
+│       │     ...
+│       └── my-second-project
+│             ├── config.yml
+│             ├── _project
+│             ...
+├── my-themes
+        └── b-ber-theme-custom
+              ├── _settings.scss
+              ├── application.scss
+              └── index.js
+```
+
+```yaml
+# my-first-project/config.yml
+
+themes_directory: ../my-themes
+```
+
+```yaml
+# my-second-project/config.yml
+
+themes_directory: ../my-themes
 ```

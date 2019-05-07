@@ -1,10 +1,10 @@
 # Adding Custom Styles
 
-Custom styles can be added by overriding the currently selected theme defaults.
+Custom styles can be added by overriding the selected theme's defaults.
 
-When running `bber create`, a `_settings.scss` and an `_overrides.scss` are created and added to `_project/_stylesheets/<theme name>`. The currently selected theme can be overridden by changing variables in the newly generated `_settings.scss` file, and additional SCSS can be added to the new `_overrides.scss`.
+When running `bber create`, a `_settings.scss` and an `_overrides.scss` file are created and added to `_project/_stylesheets/<theme name>`. The currently selected theme can be overridden by changing variables in the newly generated `_settings.scss` file, and additional SCSS can be added to `_overrides.scss`.
 
-### \_settings.scss
+### `_settings.scss`
 
 `_settings.scss` contains the theme's default variables which can be changed to customize some basic styles like font-family and text color. An example of an `_settings.scss` file would include:
 
@@ -15,13 +15,13 @@ $grey: #eee     !default;
 $info: #5050c5  !default;
 ```
 
-### \_overrides.scss
+### `_overrides.scss`
 
-`_overrides.scss` is a blank file in custom styles can be added to the project.
+`_overrides.scss` is a blank file where custom styles can be added to the project.
 
 ## Customizing the Default Themes
 
-The themes that come bundled with **b-ber** — `b-ber-theme-serif` and `b-ber-theme-sans` — include a number of useful SCSS variables and mixins that can be used in the `_settings.scss` and `_overrides.scss` files.
+The themes that come bundled with **b-ber** — `b-ber-theme-serif` and `b-ber-theme-sans` — include a number of useful SCSS variables and mixins for use in `_settings.scss` and `_overrides.scss`.
 
 Some of the available mixins include:
 
@@ -34,12 +34,11 @@ Detailed information about each of the mixins and variables can be found on the 
 
 ## Customizing Styles for Specific Builds
 
-It may be necessary to include or omit some styles depending on the [output format](/triplecanopy/b-ber/wiki/Output-Formats). Format-specific styles can be managed by wrapping SCSS in the global `$build` variable by checking it against one of the three output formats where this functionality is supported:
-
-__SCSS:__
+It may be necessary to include or omit some styles depending on the [output format](/triplecanopy/b-ber/wiki/Output-Formats). Format-specific styles can be managed by wrapping SCSS in a conditional statement that tests the global `$build` variable against the current build type:
 
 ```scss
 // _overrides.scss
+
 @if $build == 'epub' {
     body {
         color: black;

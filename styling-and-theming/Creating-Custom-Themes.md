@@ -1,27 +1,30 @@
 # Creating Custom Themes
 
-Themes are written in SCSS.  Currently there is no support for alternative CSS pre-processers.
+Themes are written in SCSS.  Currently there is no support for alternative CSS pre- or post-processers.
 
-Adding custom themes is a five step process.  The code below can be used as a template for developing new themes:
+Adding custom themes is a four step process. There is also code below that can be used as a template for developing new themes.
 
 1. Create the `_settings.scss` file;
 1. Add the core theme SCSS, as well as any fonts and images that the theme uses;
 1. Create an `index.js` with a list of the theme's assets;
-1. Add a themes directory to the project containing the new theme;
-1. Add a `themes_directory` entry to the `config.yml`.
+1. Add your theme to the `themes` directory
 
 A completed theme's structure will look something like this:
 
 ```
-my-theme
+b-ber-theme-custom
   ├── _settings.scss
   ├── application.scss
   ├── fonts
-  │   └── MyFont.otf
+  │   └── my-font.otf
+  │   └── my-font.ttf
   ├── images
-  │   └── sprites.png
+  │   └── my-image.jpg
   ├── index.js
 ```
+
+**Note**  
+All **b-ber** theme names _must_ be prefixed with `b-ber-theme`, i.e., `b-ber-theme-custom`, `b-ber-theme-example`.
 
 ## 1. Create `_settings.scss`
 
@@ -36,7 +39,7 @@ $white: #fff;
 
 ## 2. Add the Core Theme Styles
 
-Create an entry-point SCSS file for the styles.  You can `import` other files or libraries as you like and **b-ber** will add these up during compilation.
+Create an entry-point SCSS file for the styles.  You can `import` other files or libraries as you like and **b-ber** will include these during compilation.
 
 ```scss
 // application.scss
@@ -50,99 +53,40 @@ body {
 
 ## 3. Create `index.js`
 
-This should list all of the assets that your theme is using and define an entry point for the theme. The entry point is a relative path to the main SCSS file.
+`index.js` must list all of the assets that your theme is using. The `entry` property must be the path to `application.scss`.
 
 You can copy, paste, and modify the code below for your own `index.js` file:
 
 ```js
 module.exports = {
-    name: 'my-theme',               // Required, must be a unique name
+    name: 'b-ber-theme-custom',               // Required, must be a unique name
     entry: './application.scss',    // A relative or absolute path to the main SCSS file
-    fonts: [                        // An array of the fonts used in the theme, or just an empty array
-        'MyFont.otf'
+    fonts: [                        // An array of the fonts used in the theme or an empty array
+        'my-font.otf',
+        'my-font.ttf',
     ]
-    images: [                       // An array of the images used in the theme, or just an empty array
-        'sprites.png'
+    images: [                       // An array of the images used in the theme or an empty array
+        'my-image.jpg'
     ],
 }
 ```
 
-## 4. Add a Themes Directory
+## 4. Include your Theme in the `themes` Directory
 
-The themes directory can live in a project, or anywhere on your computer. In this case we're including it in the project itself:
+Add the new theme to the **b-ber** project's `themes` directory.
 
 ```
 my-project
-  ├── README.md
   ├── _project
-  ...
-  ├── config.yml
-  ├── my-themes
-  │   └── my-theme
+  ├── themes
+  │   └── b-ber-theme-custom
   │       ├── _settings.scss
   │       ├── application.scss
   │       ├── fonts
-  │       │   └── MyFont.otf
+  │       │   ├── my-font.otf
+  │       │   └── my-font.ttf
   │       ├── images
-  │       │   └── sprites.png
+  │       │   └── my-image.jpg
   │       └── index.js
   ...
 ```
-
-## 5. Tell **b-ber** Where you're storing your themes
-
-This is done by adding a `themes_directory` entry to the main `config.yml` file:
-
-```yaml
-env: production
-theme: sans
-src: _project
-dist: project
-themes_directory: ./my-themes
-```
-
-If you're using a theme on multiple projects, you can store the theme in a higher-level directory on your machine and reference the path from the individual `config.yml` files:
-
-```
-├── my-projects
-│       ├── my-first-project
-│       │     ├── config.yml
-│       │     ├── _project
-│       │     ...
-│       └── my-second-project
-│             ├── config.yml
-│             ├── _project
-│             ...
-├── my-themes
-        └── my-theme
-              ├── _settings.scss
-              ├── application.scss
-              ├── fonts
-              │   └── MyFont.otf
-              ├── images
-              │   └── sprites.png
-              └── index.js
-
-```
-
-```yaml
-# my-first-project/config.yml
-
-env: production
-theme: my-theme
-src: _project
-dist: project
-themes_directory: ../my-themes
-```
-
-```yaml
-# my-second-project/config.yml
-
-env: production
-theme: my-theme
-src: _project
-dist: project
-themes_directory: ../my-themes
-```
-
-

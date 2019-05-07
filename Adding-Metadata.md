@@ -1,6 +1,6 @@
 # Adding Metadata
 
-A `metadata.yml` is created for each project automatically after starting a new project with `bber create`. The metadata in this file is added to the publication during the build process both as XML which you can see in the `content.opf`, as well as in the XHTML in the `JSON+LD` format.
+A `metadata.yml` is created for each project after initializing a project with `bber new`. The metadata in this file is then embedded into each build.
 
 ## Editing Metadata
 
@@ -32,7 +32,7 @@ A simple sample follows. Notice the duplicated output in the XML, which uses bot
     value: 18106c580620cf201a21530b32e983bb8b595598
 ```
 
-### Output
+### Output in the `content.opf` for the Epub and Mobi Builds
 
 
 ```xml

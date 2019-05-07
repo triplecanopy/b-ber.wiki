@@ -1,6 +1,6 @@
 # Audio
 
-Audio files can be added to a project using either the `audio` or `audio-inline` directives. Audio files can be hosted either locally or remotely. The behavior of the `audio` and `audio-inline` directives mimics that of the `video` and `video-inline` [directives](/triplecanopy/b-ber/wiki/Video).
+Audio files can be added to a project using either the `audio` or `audio-inline` directive. Audio files can be hosted either locally or remotely. The behavior of the `audio` and `audio-inline` directives mimics that of the `video` and `video-inline` [directives](/triplecanopy/b-ber/wiki/Video).
 
 The **b-ber** audio element must be declared with an `id` and `source` attribute. The file name in the **b-ber** `source` attribute must not have an extension.
 
@@ -35,7 +35,6 @@ The `audio` directive supports all of the same attributes as the [HTML5 Audio](h
 * `muted`
 * `played`
 * `preload`
-* `src`
 * `volume`
 
 **Note**: Using the `src` attribute will conflict with **b-ber**'s file management. Do not use that attribute.
@@ -54,6 +53,59 @@ The `audio` directive also supports an optional caption. Captions are added by e
 ::: audio:my-unique-id source:my-audio poster:poster-image.jpg controls:yes
 :: Here is the *caption* for my audio.<br/>Inline HTML is also supported here.
 ::
+```
+
+Audio directives also support a `poster` attribute which will link an image to an audio file in the `figures` section of the compiled project.
+
+```md
+<!-- chapter-one.md  -->
+
+::: audio:audio-one source:demo-audio poster:square.jpg
+:: *Audio* caption.
+::
+```
+
+```html
+<!-- chapter-one.xhtml  -->
+
+<div class="figure__small figure__small--landscape">
+    <figure id="refaudio-one">
+        <a href="figure-audio-one.xhtml#audio-one">
+            <img src="../images/square.jpg" alt="" />
+        </a>
+    </figure>
+</div>
+```
+
+```html
+<!-- figure-audio-one.xhtml  -->
+
+<figure id="audio-one">
+    <div class="figure__items">
+        <div class="audio">
+            <audio controls="controls">
+                <source src="../media/demo-audio.m4a" type="audio/mp4" />
+                <source src="../media/demo-audio.mp3" type="audio/mpeg" />
+                <source src="../media/demo-audio.ogg" type="audio/ogg" />
+                <div
+                    class="media__fallback__audio media__fallback--image figure__small--landscape figure__small">
+                    <figure>
+                        <img src="../images/square.jpg" alt="Media fallback image" />
+                    </figure>
+                </div>
+                <p class="media__fallback__audio media__fallback--text">Your device does not support the
+                    HTML5 audio API.</p>
+            </audio>
+        </div>
+        <div class="figcaption" style="max-width: 100%;">
+            <p class="small">
+                <em>Audio</em> caption.
+                <br />
+                <a href="audio.xhtml#refaudio-one">Return</a>
+            </p>
+        </div>
+    </div>
+</figure>
 ```
 
 ## Adding Local Audio
