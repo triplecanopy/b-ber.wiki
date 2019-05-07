@@ -18,8 +18,8 @@
 * [Adding Metadata](/triplecanopy/b-ber/wiki/adding-metadata)
 
 ## Publishing Your Project
-* [Building Your Project](/triplecanopy/b-ber/wiki/Building-Your-Project)
 * [Output Formats](/triplecanopy/b-ber/wiki/Output-Formats)
+* [Building Your Project](/triplecanopy/b-ber/wiki/Building-Your-Project)
 * [Deployment](/triplecanopy/b-ber/wiki/Deployment)
 * [Full CLI Command List](/triplecanopy/b-ber/wiki/Full-CLI-Command-List)
 
