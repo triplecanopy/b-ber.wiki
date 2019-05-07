@@ -1,8 +1,8 @@
 # Spread
 
-Content contained inside of a `spread` directive will stretch the width of the screen in the reader view, filling both columns and achieving a full-bleed effect.
+Content contained inside of a `spread` directive will stretch the width of the screen in the Reader, filling both columns to achieve a full-bleed effect. In downloadable formats--EPUB, Mobi, PDF--the contents of the spread will be laid out on a single page.
 
-**Note** A `spread` directive _must_ be enclosed in a section directive (e.g., `chapter`).
+**Note**: A `spread` directive _must_ be enclosed in a section directive (e.g., `chapter`).
 
 ## Input
 
