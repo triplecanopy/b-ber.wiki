@@ -1,3 +1,5 @@
+# Changing the Reading Order
+
 The reading order is the sequence in which files are arranged when viewing the book. The reading order can be set by updating `YAML` files on a per-build basis. This allows you to have content structured differently for EPUBs than for Web builds, for example.
 
 File names are included in the `YAML` in the desired reading order. You can also nest content, like sub-chapters in a book. 
