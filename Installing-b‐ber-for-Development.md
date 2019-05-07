@@ -20,7 +20,7 @@ $ npm run build
 
 ## Link the b-ber Command Line Tools
 
-To use to the `bber` CLI, use either [`npm link`](#npm-link-method), or [create an alias](#bash-alias-method) to the `b-ber-cli` package.
+To use to the **b-ber** CLI, use either [`npm link`](#npm-link-method), or [create an alias](#bash-alias-method) to the `b-ber-cli` package.
 
 ### npm link Method
 

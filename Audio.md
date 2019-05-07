@@ -38,7 +38,7 @@ The `audio` directive supports all of the same attributes as the [HTML5 Audio](h
 * `src`
 * `volume`
 
-**Note**: Using the `src` attribute will conflict with `b-ber`'s file management. Do not use that attribute.
+**Note**: Using the `src` attribute will conflict with **b-ber**'s file management. Do not use that attribute.
 
 ## Markdown Extensions
 

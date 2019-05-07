@@ -22,14 +22,14 @@ When [creating custom themes](/triplecanopy/b-ber/wiki/Creating-Custom-Themes), 
 
 Change them using the `theme` command on the CLI.
 
-```sh
+```
 $ bber theme list
   b-ber info The following themes are available:
     ○ b-ber-theme-sans
     ✓ b-ber-theme-serif
 ```
 
-```sh
+```
 $ bber theme set b-ber-theme-sans
   b-ber info Updated theme to b-ber-theme-sans
 ```

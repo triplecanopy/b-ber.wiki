@@ -7,13 +7,13 @@ To begin using **b-ber** you must have [Command Line Tools for Xcode](https://de
 
 1. Open up Terminal.app and verify that Xcode is not already installed.
 
-```console
+```
 $ xcode-select -p
 ```
 
 If you see:
 
-```console
+```
 /Applications/Xcode.app/Contents/Developer
 ```
 
@@ -23,7 +23,7 @@ Otherwise, download Xcode on the AppStore [here](https://itunes.apple.com/us/app
 
 2. Install Xcode Command Line Tools.
 
-```console
+```
 $ xcode-select --install
 ```
 
