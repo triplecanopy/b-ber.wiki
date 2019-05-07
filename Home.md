@@ -7,17 +7,25 @@
 [![Build Status](https://travis-ci.com/triplecanopy/b-ber.svg?token=d5sXqMpXEby4v8y2wENP&branch=master)](https://travis-ci.com/triplecanopy/b-ber)
 [![Coverage Status](https://coveralls.io/repos/triplecanopy/b-ber/badge.svg?branch=master)](https://coveralls.io/r/<account>/<repository>?branch=master)
 
-**b-ber** is an authoring environment application suite that generates an array of formats—ePubs, Mobis, PDFs, websites, and more—from canonical source documents written in [Markdown](https://en.wikipedia.org/wiki/Markdown) and custom syntax developed by [Triple Canopy](https://canopycanopycanopy.com).
-
-**b-ber** uses [markdown-it](https://github.com/markdown-it/markdown-it) extensions (based on the [EPUB 3 Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/)) that describe intent that can be understood by a wide array of actors: writers, editors, designers, technologists, *and* machines. Working with a standards-compliant output reduces overhead in converting between formats and simplifies the process of tagging content with metadata, as well as improving a publication's searchability and its archivability.
+**b-ber** is TK...
 
 **b-ber** can be run on a personal computer or on a server. This user manual was written for both beginners who would like to author projects, as well as developers who like to contribute to the project. In addition, the repository includes further documentation and the code is heavily commented.
 
-To get started, click [here](/triplecanopy/b-ber/wiki/getting-started).
+A demo project for all the build types can be downloaded TK here.
 
-Demo projects for the following projects which include all of the functionality described in this wiki are forthcoming:
+## Reporting Bugs
 
-- EPUB 3.0 TK
-- Mobi TK
-- PDF TK
-- IDML TK
+Issues should be [reported](https://github.com/triplecanopy/b-ber/issues) at the b-ber project repository. Please use the template when creating a new issue. Issues should be tagged with the appropriately scoped label (b-ber/create, b-ber/theme, etc.) if it's clear where the issue originates. Other labels (bug, enhancement, etc.) should also be used when applicable.
+
+## Contribution Guidelines
+
+Pull requests are welcome. If you plan to contribute to b-ber's development please send a notification to [b-ber@canopycanopycanopy.com](mailto:b-ber@canopycanopycanopy.com), so that we are aware of any contributions you plan on making. There is no explicit style-guide, but a style of coding that's consistent with the existing codebase should be maintained.
+
+## Code of Conduct
+
+We ask people to respect the code of conduct which can be read [here](https://github.com/triplecanopy/b-ber/blob/master/CODE_OF_CONDUCT.md).
+
+## License
+
+[GNU General Public License v3.0 or later](https://spdx.org/licenses/GPL-3.0-or-later.html)
+
