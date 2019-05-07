@@ -1,4 +1,6 @@
-Content contained inside of a `spread` directive will stretch the width of the screen in the reader view, filling both columns and achieving a 'full-bleed' effect.
+# Spread
+
+Content contained inside of a `spread` directive will stretch the width of the screen in the reader view, filling both columns and achieving a full-bleed effect.
 
 **Note** A `spread` directive _must_ be enclosed in a section directive (e.g., `chapter`).
 
