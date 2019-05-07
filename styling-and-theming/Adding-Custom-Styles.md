@@ -1,3 +1,5 @@
+# Adding Custom Styles
+
 Custom styles can be added by overriding the current theme defaults.
 
 When running `bber create`, a `_settings.scss` and an `_overrides.scss` are created and added to `_project/_stylesheets/<theme name>`. The currently selected theme can be overriden in by changing variables in the new `_settings.scss` file, and additional SCSS can be added to the new `_overrides.scss` if creating complex layouts.
