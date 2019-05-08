@@ -23,8 +23,7 @@ b-ber-theme-custom
   ├── index.js
 ```
 
-**Note**  
-All **b-ber** theme names _must_ be prefixed with `b-ber-theme`, i.e., `b-ber-theme-custom`, `b-ber-theme-example`.
+**Note**: All **b-ber** theme names _must_ be prefixed with `b-ber-theme`, i.e., `b-ber-theme-custom`, `b-ber-theme-example`.
 
 ## 1. Create `_settings.scss`
 
