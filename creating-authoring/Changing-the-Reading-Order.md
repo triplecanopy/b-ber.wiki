@@ -84,7 +84,7 @@ __`epub.yml`__
     - chapter-2-2
 ```
 
-Chapters can be infinitely nested ∞:
+Chapters can be deeply nested:
 
 ```yaml
 - part-1
@@ -109,7 +109,7 @@ EPUB 3.0 allows for the inclusion of non-linear pages, which means they are hidd
 - chapter-3
 ```
 
-You can also combine this the `in_toc` property discussed above.
+The `in_toc` and `linear` properties can also be combined.
 
 ```yaml
 - chapter-1

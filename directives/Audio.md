@@ -156,7 +156,7 @@ Add the `audio` directive to the Markdown with the audio file's URL as the `sour
 ::: audio:my-unique-id source:'http://techslides.com/demos/samples/sample.mp3' controls:yes
 ```
 
-**Note**: The Books app on macOS and iOS does *not* require .m4a files when the audio is hosted remotely.
+**Note**: The Books app on macOS and iOS does not require .m4a files when the audio is hosted remotely.
 
 
 ## Notes on formatting files

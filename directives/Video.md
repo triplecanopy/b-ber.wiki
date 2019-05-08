@@ -36,10 +36,11 @@ The `video` directive supports all of the same attributes as the [HTML5 Video](h
 * `played`
 * `preload`
 * `poster`
-* `src`
 * `width`
 
 **Note**: For the `poster` attribute, the poster image must exist in the `_images` directory.
+
+**Note**: Using the `src` attribute will conflict with b-ber's file management. Do not use that attribute.
 
 ## Markdown extensions
 
@@ -119,7 +120,7 @@ b-ber additionally supports embedding videos from YouTube and Vimeo. Reader supp
 ::: video:my-unique-id source:'https://https://player.vimeo.com/video/1234567890?api=1&player_id=my_iframe_id' poster:poster-image.jpg
 ```
 
-**Note**: The Books app on macOS and iOS does *not* require .m4v files when videos are hosted remotely.
+**Note**: The Books app on macOS and iOS does not require .m4v files when videos are hosted remotely.
 
 ## Formatting files
 

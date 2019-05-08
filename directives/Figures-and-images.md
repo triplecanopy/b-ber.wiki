@@ -10,14 +10,14 @@ The `figure` directive will create new XHTML pages for each of the figures encou
 
 ### Input
 ```
-::: figure:figure-ID source:figure.jpg alt:""
+::: figure:figure-ID source:figure.jpg alt:"A short description"
 ```
 
 ### With caption
 
 ### Input
 ```
-::: figure:figure-ID source:figure.jpg alt:"Figure Title"
+::: figure:figure-ID source:figure.jpg alt:"Image description"
 :: Figure Caption.
 ::
 ```
@@ -27,7 +27,7 @@ The `figure` directive will create new XHTML pages for each of the figures encou
 <div class="landscape figure-sm">
   <figure id="figure-ID">
     <a href="loi-1001.xhtml#_figure-ID">
-      <img src="../images/figure.jpg" alt="Figure Title" />
+      <img src="../images/figure.jpg" alt="Image description" />
     </a>
   </figure>
 </div>
@@ -39,7 +39,7 @@ The `figure` directive will create new XHTML pages for each of the figures encou
   <figure id="figure-ID">
     <div class="img-wrap">
       <a href="001_chapter-one_figures.xhtml#ref_figure-ID">
-        <img class="landscape" alt="Figure Title" src="../images/figure.jpg" style="max-width: 100%;"/>
+        <img class="landscape" alt="Image description" src="../images/figure.jpg" style="max-width: 100%;"/>
       </a>
       <div class="figcaption" style="max-width: 100%;">
         <p class="small"><em>Figure Caption.</em></p>

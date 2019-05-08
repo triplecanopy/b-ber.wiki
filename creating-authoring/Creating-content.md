@@ -12,7 +12,7 @@ $ bber new "my-project"
 
 1. `.gitignore`
 1. `README.md`
-1. `config.yml` file that containing the configuration that **b-ber** references during the `build` process.
+1. `config.yml` containing the configuration that **b-ber** references during the `build` process.
 1. The `_project` directory containing all of the source files for the new project, each of which is described below.
 
 ### \_project/\_markdown
@@ -29,7 +29,7 @@ Custom fonts for the new project are stored here.
 
 ### \_project/\_images/
 
-Images for the project. **b-ber** does not currently support external image links, so all the projects images should be located here.
+Images for the project. **b-ber** does not support external image links, so all the projects images should be located here.
 
 ### \_project/\_javascripts/
 

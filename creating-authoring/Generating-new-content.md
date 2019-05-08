@@ -1,13 +1,13 @@
 # Generating new content
 
-To create additional markdown files for your project, use the `generate` command from the CLI:
+To create additional markdown files for your project, use the `generate` command from the CLI while passing in the title of the new page, and optionally the page type. 
 
 ```
-$ bber generate
+$ bber generate <title> [type]
 ```
 
-Additional metadata (page title and EPUB 3.0 content-type) can also be added by passing flags to the `generate` command:
+The `type` parameter must be one of the sectioning types defined in the [IDPF's structural semantics](http://www.idpf.org/epub/profiles/edu/structure/#h.l0bzsloklt10)
 
 ```
-$ bber generate --title="Chapter One" --type=bodymatter
+$ bber generate "My Chapter Title" bodymatter
 ```
