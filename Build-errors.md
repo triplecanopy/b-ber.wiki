@@ -47,8 +47,4 @@ If you receive `command not found` after running `ebook-convert`
 1. Ensure calibre is installed;
 1. Ensure the command line tools are installed either by:
     * Selecting Calibre > Misc > Install Command Line Tool in the calibre app, or
-    * If you're using macOS, by creating a symlink to calibre's `ebook-convert` with the following:
-
-```
-$ ln -s /Applications/calibre.app/Contents/MacOS/ebook-convert /usr/local/bin
-```
+    * If you're using macOS, by creating a symlink to calibre's `ebook-convert`

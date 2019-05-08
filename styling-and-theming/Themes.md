@@ -14,7 +14,7 @@ If `_settings.scss` or `_overrides.scss` already exist in the `_project/_stylesh
 
 ### Syntax highlighting
 
-**b-ber** parses code blocks using [highlight.js](https://highlightjs.org/), and the default **b-ber** themes (`b-ber-theme-serif` and `b-ber-theme-sans`) come packaged with `highlight.js`. The default code highlighting theme is `tomorrow`, and cannot currently be changed by user settings.
+**b-ber** parses code blocks using [highlight.js](https://highlightjs.org/), and the default **b-ber** themes come packaged with `highlight.js`. The default code highlighting theme is `tomorrow`, and cannot currently be changed by user settings.
 
 When [creating custom themes](/triplecanopy/b-ber/wiki/Creating-Custom-Themes), it's necessary to include styles for syntax highlighting in the theme's SCSS.
 
@@ -40,6 +40,7 @@ The `_settings.scss` file contains a list of variables for adjusting the appeara
 
 ```scss
 // _settings.scss
+
 $white: #fff    !default;
 $black: #222    !default;
 $grey: #eee     !default;
@@ -54,6 +55,7 @@ b-ber guarantees that the styles `_overrides.scss` will be the last entries to t
 
 ```scss
 // _overrides.scss
+
 $white: #eee;
 ```
 
