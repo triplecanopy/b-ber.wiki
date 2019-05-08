@@ -24,7 +24,7 @@ The following list is not exhaustive. It covers the non-standard variables liste
     <tr>
         <td><code>$text-indent</code></td>
         <td><code>true</code></td>
-        <td>Should new paragraphs should be indented. Does *not* indent paragraphs following headers.</td>
+        <td>Should new paragraphs should be indented. Does not indent paragraphs following headers.</td>
     </tr>
     <tr>
         <td><code>$vertical-space</code></td>
@@ -34,7 +34,7 @@ The following list is not exhaustive. It covers the non-standard variables liste
     <tr>
         <td><code>$font-size-base</code></td>
         <td><code>1em</code></td>
-        <td>Must be in `em`s. This is the base font size of the text, meaning that paragraphs will all be this font size</td>
+        <td>Must be in <code>em</code>s. This is the base font size of the text, meaning that paragraphs will all be this font size</td>
     </tr>
     <tr>
         <td><code>$line-height-base</code></td>

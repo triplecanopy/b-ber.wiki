@@ -11,8 +11,6 @@ Current build environment.
 ```
 development
 ```
-#### Supported values
-`String<development | production>`
 
 
 ## `theme`
@@ -20,21 +18,19 @@ development
 of the current theme. Must map to a name of a directory in the `themes` directory.
 #### Default Value
 ```
-serif
+b-ber-theme-serif
 ```
-#### Supported values
-`String`
 
 
 ## `src`
 #### Description
-of the source directory.
+
+Name of the source directory.
+
 #### Default Value
 ```
 _project
 ```
-#### Supported values
-`String`
 
 
 ## `dist`
@@ -44,8 +40,6 @@ Prefix for the name of the build directory. When building an EPUB, the output di
 ```
 project
 ```
-#### Supported values
-`String`
 
 
 ## `ibooks_specified_fonts`
@@ -55,36 +49,28 @@ the `ibooks:specified-fonts` option in the `content.opf`. Set this to `true` if 
 ```
 false
 ```
-#### Supported values
-`Bool`
 
 
 ## `themes_directory`
 #### Description
 Defines the themes directory for user-made themes.
 #### Default Value
-```./
-themes
 ```
-#### Supported values
-`String`
+./themes
+```
 
 
 ## `autoprefixer_options`
 #### Description
 Define the autoprefixer options to be used when parsing SCSS. See [here](https://github.com/postcss/autoprefixer#options) for details.
 #### Default Value
-```
 
-yaml
+```yaml
   browsers:
     - 'last 2 versions'
     - '> 2%'
   flexbox: no-2009
 ```
-## Supported values
-```Object```
-
 
 ## `ignore`
 #### Description
@@ -95,19 +81,13 @@ Ignores files or folders. This is useful when used with build-specific configura
 []
 ```
 
-#### Supported values
-`Array<String>`
-
-
 ## `base_url`
 #### Description
 URL to map assets to during the `web` build.
 #### Default Value
 ```
-null
+/
 ```
-#### Supported values
-`String`
 
 
 ## `base_path`
@@ -115,10 +95,8 @@ null
 Path that will be appended to the URL for the `reader` build.
 #### Default Value
 ```
-null
+/
 ```
-#### Supported values
-`String`
 
 
 ## `remote_url`
@@ -126,10 +104,8 @@ null
 URL where the project is hosted for the `reader` build.
 #### Default Value
 ```
-null
+http://localhost:4000/
 ```
-#### Supported values
-`String`
 
 
 ## `reader_url`
@@ -137,10 +113,8 @@ null
 URL where the remote `reader` build is located.
 #### Default Value
 ```
-null
+http://localhost:4000/project-reader
 ```
-#### Supported values
-`String`
 
 
 ## `bucket_url`
@@ -150,8 +124,6 @@ S3 bucket URL where the remote project is located. Used during the `deploy` task
 ```
 null
 ```
-#### Supported values
-`String`
 
 
 ## `private`
@@ -161,19 +133,14 @@ Injects a `robots` meta tag into the XHTML `head` elements during build with `fo
 ```
 false
 ```
-## Supported values
-```Bool```
-
 
 ## `builds`
 #### Description
-Label and URL for remotely hosted downloads.
+Download types to be linked to in the reader interface
 #### Default Value
 ```
-null
+['epub', 'mobi', 'pdf']
 ```
-#### Supported values
-`Array<Object<label: String, url: String>>`
 
 
 ## `epub | mobi | pdf | reader | sample | web`
@@ -183,8 +150,6 @@ Custom build specific configuration settings. Accepts all properties of the main
 ```
 null
 ```
-#### Supported values
-`Object`
 
 
 ## `remote_javascripts`
@@ -194,8 +159,6 @@ Remotely hosted JavaScripts. URLs added here will be injected into the HTML befo
 ```
 null
 ```
-#### Supported values
-`Array<String>`
 
 
 ## `remote_stylesheets`
@@ -205,8 +168,6 @@ Remotely hosted stylesheets. URLs added here will be injected into the HTML's `h
 ```
 null
 ```
-#### Supported values
-`Array<String>`
 
 
 ## `ui_options`
@@ -225,11 +186,9 @@ navigation:
     page : true
     chapter : true
 ```
-#### Supported values
-`Object`
 
 
-A sample configuration file is below that can be used:
+A sample configuration file is below that can be used as a template:
 
 ```yaml
 # ------------------------------------------------------------------------------
