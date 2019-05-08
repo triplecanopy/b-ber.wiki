@@ -1,4 +1,4 @@
-# CLI commands
+# Full CLI commands list
 
 The supported **b-ber** commands are:
 
