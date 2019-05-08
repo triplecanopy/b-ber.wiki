@@ -1,6 +1,6 @@
-# Generating New Content
+# Generating new content
 
-To create additional markdown files for your project, use the `generate` command from the command line:
+To create additional markdown files for your project, use the `generate` command from the CLI:
 
 ```
 $ bber generate

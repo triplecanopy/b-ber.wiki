@@ -1,4 +1,4 @@
-# Configuring the Build
+# Configuring the build
 
 The build configuration is set in the `config.yml` file in the project's root directory. Additionally, build-specific configuration files can be added to the project root to override specific settings if needed.
 
@@ -221,7 +221,7 @@ navigation:
     toc : true
     downloads : true
     info: true
-  footer_icons: 
+  footer_icons:
     page : true
     chapter : true
 ```
@@ -229,14 +229,14 @@ navigation:
 `Object`
 
 
-A sample configuration file is below for your copy and pasting needs:
+A sample configuration file is below that can be used:
 
 ```yaml
 # ------------------------------------------------------------------------------
 # Build Settings
 # ------------------------------------------------------------------------------
 
-# Minify and uglify scripts and stylesheets for production 
+# Minify and uglify scripts and stylesheets for production
 env: development
 
 # ------------------------------------------------------------------------------
@@ -255,10 +255,10 @@ ignore:
   - _project/_images/my-image.jpg
 
 # Remotly hosted assets to be injected into builds
-remote_javascripts: 
+remote_javascripts:
   - https://my-analytics.js
 
-remote_stylesheets: 
+remote_stylesheets:
   - https://my-remote-styles-1.css
   - https://my-remote-styles-2.css
 
@@ -290,7 +290,7 @@ ui_options:
       toc : true
       downloads : true
       info: true
-    footer_icons: 
+    footer_icons:
       page : true
       chapter : true
 
@@ -303,13 +303,13 @@ private: false
 
 # Location of assets for the web build. This is necessary since the web build is
 # a static website, and requires correct remote path names to load assets.
-base_url: /demos/my-book
+base_url: /demos/my-project
 
 # Path that will be prepended to the URL when rendering the reader. This is
 # useful for creating logical URL structures in an existing application, e.g.,
-# on a website hosting books, the `base_path` could be changed to `/book` so
-# that all reader projects are served at `/book/my-project`.
-base_path: /demos/my-book
+# on a website hosting projects, the `base_path` could be changed to `/project` so
+# that all reader projects are served at `/project/my-project`.
+base_path: /demos/my-project
 
 # Location of the remotely hosted project.
 remote_url: https://s3.amazonaws.com/my-bucket/my-object
@@ -324,9 +324,9 @@ remote_url: https://example.com/
 # URLs for remote downloads. These are available to download in the web and reader interfaces
 builds:
   -
-    url: https://s3.amazonaws.com/my-bucket/my-object/my-book.epub
-    label: My Book (Epub Version)
+    url: https://s3.amazonaws.com/my-bucket/my-object/my-project.epub
+    label: My Project (EPUB Version)
   -
-    url: https://s3.amazonaws.com/my-bucket/my-object/my-book.pdf
-    label: My Book (PDF Version)
+    url: https://s3.amazonaws.com/my-bucket/my-object/my-project.pdf
+    label: My Project (PDF Version)
 ```

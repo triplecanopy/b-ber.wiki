@@ -19,22 +19,22 @@ $info: #5050c5  !default;
 
 `_overrides.scss` is a blank file in custom styles can be added to the project.
 
-## Customizing the Default Themes
+## Customizing the default themes
 
-The themes that come bundled with **b-ber** — `b-ber-theme-serif` and `b-ber-theme-sans` — include a number of useful SCSS variables and mixins that can be used in the `_settings.scss` and `_overrides.scss` files.
+The themes that come bundled with b-ber — `b-ber-theme-serif` and `b-ber-theme-sans` — include a number of useful SCSS variables and mixins that can be used in the `_settings.scss` and `_overrides.scss` files.
 
 Some of the available mixins include:
 
 * [`break`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#break) for media queries
 * [`font-face`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#font-face) for including fonts
-* [`n-lines`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#one-line-two-lines-) and [`n-ems`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#one-line-two-ems-) for vertical and horizontal spacing, respectively. The default **b-ber** themes use [`modular-scale`](http://www.modularscale.com/) for vertical rhythm.
+* [`n-lines`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#one-line-two-lines-) and [`n-ems`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#one-line-two-ems-) for vertical and horizontal spacing, respectively. The default b-ber themes use [`modular-scale`](http://www.modularscale.com/) for vertical rhythm.
 * [`padding`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif#padding) for controlling element padding in relation to the vertical rhythm.
 
 Detailed information about each of the mixins and variables can be found on the [`serif`](/triplecanopy/b-ber-creator/wiki/Themes-b-ber-serif) page, or in the [source code](https://github.com/triplecanopy/b-ber/blob/master/packages/b-ber-themes/b-ber-theme-serif/_mixins.scss).
 
-## Customizing Styles for Specific Builds
+## Customizing styles for specific builds
 
-It may be necessary to include or omit some styles depending on the [output format](/triplecanopy/b-ber/wiki/Output-Formats). Format-specific styles can be managed by wrapping SCSS in the global `$build` variable by checking it against one of the three output formats where this functionality is supported:
+It may be necessary to include or omit some styles depending on the [output format](/triplecanopy/b-ber/wiki/Output-Formats). Format-specific styles can be managed by wrapping SCSS in the global `build` variable by checking it against one of the three output formats where this functionality is supported:
 
 __SCSS:__
 
@@ -56,5 +56,4 @@ __SCSS:__
     }
 }
 ```
-In the above example, the EPUB body font color would be `black`; the Reader body font color would be `purple`; the Web body font color would be `blue`
-
+In the above example, the EPUB body font color would be `black`; the Reader body font color would be `purple`; the Web body font color would be `blue`.

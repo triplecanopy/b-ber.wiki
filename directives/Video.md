@@ -4,17 +4,17 @@ Videos can be added to a project using either the `video` or `video-inline` dire
 
 ## Directives
 
-The **b-ber** video element must be declared with an `id` and `source` attribute. The file name in the **b-ber** `source` attribute must not have an extension. The video should also include a `poster` attribute which points to an image in the `_project/_images` directory.
+The b-ber video element must be declared with an `id` and `source` attribute. The file name in the b-ber `source` attribute must not have an extension. The video should also include a `poster` attribute which points to an image in the `_project/_images` directory.
 
-### `video`
+### Video
 
-The `video` directive, when rendered into XHTML, will add the poster image to the body of the project, which when clicked, links to the corresponding full-size video in the Figures section of the project.
+The `video` directive, when rendered into XHTML, will add the poster image to the body of the project, which when clicked, links to the corresponding full-size video in the figures section of the project.
 
 ```
 ::: video:my-id source:my-video poster:poster-image.jpg
 ```
 
-### `video-inline`
+### Video-inline
 
 The `video-inline` directive, when rendered into XHTML, will add the video directly into the flow of the project.
 
@@ -22,7 +22,7 @@ The `video-inline` directive, when rendered into XHTML, will add the video direc
 ::: video-inline:my-id source:my-video poster:poster-image.jpg
 ```
 
-## Supported Attributes
+## Supported attributes
 
 The `video` directive supports all of the same attributes as the [HTML5 Video](https://www.w3schools.com/html/html5_video.asp) element. Boolean attributes must be assigned `yes`, or omitted.
 
@@ -41,7 +41,7 @@ The `video` directive supports all of the same attributes as the [HTML5 Video](h
 
 **Note**: For the `poster` attribute, the poster image must exist in the `_images` directory.
 
-## Markdown Extensions
+## Markdown extensions
 
 The `video` directive also supports an optional caption. Captions are added by enclosing a line of text within two colons directly underneath the video.
 
@@ -58,13 +58,13 @@ The `video` directive also supports an optional caption. Captions are added by e
 ```
 
 
-## Adding Local Videos
+## Adding local videos
 
-Add video files to the `_media` folder.  Videos in different formats should all have the **same base name**.
+Add video files to the `_media` folder.  Videos in different formats should all have the same base file name.
 
-### A Note on File Formats
+### A note on file formats
 
-**b-ber** suggests using a number of different formats to support various build types. For the `web` build, it's best practice to include `mp4`, `ogv` (OGG video), and `webm` formats. For EPUB builds, Apple suggests that video formats be in the .m4v format to play in the Books app on macOS and iOS, although .mp4 videos will also work. 
+b-ber suggests using a number of different formats to support various build types. For the Reader and Web builds, it's best practice to include `mp4`, `ogv` (OGG video), and `webm` formats. For EPUB builds, Apple suggests that video formats be in the .m4v format to play in the Books app on macOS and iOS, although .mp4 videos will also work.
 
 ```
 _project/_media
@@ -84,7 +84,7 @@ Add the `video` directive to the Markdown.
 
 **Note**: The Books app on macOS and iOS requires that the `controls` attribute is specified or users will be unable to play the video.
 
-When building the the project, **b-ber** will add the sources that match the file name (without the extension) that's defined in the `source` attribute.
+When building the the project, b-ber will add the sources that match the file name (without the extension) that's defined in the `source` attribute.
 
 ```html
 <video id="_my-unique-id" controls="controls" poster="../images/poster-image.jpg">
@@ -96,9 +96,9 @@ When building the the project, **b-ber** will add the sources that match the fil
 </video>
 ```
 
-**b-ber** always includes fallback text in case none of the media sources are supported on the end-user's browser or device.
+b-ber always includes fallback text in case none of the media sources are supported on the end-user's browser or device.
 
-## Adding Remote Videos
+## Adding remote videos
 
 Add the `video` directive to the Markdown with the video's URL as the `source` attribute. Don't forget to quote the `source` attribute if the URL contains spaces. For remote videos, the `source` attribute must contain the file extension (.mp4, .ogg, etc).
 
@@ -108,9 +108,9 @@ Add the `video` directive to the Markdown with the video's URL as the `source` a
 ::: video:my-unique-id source:'http://techslides.com/demos/sample-videos/small.mp4' poster:poster-image.jpg controls:yes
 ```
 
-### Supported Third Party Platforms
+### Supported third party platforms
 
-`b-ber` additionally supports embedding videos from YouTube and Vimeo. Reader support for `iframe`s is very patchy, however.
+b-ber additionally supports embedding videos from YouTube and Vimeo. Reader support for `iframe`s is very patchy, however.
 
 ```md
 
@@ -121,7 +121,7 @@ Add the `video` directive to the Markdown with the video's URL as the `source` a
 
 **Note**: The Books app on macOS and iOS does *not* require .m4v files when videos are hosted remotely.
 
-## Notes on Formatting Files
+## Formatting files
 
 * For best results, poster images should be sized for a 16:9 aspect ratio (approx. 888 &times; 500 pixels)
 * For web-only projects, it's necessary to include, at a minimum, both the `ogg` and `mp3` file formats

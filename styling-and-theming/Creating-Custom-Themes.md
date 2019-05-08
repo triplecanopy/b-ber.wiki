@@ -1,13 +1,13 @@
-# Creating Custom Themes
+# Creating custom themes
 
 Themes are written in SCSS.  Currently there is no support for alternative CSS pre-processers.
 
 Adding custom themes is a five step process.  The code below can be used as a template for developing new themes:
 
-1. Create the `_settings.scss` file;
-1. Add the core theme SCSS, as well as any fonts and images that the theme uses;
-1. Create an `index.js` with a list of the theme's assets;
-1. Add a themes directory to the project containing the new theme;
+1. Create the `_settings.scss` file.
+1. Add the core theme SCSS, as well as any fonts and images that the theme uses.
+1. Create an `index.js` with a list of the theme's assets.
+1. Add a themes directory to the project containing the new theme.
 1. Add a `themes_directory` entry to the `config.yml`.
 
 A completed theme's structure will look something like this:
@@ -34,9 +34,9 @@ $black: #222;
 $white: #fff;
 ```
 
-## 2. Add the Core Theme Styles
+## 2. Add the core theme styles
 
-Create an entry-point SCSS file for the styles.  You can `import` other files or libraries as you like and **b-ber** will add these up during compilation.
+Create an entry-point SCSS file for the styles.  You can `import` other files or libraries as you like and b-ber will add these up during compilation.
 
 ```scss
 // application.scss
@@ -67,7 +67,7 @@ module.exports = {
 }
 ```
 
-## 4. Add a Themes Directory
+## 4. Add a themes directory
 
 The themes directory can live in a project, or anywhere on your computer. In this case we're including it in the project itself:
 
@@ -89,9 +89,9 @@ my-project
   ...
 ```
 
-## 5. Tell **b-ber** Where you're storing your themes
+## 5. Tell b-ber where you are storing your theme
 
-This is done by adding a `themes_directory` entry to the main `config.yml` file:
+Tell b-ber where you are storing your theme by adding a `themes_directory` entry to the main `config.yml` file:
 
 ```yaml
 env: production
@@ -144,5 +144,3 @@ src: _project
 dist: project
 themes_directory: ../my-themes
 ```
-
-

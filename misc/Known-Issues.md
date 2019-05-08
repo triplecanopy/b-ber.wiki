@@ -1,4 +1,4 @@
-# Known Issues
+# Known issues
 
 ## Kindle (Mobi/KF8 build type)
 
@@ -13,7 +13,7 @@
 ## Google Play (EPUB build type)
 | Device | Issue |
 |---|---|
-| iOS, Desktop | Audio and video do not render, nor are fallbacks displayed to the user. In addition, opening web inspector shows that the A/V elements are stripped entirely from the book. In 2018, Google Play support has confirmed that this will not be fixed. |
+| iOS, Desktop | Audio and video do not render, nor are fallbacks displayed to the user. In addition, opening web inspector shows that the A/V elements are stripped entirely from the project. In 2018, Google Play support has confirmed that this will not be fixed. |
 
 ## Books app (EPUB build type)
 | Device | Issue |

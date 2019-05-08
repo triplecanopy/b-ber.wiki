@@ -12,7 +12,7 @@ $ npm i -g lerna
 
 ```
 $ git clone https://github.com/triplecanopy/b-ber.git
-$ cd b-ber 
+$ cd b-ber
 $ npm i
 $ lerna bootstrap
 $ npm run build
@@ -62,15 +62,15 @@ $ echo "alias _bber=\"$(pwd)/packages/b-ber-cli/dist/index.js\"" >> ~/.bash_prof
 $ source ~/.bash_profile
 ```
 
-3. Test that everything is working. 
+3. Test that everything is working.
 
 ```
 $ _bber
 ```
 
-After creating the symlink, you can `npm run watch` the `b-ber` repository directory for faster development.
+After creating the symlink, you can `npm run watch` the b-ber repository directory for faster development.
 
-## Updating `b-ber`
+## Updating b-ber
 
 ```
 $ git pull origin master

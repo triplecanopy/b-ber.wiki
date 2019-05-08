@@ -1,5 +1,5 @@
 # Glossary
-Below are terms used throughout this wiki, which have specific meaning within the b-ber framework. When these terms are introduced for the first time in the documentation, they will be italicized.
+Below are terms used throughout this wiki, which have specific meaning within the b-ber framework.
 
 | Term  | Definition |
 |---|---|
@@ -7,12 +7,11 @@ Below are terms used throughout this wiki, which have specific meaning within th
 | `bber` | The command for running b-ber from the command line interface. |
 | build | The processes for building different output formats. |
 | build type | The different types of formats produced from the source files. |
-| CLI | An acronym for "command-line interface." `bber` commands are called from the CLI. |
-| EPUB | An EPUB 3 file. |
+| EPUB | An EPUB 3 file built by b-ber. |
 | Reader | The browser-based reader that displays an EPUB 3 file. |
-| Mobi | A Mobi/KF8 file. |
-| Web | A static website. |
-| PDF | A PDF. |
+| Mobi | A Mobi/KF8 file built by b-ber. |
+| Web | A static website built by b-ber. |
+| PDF | A PDF built by b-ber. |
 | XML |An XML file optimized to be imported into Adobe InDesign for print production. |
 | directives | Custom markdown-it extensions for structuring a project’s markdown. |
 | figures | Images that use built-in styles and interactivity. |

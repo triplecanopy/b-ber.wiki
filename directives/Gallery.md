@@ -9,9 +9,9 @@ The example below assumes that there are both the image and video assets exist i
 ```md
 ::: gallery:my-gallery
 
-:: item:one type:image source:my-image.jpg caption:"Image caption" ::
+:: item:one type:image source:figure.jpg caption:"Figure Caption." ::
 
-:: item:two type:video source:my-video caption:"Video caption" ::
+:: item:two type:video source:my-video caption:"Video Caption." ::
 
 ::: exit:my-gallery
 ```
@@ -23,9 +23,9 @@ The example below assumes that there are both the image and video assets exist i
     <figure id="my-gallery">
         <div class="figure__items">
             <div class="gallery__item" data-gallery-item="one">
-                <img data-image="my-image-jpg" src="../images/my-image.jpg" alt="my-image.jpg" />
+                <img data-image="my-image-jpg" src="../images/figure.jpg" alt="figure.jpg" />
                 <div class="figcaption" data-caption="my-image-jpg">
-                    <p class="small">Image caption</p>
+                    <p class="small">Figure Caption.</p>
                 </div>
             </div>
         </div>
@@ -38,6 +38,9 @@ The example below assumes that there are both the image and video assets exist i
                     </video>
                     <button data-media-controls="my-video" class="media__controls media__controls--play" />
                 </section>
+                <div class="figcaption" data-caption="my-image-jpg">
+                    <p class="small">Video Caption.</p>
+                </div>
             </div>
         </div>
     </figure>

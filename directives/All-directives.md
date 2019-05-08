@@ -1,5 +1,7 @@
-# All Directives
-**b-ber** has a number of custom **directives** using [markdown-it](https://github.com/markdown-it/markdown-it) extensions (based on the [EPUB 3 Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/) ) that can be found below.
+# All directives
+
+b-ber extends Markdown with custom directives that are based off the [EPUB 3 Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/). We selected a sub-set of terms from that vocabulary that allow for a rich markup language that is still easily readable to writers and editors, but that contain the majority of structural elements required for a published work. In addition to the directives based off the EPUB 3 Semantic Vocabulary, and following the same principles of readability, we developed an additional set of directives for handling different media layouts and interactive paradigms.
+
 ***
 * [`halftitlepage`](#halftitlepage)
 * [`titlepage`](#titlepage)

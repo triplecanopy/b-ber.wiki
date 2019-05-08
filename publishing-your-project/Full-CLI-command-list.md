@@ -1,10 +1,10 @@
-# Full CLI Command List
+# Full CLI command list
 
 Creating and publishing a project will typically only consist of the `create`, `generate`, and `build` commands. For more granular control it is possible to run helper commands from the CLI.
 
-## Logging Output
+## Logging output
 
-**b-ber** supports flags to change the verbosity of output during build. These can be set with the `log-level` flag, from `0` (quiet) to `4` (verbose).
+b-ber supports flags to change the verbosity of output during build. These can be set with the `log-level` flag, from `0` (quiet) to `4` (verbose).
 
 ```
 $ bber build epub --log-level=0 # quiet
@@ -14,7 +14,7 @@ $ bber build epub --log-level=3 # info (default)
 $ bber build epub --log-level=4 # verbose
 ```
 
-**b-ber** also accepts some common aliases.
+b-ber also accepts some common aliases.
 
 ```
 $ bber build epub --verbose # same as --log-level=4
@@ -33,9 +33,9 @@ Flags can also be used in combination with one another.
 $ bber build epub --summarize --quiet
 ```
 
-## Under Development
+## Under development
 
-As **b-ber** is still in active development, some commands are not fully implemented or can't be run directly from the CLI (e.g., they depend on prior sequence of commands which are called internally).
+As b-ber is still in active development, some commands are not fully implemented or can't be run directly from the CLI (e.g., they depend on prior sequence of commands which are called internally).
 
 As of June 2019, the following commands **cannot** be invoked directly from the command line:
 
@@ -60,7 +60,7 @@ The following commands can be called from the CLI, but require arguments to func
 - `serve`
 - `xml`
 
-## Complete Command List
+## Complete command list
 
 - `build`
 - `clean`

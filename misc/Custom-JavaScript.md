@@ -1,8 +1,8 @@
-# Custom JavaScript
+# Custom javaScript
 
 New projects are initialized with a single JavaScript file that normalizes some e-reader behavior and provides helpers for other reading environments. The JavaScript can be modified and adapted.
 
-## DOM Ready
+## DOM ready
 
 Scripts that must fire once the DOM is ready should use the `domReady` function provided in a new project's `application.js`.
 
@@ -34,7 +34,7 @@ function doNotRunInReaderBuilds() {
 }
 ```
 
-## Remove Links from Pop-ups in iBooks
+## Remove Links from Pop-ups in Books App
 
 ```js
 function clicked(e) {
@@ -44,7 +44,7 @@ function clicked(e) {
 }
 
 function main() {
-    // Normalize link behaviour on iBooks, without interfering with footnotes,
+    // Normalize link behaviour on Books App, without interfering with footnotes,
     // but don't run in reader builds since it conflicts with the React event handlers.
     if (window.bber.env === 'reader') return
     var links = document.getElementsByTagName('a')

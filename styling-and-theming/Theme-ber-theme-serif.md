@@ -1,6 +1,6 @@
 # Theme: b-ber-theme-serif
 
-The user can modify any of the settings in `_project/serif/_settings.scss` and additional styling should take place in the `_project/serif/_overrides.scss` file.
+Users can modify any of the settings in `_project/serif/_settings.scss` and additional styling should take place in the `_project/serif/_overrides.scss` file.
 
 This page covers instructions on using the variables and mixins made available by the `b-ber-theme-serif` theme.
 
@@ -62,7 +62,7 @@ The following list is not exhaustive.  It shows only the most commonly used mixi
 
 Add media queries.
 
-#### Example
+#### Input (SCSS)
 
 ```scss
 @include break('mobile') {
@@ -87,17 +87,17 @@ Add media queries.
 `mobile`, `tablet`, `desktop`
 
 
-### `font-face`
+### Font-face
 
 Short-hand for CSS @font-face declaration.
 
-#### Example
+#### Input (SCSS)
 
 ```scss
 @include font-face('MyFont', 'my-font', ('otf'));
 ```
 
-#### Output
+#### Output (CSS)
 
 ```css
 @font-face {
@@ -121,7 +121,7 @@ Short-hand for CSS @font-face declaration.
 
 Add vertical space.
 
-#### Example
+#### Input (SCSS)
 
 ```scss
 section {
@@ -129,7 +129,7 @@ section {
 }
 ```
 
-#### Output
+#### Output (CSS)
 
 ```css
 section {
@@ -191,7 +191,7 @@ This is the same as the `n-lines` mixin, but used for horizontal space. There ar
 * `four-ems()`
 * `five-ems()`
 
-#### Example
+#### Input (SCSS)
 
 ```scss
 section {
@@ -199,7 +199,7 @@ section {
 }
 ```
 
-#### Output
+#### Output (CSS)
 
 ```scss
 section {
@@ -211,7 +211,7 @@ section {
 
 A short-hand for assigning an elements margin or padding.
 
-#### Example
+#### Input (SCSS)
 
 ```scss
 section {
@@ -219,14 +219,13 @@ section {
 }
 ```
 
-#### Output
+#### Output (CSS)
 
 ```scss
 section {
     padding: 1em 1.3em 1em 1.3em;
 }
 ```
-
 
 #### Parameters
 

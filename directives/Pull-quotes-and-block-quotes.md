@@ -1,8 +1,8 @@
-# Pull Quotes and Block Quotes
+# Pull quotes and block quotes
 
-`pullquote` and `blockquote` directives can be used to easily insert excerpts with citations in the text. Note that the `citation` attribute accepts Markdown.
+`pullquote` and `blockquote` directives can be used to easily insert excerpts with citations in the text. Please note that the `citation` attribute accepts Markdown.
 
-## Block Quotes
+## Block quotes
 
 ### Input
 ```md
@@ -26,7 +26,7 @@ Duis aute irure dolor in reprehenderit in voluptate.
 ```
 
 
-## Pull Quotes
+## Pull quotes
 
 ### Input
 ```md

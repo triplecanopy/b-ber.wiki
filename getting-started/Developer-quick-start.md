@@ -2,17 +2,17 @@
 
 ## Development (general)
 
-Watch for changes in all packages from the repository's root by running: 
+Watch for changes in all packages from the repository's root by running:
 
 ```
 $ npm run watch
 ```
 
-The `npm run watch` command can also be used in any of the package directories. 
+The `npm run watch` command can also be used in any of the package directories.
 
 ## Development (Reader)
 
-The *Reader* is a [React](https://reactjs.org/) app built with [webpack](https://webpack.js.org/). For development, an [Express](https://expressjs.com/) server can be started to preview books in a Git ignored `epub` directory in `packages/b-ber-reader`.
+The *Reader* is a [React](https://reactjs.org/) app built with [webpack](https://webpack.js.org/). For development, an [Express](https://expressjs.com/) server can be started to preview projects in a Git ignored `epub` directory in `packages/b-ber-reader`.
 
 ```
 ./b-ber-reader
@@ -41,7 +41,7 @@ The Express server will serve the contents of the `epub` directory. Note that th
 
 ## Testing
 
-From the project root or from any individual package directory run: 
+From the project root or from any individual package directory run:
 
 ```
 $ npm test
