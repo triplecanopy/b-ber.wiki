@@ -4,7 +4,7 @@ To output a project use the `build` command. Detailed information on each format
 
 ## All formats
 
-The following command will build an EPUB 3.0, Mobi, PDF, Web, Reader, and XML.
+The following command will build an EPUB 3.0, Mobi, PDF, Web, Reader, and XML document.
 
 ```
 $ bber build
@@ -16,6 +16,9 @@ $ bber build
 $ bber build epub
 ```
 
+**Note**  
+Building other Epub versions is not supported
+
 ## Reader
 
 ```
@@ -24,13 +27,17 @@ $ bber build reader
 
 ## Mobi
 
-This creates a Mobi file using Calibre's `ebook-convert` tool. The `ebook-convert` command must be available in the console. Once Calibre is installed, linking can either be done in Calibre's settings, or by symlinking the `ebook-convert` command in the console. Find out more about installing the Calibre CLI [here](https://github.com/triplecanopy/b-ber/wiki/getting-started#dependencies). The Mobi file is created using Calibre's `--mobi-file-type=both` flag, so it contains both the Mobi 7 and KF8 formats.
+This creates a Mobi file using Calibre's command line tool `ebook-convert` <sup><a id="ref-1" href="#fn-1">1</a></sup>.
+
+The Mobi file is created using Calibre's `--mobi-file-type=both` flag, so it contains both the Mobi 7 and KF8 formats.
 
 ```
 $ bber build mobi
 ```
 
 ## PDF
+
+This creates a PDF using Calibre's command line tool `ebook-convert` <sup><a id="ref-1" href="#fn-1">1</a></sup>.
 
 ```
 $ bber build pdf
@@ -47,3 +54,7 @@ $ bber build web
 ```
 $ bber build xml
 ```
+
+---
+
+<a href="#ref-1" id="fn-1">[1]</a> Once Calibre is installed, the `ebook-convert` command can be made available in the console through either Calibre's settings, or with a symlink. Find out more about installing the Calibre CLI [here](https://github.com/triplecanopy/b-ber/wiki/getting-started#dependencies). 

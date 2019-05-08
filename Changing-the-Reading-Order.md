@@ -86,7 +86,7 @@ __`epub.yml`__
     - chapter-2-2
 ```
 
-Chapters can be infinitely nested ∞:
+Chapters can be nested to any depth:
 
 ```yaml
 - part-1
@@ -101,7 +101,7 @@ Chapters can be infinitely nested ∞:
 
 ## EPUB: Creating Non-Linear Content
 
-EPUB 3.0 allows non-linear pages, which means they are hidden from the TOC. To create this, assign `linear: false` to the file name. This does not remove the files from the project; it only hides them in the final output in the TOC.
+EPUB 3.0 allows non-linear pages, which means they are hidden from the table of contents in the reading application. To create non-linear pages, assign `linear: false` to the file name. This does not remove the files from the project; it only hides them in the final output in the TOC.
 
 ```yaml
 - chapter-1
@@ -111,7 +111,7 @@ EPUB 3.0 allows non-linear pages, which means they are hidden from the TOC. To c
 - chapter-3
 ```
 
-You can also combine this the `in_toc` property discussed above.
+The `in_toc` and `linear` properties can also be combined.
 
 ```yaml
 - chapter-1

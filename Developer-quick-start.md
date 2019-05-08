@@ -37,8 +37,7 @@ $ cd packages/b-ber-reader
 $ npm start
 ```
 
-The Express server will serve the contents of the `epub` directory. Note that this is not guaranteed to work with books that have not been created by b-ber.
-
+The Express server will serve the contents of the `epub` directory. 
 ## Testing
 
 From the project root or from any individual package directory run: 
