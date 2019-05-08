@@ -2,6 +2,7 @@
 
 ## Getting Started
 
+* [Glossary](/triplecanopy/b-ber/wiki/Glossary)
 * [Getting Started](/triplecanopy/b-ber/wiki/getting-started)
 * [Installing b-ber](/triplecanopy/b-ber/wiki/Installing-b‐ber)
 * [Installing b-ber for Development](/triplecanopy/b-ber/wiki/Installing-b‐ber-for-Development)
