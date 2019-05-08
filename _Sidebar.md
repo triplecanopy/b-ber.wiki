@@ -44,8 +44,8 @@
 ## Styling and theming
 
 * [Themes](/triplecanopy/b-ber/wiki/Themes)
-  * [Themes: serif](/triplecanopy/b-ber/wiki/Theme-ber-theme-serif)
-  * [Themes: sans](/triplecanopy/b-ber/wiki/Theme-ber-theme-sans)
+  * [Themes: serif](/triplecanopy/b-ber/wiki/serif)
+  * [Themes: sans](/triplecanopy/b-ber/wiki/sans)
 * [Adding custom styles](/triplecanopy/b-ber/wiki/Adding-Custom-Styles)
 * [Adding fonts](/triplecanopy/b-ber/wiki/Adding-Fonts)
 * [Creating custom themes](/triplecanopy/b-ber/wiki/Creating-custom-themes)
