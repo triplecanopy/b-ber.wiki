@@ -4,8 +4,8 @@
 
 * [Glossary](/triplecanopy/b-ber/wiki/Glossary)
 * [Getting started](/triplecanopy/b-ber/wiki/getting-started)
-* [Installing b-ber](/triplecanopy/b-ber/wiki/Installing-b-ber)
-* [Installing b-ber for development](/triplecanopy/b-ber/wiki/Installing-b-ber-for-Development)
+* [Installing b-ber](/triplecanopy/b-ber/wiki/Installing-b‐ber)
+* [Installing b-ber for development](/triplecanopy/b-ber/wiki/Installing-b‐ber-for-Development)
 * [Developer quick start](/triplecanopy/b-ber/wiki/Developer-Quick-Start)
 
 ## Creating and authoring content
