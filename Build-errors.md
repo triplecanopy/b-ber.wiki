@@ -1,4 +1,4 @@
-# Build Errors
+# Build errors
 
 Errors will either be thrown by b-ber, or by third-party tools such as [Epubcheck](https://github.com/triplecanopy/b-ber/wiki/Epub-Validation) when creating an EPUB, or `ebook-convert` when creating a Mobi file.
 
