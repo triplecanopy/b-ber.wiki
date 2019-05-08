@@ -1,4 +1,4 @@
-# Custom javaScript
+# Custom JavaScript
 
 New projects are initialized with a single JavaScript file that normalizes some e-reader behavior and provides helpers for other reading environments. The JavaScript can be modified and adapted.
 
