@@ -11,11 +11,11 @@ $ npm i -g lerna
 ## Clone the repository and install dependencies
 
 ```
-git clone https://github.com/triplecanopy/b-ber.git
-cd b-ber 
-npm i
-lerna bootstrap
-npm run build
+$ git clone https://github.com/triplecanopy/b-ber.git
+$ cd b-ber 
+$ npm i
+$ lerna bootstrap
+$ npm run build
 ```
 
 ## Link the b-ber command line tools
