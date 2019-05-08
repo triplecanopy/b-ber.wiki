@@ -3,7 +3,7 @@
 ## Prerequisites and dependencies
 
 ### Prerequisites for macOS
-To begin using _b-ber_ you must have [Command Line Tools for Xcode](https://developer.apple.com/downloads/) installed.
+To begin using b-ber you must have [Command Line Tools for Xcode](https://developer.apple.com/downloads/) installed.
 
 1. Open Terminal.app and verify that Xcode is not already installed.
 
