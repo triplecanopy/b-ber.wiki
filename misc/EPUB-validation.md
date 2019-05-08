@@ -1,4 +1,4 @@
-# EPUB Validation
+# EPUB validation
 
 After building an EPUB with `bber build epub`, **b-ber** will run the compiled EPUB through the [EPUBcheck validator](https://github.com/IDPF/epubcheck).
 
