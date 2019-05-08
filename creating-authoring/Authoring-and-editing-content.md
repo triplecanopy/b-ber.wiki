@@ -1,6 +1,6 @@
 # Authoring and editing content
 
-b-ber projects are authored in [Markdown](https://en.wikipedia.org/wiki/Markdown), using a combination of the [CommonMark](https://commonmark.org/) syntax, along with a custom b-ber syntax extensions called "directives." b-ber *directives* are used to create more complex formatting and relationships in the HTML than is possible with Markdown alone.
+b-ber projects are authored in [Markdown](https://en.wikipedia.org/wiki/Markdown), using a combination of the [CommonMark](https://commonmark.org/) syntax, along with a custom b-ber syntax extensions called "directives." b-ber directives are used to create more complex formatting and relationships in the HTML than is possible with Markdown alone.
 
 The most common syntax for a b-ber directive is:
 
