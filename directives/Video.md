@@ -24,7 +24,7 @@ The `video-inline` directive, when rendered into XHTML, will add the video direc
 
 ## Supported attributes
 
-The `video` directive supports all of the same attributes as the [HTML5 Video](https://www.w3schools.com/html/html5_video.asp) element. Boolean attributes must be assigned `yes`, or omitted.
+The `video` directive supports all of the same attributes as the [HTML5 Video](https://developer.mozilla.org/de/docs/Web/HTML/Using_HTML5_audio_and_video) element. Boolean attributes must be assigned `yes`, or omitted.
 
 * `autoplay`
 * `buffered`

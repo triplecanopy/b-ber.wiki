@@ -24,7 +24,7 @@ The `audio-inline` directive, when rendered into HTML, will add the audio player
 
 ## Supported attributes
 
-The `audio` directive supports all of the same attributes as the [HTML5 Audio](https://www.w3schools.com/html/html5_audio.asp) element. Boolean attributes must be assigned `yes`, or omitted.
+The `audio` directive supports all of the same attributes as the [HTML5 Audio](https://developer.mozilla.org/de/docs/Web/HTML/Using_HTML5_audio_and_video) element. Boolean attributes must be assigned `yes`, or omitted.
 
 * `autoplay`
 * `autobuffer`
