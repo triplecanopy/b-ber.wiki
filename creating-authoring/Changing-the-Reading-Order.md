@@ -2,7 +2,7 @@
 
 The reading order is the sequence in which files are arranged when viewing a project. The reading order can be set by updating `YAML` files by build type. This allows content to be structured differently for outputted formats. File names are included in the `YAML` in the desired reading order. You can also nest content.
 
-The only exception to this is the figures section. Since b-ber creates figures pages during the *build* step, you only need to include a `figures-titlepage` entry in the `YAML` files to indicate where you'd like the figures section to be placed. Find more detailed information below.
+The only exception to this is the figures section. Since b-ber creates figures pages during the build step, you only need to include a `figures-titlepage` entry in the `YAML` files to indicate where you'd like the figures section to be placed. Find more detailed information below.
 
 ## YAML entries and the reading order
 
