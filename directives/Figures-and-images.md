@@ -17,35 +17,37 @@ The `figure` directive will create new XHTML pages for each of the figures encou
 
 ### Input
 ```
-::: figure:figure-ID source:figure.jpg alt:"Image description"
+::: figure:figure-one source:figure.jpg alt:"Image description"
 :: Figure Caption.
 ::
 ```
 
 ### Output (inline)
 ```html
-<div class="landscape figure-sm">
-  <figure id="figure-ID">
-    <a href="loi-1001.xhtml#_figure-ID">
-      <img src="../images/figure.jpg" alt="Image description" />
-    </a>
-  </figure>
+<div class="figure__small figure__small--landscape">
+    <figure id="reffigure-one">
+        <a href="figurefigure-one.xhtml#figure-one">
+            <img src="../images/figure.jpg" alt="Image description" />
+        </a>
+    </figure>
 </div>
 ```
 
 ### Output (figures page)
 ```html
-<div class="figure-lg">
-  <figure id="figure-ID">
-    <div class="img-wrap">
-      <a href="001_chapter-one_figures.xhtml#ref_figure-ID">
-        <img class="landscape" alt="Image description" src="../images/figure.jpg" style="max-width: 100%;"/>
-      </a>
-      <div class="figcaption" style="max-width: 100%;">
-        <p class="small"><em>Figure Caption.</em></p>
-      </div>
-    </div>
-  </figure>
+<div class="figure__large">
+    <figure id="figure-one">
+        <div class="figure__items">
+            <a href="dialogue.xhtml#reffigure-one">
+                <img class="landscape" alt="Image description" src="../images/figure.jpg"
+                    style="max-width:100%;" />
+            </a>
+            <div class="figcaption" style="max-width:100%;">
+                <p class="small"> Figure Caption.
+                </p>
+            </div>
+        </div>
+    </figure>
 </div>
 ```
 
@@ -56,7 +58,7 @@ The `figure-inline` will render a full-size image directly in the HTML without c
 ### Input
 
 ```md
-::: figure-inline:figure-ID source:figure.jpg
+::: figure-inline:figure-one source:figure.jpg
 :: Figure Caption.
 ::
 ```
@@ -64,15 +66,16 @@ The `figure-inline` will render a full-size image directly in the HTML without c
 ### Output
 
 ```html
-<div class="figure__large figure__inline">
-  <figure id="figure-ID">
-    <div class="img-wrap" style="width: 70%; margin: 0 auto;">
-      <img class="portrait" alt="figure.jpg" src="../images/figure.jpg" style="width: 100%; max-width: 100%; height: auto;" />
-      <div class="figcaption" style="width: 100%; max-width: 100%; height: auto;">
-        <p class="small">Figure Caption.</p>
-      </div>
-    </div>
-  </figure>
+<div class="figure__large figure__inline figure__inline--landscape">
+    <figure id="figure-one">
+        <div class="figure__items">
+            <img class="landscape" alt="figure.jpg" src="../images/figure.jpg" style="max-width:100%;" />
+            <div class="figcaption" style="max-width:100%;">
+                <p class="small"> Figure Caption.
+                </p>
+            </div>
+        </div>
+    </figure>
 </div>
 ```
 
@@ -85,21 +88,21 @@ The `default-theme-serif` and `default-theme-sans` themes contain CSS to style f
 ### Input
 
 ```md
-::: figure-inline:figure-ID source:figure.jpg classes:figure__fullbleed
+::: figure-inline:figure-one source:figure.jpg classes:figure__fullbleed
 ```
 
 ### Output
 
 ```html
-<div class="figure__large figure__inline figure__fullbleed">
-  <figure id="figure-ID">
-    <div class="img-wrap" style="width: 70%; margin: 0 auto;">
-      <img class="portrait" alt="figure.jpg" src="../images/figure.jpg" style="width: 100%; max-width: 100%; height: auto;" />
-      <div class="figcaption" style="width: 100%; max-width: 100%; height: auto;">
-        <p class="small"></p>
-      </div>
-    </div>
-  </figure>
+<div class="figure__large figure__inline figure__inline--landscape figure__fullbleed">
+    <figure id="figure-one">
+        <div class="figure__items">
+            <img class="fullbleed" alt="figure.jpg" src="../images/figure.jpg" style="max-width:100%;" />
+            <div class="figcaption" style="max-width:100%;">
+                <p class="small"></p>
+            </div>
+        </div>
+    </figure>
 </div>
 ```
 
@@ -117,7 +120,5 @@ If you don't wish to use the `figure` or `figure-inline` directive, you can use 
 ### Output
 
 ```html
-<p>
-  <img src="../images/figure.jpg" alt="Figure Title" />
-</p>
+<p><img src="../images/figure.jpg" alt="Figure Title" /></p>
 ```

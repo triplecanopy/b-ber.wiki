@@ -10,7 +10,7 @@ The `publishers-logo` directive is designed to be used in the [colophon](https:/
 ## Output
 
 ```html
-<figure id="_publishers-logo" class="logo">
-    <img  src="default-publishers-logo.jpg" alt="My Logo"/>
+<figure id="publishers-logo" class="logo">
+    <img style="width:120px;" src="../images/default-publishers-logo.jpg" alt="My Logo" />
 </figure>
 ```

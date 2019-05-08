@@ -16,12 +16,9 @@ Duis aute irure dolor in reprehenderit in voluptate.
 ### Output
 
 ```html
-<section class="blockquote">
-
+<section class=" blockquote">
     <p>Duis aute irure dolor in reprehenderit in voluptate.</p>
-
     <cite>&#8212;&#160;First Last, <em>Publication Source</em></cite>
-
 </section>
 ```
 
@@ -40,11 +37,8 @@ Duis aute irure dolor in reprehenderit in voluptate.
 ### Output
 
 ```html
-<section class="pullquote">
-
+<section class="pullquote  chapter" epub:type=" chapter">
     <p>Duis aute irure dolor in reprehenderit in voluptate.</p>
-
     <cite>&#8212;&#160;First Last, <em>Publication Source</em></cite>
-
 </section>
 ```

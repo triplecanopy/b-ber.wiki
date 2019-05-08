@@ -15,7 +15,6 @@ base_path: /my-project/project-reader/
 reader_url: http://my-bucket.s3-website-us-east-1.amazonaws.com/my-project/project-reader
 remote_url: http://my-bucket.s3-website-us-east-1.amazonaws.com/my-project
 bucket_url: s3://my-bucket/my-project
-
 ```
 
 2. Ensure the proper environment variables are available in the shell:

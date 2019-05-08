@@ -18,12 +18,15 @@ A `dialogue` directive can be used to create sections with multiple speakers. Th
 ## Output (HTML)
 
 ```html
-<section id="_518200c338ef9dc5d03c23f83ee1c7472dfa84f8" class="dialogue">
-
-    <p class="interlocutor-parent"><span class="interlocutor">Speaker One</span> Fusce imperdiet ullamcorper risus, eget tincidunt mi posuere ac.</p>
-
-    <p class="interlocutor-parent"><span class="interlocutor">Speaker Two</span> Ut tortor urna, consequat a libero eget, tincidunt venenatis dui.</p>
-
-    <p class="interlocutor-parent"><span class="interlocutor">Speaker One</span> Proin tempor suscipit nisi nec faucibus.</p>
+<section id="interview-part-one" class=" dialogue">
+    <p class="interlocutor-parent"><span class="interlocutor">Speaker One</span> Fusce imperdiet ullamcorper risus,
+        eget tincidunt mi posuere ac.
+    </p>
+    <p class="interlocutor-parent"><span class="interlocutor">Speaker Two</span> Ut tortor urna, consequat a libero
+        eget, tincidunt venenatis dui.
+    </p>
+    <p class="interlocutor-parent"><span class="interlocutor">Speaker One</span> Proin tempor suscipit nisi nec
+        faucibus.
+    </p>
 </section>
 ```

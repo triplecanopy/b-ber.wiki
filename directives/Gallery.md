@@ -20,20 +20,16 @@ The example below assumes that there are both the image and video assets exist i
 
 ```html
 <section id="my-gallery" class=" gallery">
-    <div class="gallery__item" data-gallery-item="one">
-        <img data-image="my-image-jpg" src="../images/my-image.jpg" alt="my-image.jpg" />
-        <div class="figcaption" data-caption="my-image-jpg">
-            <p class="small">Image caption</p>
+    <div class="gallery__item" data-gallery-item="one"><img data-image="figure-jpg" src="../images/figure.jpg" alt="figure.jpg" />
+        <div class="figcaption" data-caption="figure-jpg">
+            <p class="small">Figure Caption.</p>
         </div>
     </div>
     <div class="gallery__item" data-gallery-item="two">
-        <section class="video">
-            <video data-video="my-video"></video>
-            <button data-media-type="video" data-media-controls="my-video"
-                class="media__controls media__controls--play" />
-        </section>
+        <section class="video"><video data-video="my-video"></video><button data-media-type="video" data-media-controls="my-video" class="media__controls media__controls--play" /></section>
         <div class="figcaption" data-caption="my-video">
-            <p class="small">Video caption</p>
+            <p class="small">Video Caption.</p>
         </div>
     </div>
 </section>
+```

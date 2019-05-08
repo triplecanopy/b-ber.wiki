@@ -42,9 +42,9 @@ Text goes here.
 ### Output (HTML)
 
 ```html
-<section id="_chapter-one" epub:type="bodymatter chapter" class="bodymatter chapter">
-  <h1>Chapter One Title</h1>
-  <p>Text goes here.</p>
+<section id="chapter-one" epub:type="bodymatter chapter" class="bodymatter chapter">
+    <h1>Chapter One Title</h1>
+    <p>Text goes here.</p>
 </section>
 ```
 

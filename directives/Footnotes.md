@@ -18,15 +18,22 @@ Here is some text.[^1] Here is some more text.[^2]
 ```html
 <!-- chapter-one.xhtml -->
 
-<p>Here is some text<sup><a epub:type="noteref" href="notes.xhtml#fn1" id="fnref1">1</a></sup>. Here is some more text<sup><a epub:type="noteref" href="notes.xhtml#fn2" id="fnref2">2</a></sup>
+<p>
+    Here is some text.<a epub:type="noteref" class="footnote-ref" href="notes.xhtml#fn1" id="fnref1">1</a>
+    Here is some more text.<a epub:type="noteref" class="footnote-ref" href="notes.xhtml#fn2" id="fnref2">2</a>
+</p>
 ```
 
 ```html
 <!-- notes.xhtml -->
 
 <ol class="footnotes">
-<li>Here is the text for footnote one.<a href="chapter-one.xhtml#fnref1">↩</li>
-<li>Here is the text for footnote two.<a href="chapter-one.xhtml#fnref2">↩</li>
+    <li class="footnote" epub:type="footnote" id="fn1">
+        <p>Here is the text for footnote one.<span hidden="hidden" class="hidden-backlink"><a href="chapter-one.xhtml#fnref1">↵</a></span></p>
+    </li>
+    <li class="footnote" epub:type="footnote" id="fn2">
+        <p>Here is the text for footnote two.<span hidden="hidden" class="hidden-backlink"><a href="chapter-one.xhtml#fnref2">↵</a></span></p>
+    </li>
 </ol>
 ```
 
