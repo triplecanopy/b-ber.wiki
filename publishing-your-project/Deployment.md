@@ -11,11 +11,11 @@ The steps below assume that you're using Amazon S3 to host b-ber projects, that 
 ```yaml
 # config.yml
 
-remote_url: https://example.com/
-base_path: /projects/my-project
-bucket_url: s3://my-bucket/my-object
-remote_url: https://s3.amazonaws.com/my-bucket/my-object
-reader_url: https://s3.amazonaws.com/my-bucket/my-object/project-reader
+base_path: /my-project/project-reader/
+reader_url: http://my-bucket.s3-website-us-east-1.amazonaws.com/my-project/project-reader
+remote_url: http://my-bucket.s3-website-us-east-1.amazonaws.com/my-project
+bucket_url: s3://my-bucket/my-project
+
 ```
 
 2. Ensure the proper environment variables are available in the shell:

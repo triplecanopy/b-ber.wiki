@@ -16,8 +16,7 @@ $ bber build
 $ bber build epub
 ```
 
-**Note**  
-Building other Epub versions is not supported
+**Note**: Building other Epub versions is not supported
 
 ## Reader
 
