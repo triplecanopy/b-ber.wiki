@@ -2,7 +2,7 @@
 
 New projects are initialized with a single JavaScript file that normalizes some e-reader behavior and provides helpers for other reading environments. The JavaScript can be modified and adapted.
 
-## DOM Ready
+## DOM ready
 
 Scripts that must fire once the DOM is ready should use the `domReady` function provided in a new project's `application.js`.
 
@@ -40,7 +40,7 @@ function readerOnly() {
 }
 ```
 
-## Remove Links from Pop-ups in iBooks
+## Remove Links from Pop-ups in Books App
 
 ```js
 function handleClick(e) {

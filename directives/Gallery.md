@@ -9,9 +9,9 @@ The example below assumes that there are both the image and video assets exist i
 ```md
 ::: gallery:my-gallery
 
-:: item:one type:image source:my-image.jpg caption:"Image caption" ::
+:: item:one type:image source:figure.jpg caption:"Figure Caption." ::
 
-:: item:two type:video source:my-video caption:"Video caption" ::
+:: item:two type:video source:my-video caption:"Video Caption." ::
 
 ::: exit:my-gallery
 ```
