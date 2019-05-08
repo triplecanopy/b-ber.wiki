@@ -1,4 +1,4 @@
-# Adding Custom Styles
+# Adding custom styles
 
 Custom styles can be added by overriding the currently selected theme defaults.
 
