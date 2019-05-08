@@ -20,9 +20,9 @@
 
 ## Publishing the project
 * [Output formats](/triplecanopy/b-ber/wiki/Output-formats)
-* [Building the project](/triplecanopy/b-ber/wiki/Building-your-project)
+* [Building the project](/triplecanopy/b-ber/wiki/Building-a-project)
 * [Deployment](/triplecanopy/b-ber/wiki/Deployment)
-* [Full CLI command list](/triplecanopy/b-ber/wiki/Full-CLI-command-list)
+* [Full CLI command list](/triplecanopy/b-ber/wiki/Full-CLI-commands-list)
 
 ## Directives
 

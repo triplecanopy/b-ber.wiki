@@ -8,7 +8,7 @@ The b-ber audio element must be declared with an `id` and `source` attribute. Th
 
 ### Audio
 
-The `audio` directive, when rendered into HTML, will add the poster image to the body of the project, which when clicked, links to the corresponding audio player in the [Figures](/triplecanopy/b-ber/wiki/Figures-&-Images) section of the project.
+The `audio` directive, when rendered into HTML, will add the poster image to the body of the project, which when clicked, links to the corresponding audio player in the [Figures](/triplecanopy/b-ber/wiki/Figures-and-Images) section of the project.
 
 ```
 ::: audio:my-id source:my-audio poster:poster-image.jpg

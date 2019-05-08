@@ -145,4 +145,4 @@ Inline figures display an image in the flow of the project on its own page or co
    * [Gallery](/triplecanopy/b-ber/wiki/Gallery)
 * Misc
    * [Spread](/triplecanopy/b-ber/wiki/Spread)
-   * [Publisher's Logo](/triplecanopy/b-ber/wiki/Publisher's-Logo-Directive)
+   * [Publisher's Logo](/triplecanopy/b-ber/wiki/Publishers-Logo-Directive)
