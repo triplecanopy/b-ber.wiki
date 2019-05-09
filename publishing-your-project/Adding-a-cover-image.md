@@ -15,4 +15,4 @@ To add a new cover image:
   value: my-new-cover.jpg
 ```
 
-See the [Image Formatting Guidelines](/triplecanopy/b-ber/wiki/Image-Formatting-Guidelines) for details about cover images.
+See the [Image formatting guidelines](/triplecanopy/b-ber/wiki/Image-Formatting-Guidelines) for details about cover images.
