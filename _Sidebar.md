@@ -28,7 +28,7 @@
 
  * [All directives](/triplecanopy/b-ber/wiki/all-directives)
  * Text
-   * [Pull quotes and blockquotes](/triplecanopy/b-ber/wiki/Pull-quotes-and-block-quotes)
+   * [Pull quotes and block quotes](/triplecanopy/b-ber/wiki/Pull-quotes-and-block-quotes)
    * [Dialogue ](/triplecanopy/b-ber/wiki/Dialogue)
    * [Footnotes](/triplecanopy/b-ber/wiki/Footnotes)
  * Media
