@@ -17,7 +17,7 @@ If you see:
 /Applications/Xcode.app/Contents/Developer
 ```
 
-Xcode is installed. Update Xcode by opening the [App Store](https://www.apple.com/ios/app-store/), **open** the Updates tab, and click **update** if Xcode is present. If Xcode is not installed, download Xcode on the [App Store](https://itunes.apple.com/us/app/xcode/id497799835) and follow the installation instructions.
+Xcode is installed. Update Xcode by **opening** the [App Store](https://www.apple.com/ios/app-store/), **open** the Updates tab, and click **update** if Xcode is present. If Xcode is not installed, download Xcode on the [App Store](https://itunes.apple.com/us/app/xcode/id497799835) and follow the installation instructions.
 
 2. Install Xcode Command Line Tools.
 
