@@ -35,7 +35,7 @@ $ cd path/to/b-ber/packages/b-ber-cli
 $ npm link
 ```
 
-If errors occur during re-linking, it may be necessary to remove all `node_modules` directories and reinstall each packages' dependencies. After removing the `node_modules` directories, run the following:
+If errors occur during re-linking, it may be necessary to remove all `node_modules` directories and reinstall each package's dependencies. After removing the `node_modules` directories, run the following:
 
 ```
 $ npm i
