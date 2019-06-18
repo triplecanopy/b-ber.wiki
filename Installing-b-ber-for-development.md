@@ -1,6 +1,6 @@
 # Installing b-ber for development
 
-The b-ber repository is a monorepo that is managed with [Lerna](https://lerna.js.org/). This means that a number of **b-ber** packages are published to npm from the same codebase.
+The b-ber repository is a monorepo that is managed with [Lerna](https://lerna.js.org/). This means that a number of b-ber packages are published to npm from the same codebase.
 
 ## Install Lerna
 
