@@ -5,6 +5,8 @@
 [![lerna](https://img.shields.io/badge/maintained%20with-lerna-cc00ff.svg)](https://lerna.js.org/)
 [![npm Version](https://badge.fury.io/js/b-ber.svg)](https://badge.fury.io/js/b-ber)
 
+Summary & Quicklinks TK...
+
 ## Reporting Bugs
 
 Issues should be [reported](https://github.com/triplecanopy/b-ber/issues) in the **b-ber** project repository. Please use the template when creating a new issue. Issues should be tagged with the appropriately scoped label ([b-ber/create](https://github.com/triplecanopy/b-ber/labels/b-ber%2Fcreate), [b-ber/themes](https://github.com/triplecanopy/b-ber/labels/b-ber%2Fthemes), etc.) if it is clear where the issue originates. Other labels ([bug](https://github.com/triplecanopy/b-ber/labels/bug), [enhancement](https://github.com/triplecanopy/b-ber/labels/enhancement), etc.) should also be used when applicable.
