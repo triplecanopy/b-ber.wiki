@@ -4,9 +4,9 @@ b-ber comes packaged with two themes, `b-ber-theme-serif` and `b-ber-theme-sans`
 
 When a theme is activated, it does three things:
 
-1. Updates the `config.yml` file with the new theme name;
-1. Copies over any assets in the theme directory to the appropriate top-level directory;
-1. Creates a `_settings.scss` and `_overrides.scss` in the `_project/_stylesheets/<theme-name>` directory.
+1. Updates the `config.yml` file with the new theme name
+1. Copies over any assets in the theme directory to the appropriate top-level directory
+1. Creates a `_settings.scss` and `_overrides.scss` in the `_project/_stylesheets/<theme-name>` directory
 
 If `_settings.scss` or `_overrides.scss` already exist in the `_project/_stylesheets/<theme-name>` directory, **b-ber** will not overwrite it.
 
@@ -14,7 +14,7 @@ If `_settings.scss` or `_overrides.scss` already exist in the `_project/_stylesh
 
 ### Syntax highlighting
 
-**b-ber** parses code blocks using [highlight.js](https://highlightjs.org/), and the default **b-ber** themes come packaged with `highlight.js`. The default code highlighting theme is `tomorrow`, and cannot currently be changed by user settings.
+b-ber parses code blocks using [highlight.js](https://highlightjs.org/), and the default b-ber themes come packaged with `highlight.js`. The default code highlighting theme is `tomorrow` and cannot currently be changed by user settings.
 
 When [creating custom themes](/triplecanopy/b-ber/wiki/Creating-Custom-Themes), it's necessary to include styles for syntax highlighting in the theme's SCSS.
 
@@ -61,7 +61,7 @@ $white: #eee;
 
 ## Installing new themes
 
-Themes can either be added directly to the `_project/themes` directory or can be installed using npm. If duplicate themes exist (a directory in the `_project/themes` has the same name as an installed npm package), b-ber will load the theme in the `themes` directory. In addition, a notice will be displayed to the user.
+Themes can either be added directly to the `_project/themes` directory or can be installed using npm. If duplicate themes exist (e.g., a directory in the `_project/themes` has the same name as an installed npm package), b-ber will load the theme in the `themes` directory. In addition, a notice will be displayed to the user.
 
 ```
 $ bber theme list
