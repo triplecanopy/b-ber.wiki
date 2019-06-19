@@ -24,7 +24,7 @@ The following list is not exhaustive. It covers the non-standard variables liste
     <tr>
         <td><code>$text-indent</code></td>
         <td><code>true</code></td>
-        <td>Should new paragraphs should be indented. Does not indent paragraphs following headers.</td>
+        <td>Should new paragraphs be indented. Does not indent paragraphs following headers</td>
     </tr>
     <tr>
         <td><code>$vertical-space</code></td>
@@ -39,7 +39,7 @@ The following list is not exhaustive. It covers the non-standard variables liste
     <tr>
         <td><code>$line-height-base</code></td>
         <td><code>1.3</code></td>
-        <td>Must be a float value.</td>
+        <td>Must be a float value</td>
     </tr>
     <tr>
         <td><code>$font-scale</code></td>
