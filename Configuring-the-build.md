@@ -136,7 +136,7 @@ false
 
 ## `builds`
 #### Description
-Download types to be linked to in the reader interface
+Download types to be linked to in the reader interface.
 #### Default Value
 ```
 ['epub', 'mobi', 'pdf']
