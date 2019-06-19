@@ -56,4 +56,4 @@ $ bber build xml
 
 ---
 
-<a href="#ref-1" id="fn-1">[1]</a> Once Calibre is installed, the `ebook-convert` command can be made available in the console through either Calibre's settings, or with a symlink. Find out more about installing the Calibre CLI [here](https://github.com/triplecanopy/b-ber/wiki/getting-started#dependencies). 
+<a href="#ref-1" id="fn-1">[1]</a> Once Calibre is installed, the `ebook-convert` command can be made available in the console through either Calibre's settings or with a symlink. Find out more about installing the Calibre CLI [here](https://github.com/triplecanopy/b-ber/wiki/getting-started#dependencies). 
