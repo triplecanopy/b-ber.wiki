@@ -8,7 +8,7 @@ The b-ber video element must be declared with an `id` and `source` attribute. Th
 
 ### Video
 
-The `video` directive, when rendered into XHTML, will add the poster image to the body of the project, which when clicked, links to the corresponding full-size video in the figures section of the project.
+The `video` directive, when rendered into XHTML, will add the poster image to the body of the project, which, when clicked, links to the corresponding full-size video in the figures section of the project.
 
 ```
 ::: video:my-id source:my-video poster:poster-image.jpg
@@ -24,7 +24,7 @@ The `video-inline` directive, when rendered into XHTML, will add the video direc
 
 ## Supported attributes
 
-The `video` directive supports all of the same attributes as the [HTML5 Video](https://developer.mozilla.org/de/docs/Web/HTML/Using_HTML5_audio_and_video) element. Boolean attributes must be assigned `yes`, or omitted.
+The `video` directive supports all of the same attributes as the [HTML5 Video](https://developer.mozilla.org/de/docs/Web/HTML/Using_HTML5_audio_and_video) element. Boolean attributes must be assigned `yes` or omitted.
 
 * `autoplay`
 * `buffered`
