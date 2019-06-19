@@ -4,7 +4,7 @@
 
 ## Figure directive
 
-The `figure` directive will create new XHTML pages for each of the figures encountered in the Markdown, and add these new pages to the `<type>.yml` files automatically during build.
+The `figure` directive will create new XHTML pages for each of the figures encountered in the Markdown and add these new pages to the `<type>.yml` files automatically during build.
 
 ### Without caption
 
@@ -81,7 +81,7 @@ The `figure-inline` will render a full-size image directly in the HTML without c
 
 ## Full-bleed images
 
-A full-bleed image stretches the entire width and height of the browser for the Reader and Web builds, can be added by adding the `figure__fullbleed` class to the image.
+A full-bleed image stretches the entire width and height of the browser for the Reader and Web builds and can be added by adding the `figure__fullbleed` class to the image.
 
 The `default-theme-serif` and `default-theme-sans` themes contain CSS to style full-bleed images in the Reader and Web builds. Custom CSS can be added to treat full-bleed images for the remaining builds.
 
