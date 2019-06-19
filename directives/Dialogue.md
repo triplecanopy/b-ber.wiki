@@ -1,6 +1,6 @@
 # Dialogue
 
-A `dialogue` directive can be used to create sections with multiple speakers. The markup that is generated wraps the speakers names in `span` elements, and adds HTML classes to their enclosing `p` elements to allow for easy styling.
+A `dialogue` directive can be used to create sections with multiple speakers. The markup that is generated wraps the speakers' names in `span` elements and adds HTML classes to their enclosing `p` elements to allow for easy styling.
 
 ## Input (Markdown)
 ```md
