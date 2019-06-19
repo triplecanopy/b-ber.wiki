@@ -1,6 +1,6 @@
 # Deployment
 
-b-ber projects can be deployed to remote hosts using the `deploy` command. Deploying the project will upload all the compiled output formats (EPUB, Mobi, Reader, etc.), allow the public to view the Reader and Web builds, as well as download the EPUB, Mobi, and PDFs of the project.
+b-ber projects can be deployed to remote hosts using the `deploy` command. Deploying the project will upload all the compiled output formats (EPUB, Mobi, Reader, etc.) and allow the public to view the Reader and Web builds, as well as download the EPUB, Mobi, and PDFs of the project.
 
 To deploy a project, you'll need a server and access to the server via the console. The `deploy` command currently only supports uploading to [Amazon S3](https://aws.amazon.com/s3/).
 
