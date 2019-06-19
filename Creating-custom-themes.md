@@ -4,9 +4,9 @@ Themes are written in SCSS.  Currently there is no support for alternative CSS p
 
 Adding custom themes is a four step process. There is also code below that can be used as a template for developing new themes.
 
-1. Create the `_settings.scss` file;
-1. Add the core theme SCSS, as well as any fonts and images that the theme uses;
-1. Create an `index.js` with a list of the theme's assets;
+1. Create the `_settings.scss` file
+1. Add the core theme SCSS, as well as any fonts and images that the theme uses
+1. Create an `index.js` with a list of the theme's assets
 1. Add your theme to the `themes` directory
 
 A completed theme's structure will look something like this:
@@ -23,7 +23,7 @@ b-ber-theme-custom
   ├── index.js
 ```
 
-**Note**: All **b-ber** theme names _must_ be prefixed with `b-ber-theme`, i.e., `b-ber-theme-custom`, `b-ber-theme-example`.
+**Note**: All b-ber theme names _must_ be prefixed with `b-ber-theme`, i.e., `b-ber-theme-custom`, `b-ber-theme-example`.
 
 ## 1. Create `_settings.scss`
 
@@ -38,7 +38,7 @@ $white: #fff;
 
 ## 2. Add the core theme styles
 
-Create an entry-point SCSS file for the styles.  You can `import` other files or libraries as you like and **b-ber** will include these during compilation.
+Create an entry-point SCSS file for the styles.  You can `import` other files or libraries as you like and b-ber will include these during compilation.
 
 ```scss
 // application.scss
@@ -72,7 +72,7 @@ module.exports = {
 
 ## 4. Include your Theme in the `themes` Directory
 
-Add the new theme to the **b-ber** project's `themes` directory.
+Add the new theme to the b-ber project's `themes` directory.
 
 ```
 my-project
