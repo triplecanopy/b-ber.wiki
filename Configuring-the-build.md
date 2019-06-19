@@ -15,7 +15,7 @@ development
 
 ## `theme`
 #### Description
-of the current theme. Must map to a name of a directory in the `themes` directory.
+Name of the current theme. Must map to a name of a directory in the `themes` directory.
 #### Default Value
 ```
 b-ber-theme-serif
@@ -44,7 +44,7 @@ project
 
 ## `ibooks_specified_fonts`
 #### Description
-the `ibooks:specified-fonts` option in the `content.opf`. Set this to `true` if you're including custom fonts.
+The `ibooks:specified-fonts` option in the `content.opf`. Set this to `true` if you're including custom fonts.
 #### Default Value
 ```
 false
@@ -62,7 +62,7 @@ Defines the themes directory for user-made themes.
 
 ## `autoprefixer_options`
 #### Description
-Define the autoprefixer options to be used when parsing SCSS. See [here](https://github.com/postcss/autoprefixer#options) for details.
+Defines the autoprefixer options to be used when parsing SCSS. See [here](https://github.com/postcss/autoprefixer#options) for details.
 #### Default Value
 
 ```yaml
