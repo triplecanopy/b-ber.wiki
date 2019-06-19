@@ -1,8 +1,8 @@
 # All directives
 
-b-ber extends Markdown with custom directives that are based off the [EPUB 3 Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/). We selected a sub-set of terms from that vocabulary that allow for a rich markup language that is still easily readable to writers and editors, but that contain the majority of structural elements required for a published work. In addition to the directives based off the EPUB 3 Semantic Vocabulary, and following the same principles of readability, we developed an additional set of directives for handling different media layouts and interactive paradigms.
+b-ber extends Markdown with custom directives that are based off the [EPUB 3 Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/). We selected a sub-set of terms from that vocabulary that allows for a rich markup language that is still easily readable for writers and editors but contains the majority of structural elements required for a published work. In addition to the directives based off the EPUB 3 Semantic Vocabulary, and following the same principles of readability, we developed an additional set of directives for handling different media layouts and interactive paradigms.
 
-Directives are broken down into three categories: **block**, **inline**, and **miscellaneous**. Information as well as supported attributes are listed below. The `id` attribute is required on all directives, and immediately follows a colon after the directive name. 
+Directives are broken down into three categories: block, inline, and miscellaneous. Information as well as supported attributes are listed below. The `id` attribute is required on all directives and immediately follows a colon after the directive name. 
 
 ```
 ::: chapter:my-chapter-id
