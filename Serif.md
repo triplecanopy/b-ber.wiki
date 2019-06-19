@@ -1,6 +1,6 @@
 # Theme: b-ber-theme-serif
 
-Users can modify any of the settings in `_project/serif/_settings.scss` and additional styling should take place in the `_project/serif/_overrides.scss` file.
+Users can modify any of the settings in `_project/serif/_settings.scss`, and additional styling should take place in the `_project/serif/_overrides.scss` file.
 
 This page covers instructions on using the variables and mixins made available by the `b-ber-theme-serif` theme.
 
@@ -56,7 +56,7 @@ The following list is not exhaustive. It covers the non-standard variables liste
 
 ## Mixins
 
-The following list is not exhaustive.  It shows only the most commonly used mixins.
+The following list is not exhaustive. It shows only the most commonly used mixins.
 
 ### `break`
 
@@ -139,7 +139,7 @@ section {
 
 #### Parameters
 
-A single integer, which represents the base size used to calculate the resulting measurement.  For example, the following is in the `_settings.scss`:
+A single integer, which represents the base size used to calculate the resulting measurement. For example, the following is in the `_settings.scss`:
 
 ```
 $font-size-base: 1em;
@@ -184,7 +184,7 @@ For simplicity, the following mixins are also available, which also take a singl
 
 ### `one-em`, `two-ems`, `...`
 
-This is the same as the `n-lines` mixin, but used for horizontal space. There are also the following methods available:
+This is the same as the `n-lines` mixin but used for horizontal space. There are also the following methods available:
 
 * `two-ems()`
 * `three-ems()`
