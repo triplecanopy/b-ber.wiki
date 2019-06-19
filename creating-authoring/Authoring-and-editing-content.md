@@ -1,6 +1,6 @@
 # Authoring and editing content
 
-b-ber projects are authored in [Markdown](https://en.wikipedia.org/wiki/Markdown), using a combination of the [CommonMark](https://commonmark.org/) syntax, along with a custom b-ber syntax extensions called "directives." b-ber directives are used to create more complex formatting and relationships in the HTML than is possible with Markdown alone.
+b-ber projects are authored in [Markdown](https://en.wikipedia.org/wiki/Markdown) using a combination of the [CommonMark](https://commonmark.org/) syntax and a custom b-ber syntax extension called "directives." b-ber directives are used to create more complex formatting and relationships in the HTML than is possible with Markdown alone.
 
 The most common syntax for a b-ber directive is:
 
@@ -48,15 +48,15 @@ Text goes here.
 </section>
 ```
 
-**Note**: b-ber automatically adds some HTML attributes the output such as classes and epub:types.
+**Note**: b-ber automatically adds some HTML attributes to the output such as classes and epub:types.
 
 ## Media directives
 
-b-ber offers support for including images, videos, and audio. There are a number of options to chose from, but the default system uses a thumbnail that links to a figures section. The links and page order of the figures section are automatically generated. The reason we developed this system is to maintain design integrity throughout a project to avoid clipped images and strange formatting that can be introduced when a user modifies their viewing preferences.
+b-ber offers support for TK including images, videos, and audio. There are a number of options to chose from, but the default system uses a thumbnail that links to a figures section. The links and page order of the figures section are automatically generated. The reason we developed this system is to maintain design integrity throughout a project to avoid clipped images and strange formatting that can be introduced when a user modifies their viewing preferences.
 
 ### Figures
 
-The `figure` directive will create new HTML pages for each of the figures encountered in the Markdown, and add these new pages to the `<type>.yml` files automatically during build. A `<type>.yml` file is the projects table of contents. b-ber will also detect the figure's dimensions and apply a corresponding class, such as `landscape`, `portrait`, `square`, `portrait-long`.
+The `figure` directive will create new HTML pages for each of the figures encountered in the Markdown and add these new pages to the `<type>.yml` files automatically during build. A `<type>.yml` file is the project's table of contents. b-ber will also detect the figure's dimensions and apply a corresponding class, such as `landscape`, `portrait`, `square`, `portrait-long`.
 
 #### Without caption
 
