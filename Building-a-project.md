@@ -1,6 +1,6 @@
 # Building a project
 
-To output a project use the `build` command. Detailed information on each format can be found in [Output formats](/triplecanopy/b-ber/wiki/output-formats).
+To output a project, use the `build` command. Detailed information on each format can be found in [Output formats](/triplecanopy/b-ber/wiki/output-formats).
 
 ## All formats
 
@@ -16,7 +16,7 @@ $ bber build
 $ bber build epub
 ```
 
-**Note**: Building other Epub versions is not supported
+**Note**: Building other Epub versions is not supported.
 
 ## Reader
 
