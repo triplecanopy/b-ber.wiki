@@ -8,7 +8,7 @@ The b-ber audio element must be declared with an `id` and `source` attribute. Th
 
 ### Audio
 
-The `audio` directive, when rendered into HTML, will add the poster image to the body of the project, which when clicked, links to the corresponding audio player in the [Figures](/triplecanopy/b-ber/wiki/Figures-and-Images) section of the project.
+The `audio` directive, when rendered into HTML, will add the poster image to the body of the project, which, when clicked, links to the corresponding audio player in the [Figures](/triplecanopy/b-ber/wiki/Figures-and-Images) section of the project.
 
 ```
 ::: audio:my-id source:my-audio poster:poster-image.jpg
@@ -24,7 +24,7 @@ The `audio-inline` directive, when rendered into HTML, will add the audio player
 
 ## Supported attributes
 
-The `audio` directive supports all of the same attributes as the [HTML5 Audio](https://developer.mozilla.org/de/docs/Web/HTML/Using_HTML5_audio_and_video) element. Boolean attributes must be assigned `yes`, or omitted.
+The `audio` directive supports all of the same attributes as the [HTML5 Audio](https://developer.mozilla.org/de/docs/Web/HTML/Using_HTML5_audio_and_video) element. Boolean attributes must be assigned `yes` or omitted.
 
 * `autoplay`
 * `autobuffer`
@@ -55,7 +55,7 @@ The `audio` directive also supports an optional caption. Captions are added by e
 ::
 ```
 
-Audio directives also support a `poster` attribute which will link an image to an audio file in the `figures` section of the compiled project.
+Audio directives also support a `poster` attribute, which will link an image to an audio file in the `figures` section of the compiled project.
 
 ```md
 <!-- chapter-one.md  -->
@@ -110,11 +110,11 @@ Audio directives also support a `poster` attribute which will link an image to a
 
 ## Adding Local Audio
 
-Add audio files to the `_media` folder.  Audio files in different formats should all have the **same base name**.
+Add audio files to the `_media` folder.  Audio files in different formats should all have the same base name.
 
 ### A note on file formats
 
-b-ber suggests using a number of different formats to support various build types. For the `web` build, it's best practice to include the `mp3` and `oga` (OGG audio) formats. For EPUB builds, the Books app on macOS and iOS requires an .m4a file to play audio. Note that, for video, the Apple-specific encoding is not required, although this is not the case with audio for the Books app on macOS and iOS.
+b-ber suggests using a number of different formats to support various build types. For the `web` build, it's best practice to include the `mp3` and `oga` (OGG audio) formats. For EPUB builds, the Books app on macOS and iOS requires an .m4a file to play audio. Note that for video, the Apple-specific encoding is not required, although this is not the case with audio for the Books app on macOS and iOS.
 
 ```
 _project/_media
@@ -131,7 +131,7 @@ Add the `audio` directive to the Markdown.
 ::: audio:my-unique-id source:my-audio controls:yes
 ```
 
-**Note**: The Books app on macOS and iOS requires that the `controls` attribute is specifed, or users will be unable to play the audio.
+**Note**: The Books app on macOS and iOS requires that the `controls` attribute is specified or users will be unable to play the audio.
 
 When building the the project, b-ber will add the sources that match the file name (without extension) that's defined in the `source` attribute.
 
