@@ -1,6 +1,6 @@
 # Full CLI commands list
 
-The supported **b-ber** commands are:
+The supported b-ber commands are:
 
 | Command | Description |
 |---|---|
@@ -11,13 +11,13 @@ The supported **b-ber** commands are:
 | deploy | Deploy a project remotely |
 | theme | Manage a project's theme |
 
-A reference can be printed out at any time by running
+A reference can be printed out at any time by running:
 
 ```
 $ bber -h
 ```
 
-More information can be found about a specific command by running
+More information can be found about a specific command by running:
 
 ```
 $ bber <command> -h
@@ -56,7 +56,7 @@ $ bber build epub --summarize --quiet
 
 ## Build flags
 
-To build a project's output directory and omit compiliation, pass the `--no-compile` flag
+To build a project's output directory and omit compilation, pass the `--no-compile` flag.
 
 ```
 $ bber build epub --no-compile
@@ -64,4 +64,4 @@ $ bber build epub --no-compile
 
 ## Under development
 
-As b-ber is still in active development, some commands are not fully implemented or can't be run directly from the CLI, e.g., they depend on prior sequence of commands which are called internally.
+As b-ber is still in active development, some commands are not fully implemented or can't be run directly from the CLI, e.g., they depend on prior sequences of commands which are called internally.
