@@ -6,7 +6,7 @@ If there is no cover image specified, one will be generated automatically.
 
 To add a new cover image:
 
-1. Add the cover image any image format to the `_project/_images` folder;
+1. Add the cover image TK any image format to the `_project/_images` folder.
 2. Update `_project/metadata.yml` with the new cover entry:
 
 ```yaml
