@@ -18,7 +18,7 @@ domReady(fn, context);
 domReady(function(context) {}, ctx);
 ```
 
-This will ensure that the scripts run in all environments, including the b-ber-reader, and e-readers that support JavaScript.
+This will ensure that the scripts run in all environments, including the b-ber-reader and e-readers that support JavaScript.
 
 ```js
 function doStuff() {
