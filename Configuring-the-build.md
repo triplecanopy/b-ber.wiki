@@ -137,7 +137,7 @@ false
 
 ## `builds`
 #### Description
-Download types to be linked to in the reader interface.
+The download types that are available in the Reader dropdown menu.
 #### Default Value
 ```
 ['epub', 'mobi', 'pdf']
@@ -146,7 +146,7 @@ Download types to be linked to in the reader interface.
 
 ## `epub | mobi | pdf | reader | sample | web`
 #### Description
-Custom build specific configuration settings. Accepts all properties of the main configuration file.
+The custom build specific configuration settings, which accepts all properties of the main configuration file.
 #### Default Value
 ```
 null
@@ -155,7 +155,7 @@ null
 
 ## `remote_javascripts`
 #### Description
-Remotely hosted JavaScripts. URLs added here will be injected into the HTML before the closing `body` tag.
+The location of any remotely hosted JavaScript files. The URLs added here will be injected into the HTML before the closing `body` tag.
 #### Default Value
 ```
 null
@@ -164,7 +164,7 @@ null
 
 ## `remote_stylesheets`
 #### Description
-Remotely hosted stylesheets. URLs added here will be injected into the HTML's `head` element.
+The location of any remotely hosted stylesheets. The URLs added here will be injected into the HTML's `head` element.
 #### Default Value
 ```
 null
@@ -173,7 +173,7 @@ null
 
 ## `ui_options`
 #### Description
-Defines UI display settings for `header` and `footer` navigation icons in the `reader` build. Object labels accept ##boolean values.
+This defines UI display settings for `header` and `footer` navigation icons in the `reader` build. The object labels accept ##boolean values.
 #### Default Value
 
 ```yaml
