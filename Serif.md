@@ -6,7 +6,7 @@ This page covers instructions on using the variables and mixins made available b
 
 ## Variables
 
-The following list is not exhaustive. It covers the non-standard variables listed the `_settings.scss` file only.
+The following list is not exhaustive and only covers the non-standard variables listed the `_settings.scss` file only.
 
 <table>
     <thead>
@@ -19,48 +19,48 @@ The following list is not exhaustive. It covers the non-standard variables liste
     <tr>
         <td><code>$debug</code></td>
         <td><code>false</code></td>
-        <td>Add a debug grid to the XHTML files to verify vertical rhythm</td>
+        <td>This adds a debug grid to the XHTML files to verify vertical rhythm.</td>
     </tr>
     <tr>
         <td><code>$text-indent</code></td>
         <td><code>true</code></td>
-        <td>Should new paragraphs be indented. Does not indent paragraphs following headers</td>
+        <td>This determines whether paragraphs be indented. This does not apply to paragraphs that follow headers, which are not indented.</td>
     </tr>
     <tr>
         <td><code>$vertical-space</code></td>
         <td><code>false</code></td>
-        <td>Should there be space vertical space between each paragraph</td>
+        <td>This establishes whether there should be vertical space between  paragraphs.</td>
     </tr>
     <tr>
         <td><code>$font-size-base</code></td>
         <td><code>1em</code></td>
-        <td>Must be in <code>em</code>s. This is the base font size of the text, meaning that paragraphs will all be this font size</td>
+        <td>This establishes the base font size of the text and must be set in <code>em</code>s. </td>
     </tr>
     <tr>
         <td><code>$line-height-base</code></td>
         <td><code>1.3</code></td>
-        <td>Must be a float value</td>
+        <td>This establishes the base line-height and must be set as a float value.</td>
     </tr>
     <tr>
         <td><code>$font-scale</code></td>
         <td><code>minor-second</code></td>
-        <td>The meter of vertical rhythm, based on <a href="http://www.modularscale.com/"><code>modular-scale</code></a></td>
+        <td>This established the meter of the vertical rhythm, which is based on a <a href="http://www.modularscale.com/"><code>modular-scale</code></a>.</td>
     </tr>
     <tr>
         <td><code>*-image-height</code></td>
         <td><code>4/5</code></td>
-        <td>The number of lines that a small image in the flow of the text should take up</td>
+        <td>This establishes the number of lines that a thubmail will occupy in the flow of the text.</td>
     </tr>
 </table>
 
 
 ## Mixins
 
-The following list is not exhaustive. It shows only the most commonly used mixins.
+The following list is not exhaustive and only shows the most commonly used mixins.
 
 ### `break`
 
-Add media queries.
+This mixin allows for the inclusion of media queries in the SCSS.
 
 #### Input (SCSS)
 
@@ -86,10 +86,9 @@ Add media queries.
 
 `mobile`, `tablet`, `desktop`
 
-
 ### Font-face
 
-Short-hand for CSS @font-face declaration.
+This mixin can be used for CSS @font-face declaration.
 
 #### Input (SCSS)
 
@@ -119,7 +118,7 @@ Short-hand for CSS @font-face declaration.
 
 ### `one-line`, `two-lines`, `...`
 
-Add vertical space.
+This mixin adds vertical space between elements.
 
 #### Input (SCSS)
 
@@ -139,7 +138,7 @@ section {
 
 #### Parameters
 
-A single integer, which represents the base size used to calculate the resulting measurement. For example, the following is in the `_settings.scss`:
+This single integer represents the base size used to calculate the resulting measurement. For example, the following is in the `_settings.scss`:
 
 ```
 $font-size-base: 1em;
@@ -148,7 +147,7 @@ $line-height-base: 1.3;
 $font-scale: 'minor-second'; // A ratio to calculate steps in font-size
 ```
 
-Internally, this creates a list which would appear as the following:
+This generates a list which would appear in the following sizes:
 
 ```scss
 $font-sizes: (
@@ -159,7 +158,7 @@ $font-sizes: (
 );
 ```
 
-When we pass `0` into `one-line` it calculates the line-height for `$font-sizes(0)`, or 1em:
+When `0` is passed into `one-line` it calculates the line-height for `$font-sizes(0)`, or 1em:
 
 ```
 1em * 1.3 = 1.3em
@@ -175,7 +174,7 @@ section {
 }
 ```
 
-For simplicity, the following mixins are also available, which also take a single argument for the base size:
+For simplicity the following mixins are also available, which take a single argument for the base size:
 
 * `two-lines()`
 * `three-lines()`
@@ -184,7 +183,7 @@ For simplicity, the following mixins are also available, which also take a singl
 
 ### `one-em`, `two-ems`, `...`
 
-This is the same as the `n-lines` mixin but used for horizontal space. There are also the following methods available:
+This mixin is simlilar to the `n-lines` mixin but used for horizontal space. There are also the following methods available:
 
 * `two-ems()`
 * `three-ems()`
@@ -209,7 +208,7 @@ section {
 
 ### `padding`
 
-A short-hand for assigning an elements margin or padding.
+This mixin can be used for defining an element's margin or padding.
 
 #### Input (SCSS)
 
@@ -229,4 +228,4 @@ section {
 
 #### Parameters
 
-This is the same as CSS padding/margin declarations (`top`, `right`, `bottom`, `left`), with an extra number as the last parameter for the font-size base to do the calculations against.
+This is the same as CSS padding/margin declarations (`top`, `right`, `bottom`, `left`), with an extra number as the last parameter for the font-size base to make the calculations.

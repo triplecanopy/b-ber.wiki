@@ -6,7 +6,7 @@ Supported options are outlined below.
 
 ## `env`
 #### Description
-Current build environment.
+The current build environment.
 #### Default Value
 ```
 development
@@ -15,7 +15,7 @@ development
 
 ## `theme`
 #### Description
-Name of the current theme. Must map to a name of a directory in the `themes` directory.
+The name of the current theme, which must map to a name of a directory in the `themes` directory.
 #### Default Value
 ```
 b-ber-theme-serif
@@ -25,7 +25,7 @@ b-ber-theme-serif
 ## `src`
 #### Description
 
-Name of the source directory.
+The name of the source directory.
 
 #### Default Value
 ```
@@ -35,7 +35,7 @@ _project
 
 ## `dist`
 #### Description
-Prefix for the name of the build directory. When building an EPUB, the output directory name will be `project-epub`.
+The prefix for the name of the build directory. When building an EPUB, the output directory name will be `project-epub`.
 #### Default Value
 ```
 project
@@ -44,7 +44,8 @@ project
 
 ## `ibooks_specified_fonts`
 #### Description
-The `ibooks:specified-fonts` option in the `content.opf`. Set this to `true` if you're including custom fonts.
+The `ibooks:specified-fonts` option in the `content.opf`, which allows custom fonts to be set as the default in applications that support this feature.
+
 #### Default Value
 ```
 false
@@ -53,7 +54,7 @@ false
 
 ## `themes_directory`
 #### Description
-Defines the themes directory for user-made themes.
+This defines the location of the themes directory for user developed themes.
 #### Default Value
 ```
 ./themes
@@ -62,7 +63,7 @@ Defines the themes directory for user-made themes.
 
 ## `autoprefixer_options`
 #### Description
-Defines the autoprefixer options to be used when parsing SCSS. See [here](https://github.com/postcss/autoprefixer#options) for details.
+This defines the Autoprefixer options to be used when parsing SCSS. More information can be found in the [postcss Autoprefixer repository](https://github.com/postcss/autoprefixer#options).
 #### Default Value
 
 ```yaml
@@ -74,7 +75,7 @@ Defines the autoprefixer options to be used when parsing SCSS. See [here](https:
 
 ## `ignore`
 #### Description
-Ignores files or folders. This is useful when used with build-specific configuration files for omitting unneeded assets.
+This provides an option to ignore specific files or folders, which can useful when used with build-specific configuration files for omitting unneeded assets.
 #### Default Value
 
 ```
@@ -83,7 +84,7 @@ Ignores files or folders. This is useful when used with build-specific configura
 
 ## `base_url`
 #### Description
-URL to map assets to during the `web` build.
+The URL to map assets to during the `web` build.
 #### Default Value
 ```
 /
@@ -92,7 +93,7 @@ URL to map assets to during the `web` build.
 
 ## `base_path`
 #### Description
-Path that will be appended to the URL for the `reader` build.
+The path that will be appended to the URL for the `reader` build.
 #### Default Value
 ```
 /
@@ -101,7 +102,7 @@ Path that will be appended to the URL for the `reader` build.
 
 ## `remote_url`
 #### Description
-URL where the project is hosted for the `reader` build.
+The URL where the project is hosted for the `reader` build.
 #### Default Value
 ```
 http://localhost:4000/
@@ -110,7 +111,7 @@ http://localhost:4000/
 
 ## `reader_url`
 #### Description
-URL where the remote `reader` build is located.
+The URL where the remote `reader` build is located.
 #### Default Value
 ```
 http://localhost:4000/project-reader
@@ -119,7 +120,7 @@ http://localhost:4000/project-reader
 
 ## `bucket_url`
 #### Description
-S3 bucket URL where the remote project is located. Used during the `deploy` task.
+The S3 bucket URL where the remote project is located, which is used during the `deploy` task.
 #### Default Value
 ```
 null
@@ -128,7 +129,7 @@ null
 
 ## `private`
 #### Description
-Injects a `robots` meta tag into the XHTML `head` elements during build with `follow/`nofollow` and `index`/`noindex`.
+This injects a `robots` meta tag into the XHTML `head` elements during build with `follow/`nofollow` and `index`/`noindex`.
 #### Default Value
 ```
 false
