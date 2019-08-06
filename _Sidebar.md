@@ -58,3 +58,4 @@
 * [Custom Javascript](/triplecanopy/b-ber/wiki/Custom-JavaScript)
 * [FAQ](/triplecanopy/b-ber/wiki/FAQ)
 * [Known issues](/triplecanopy/b-ber/wiki/Known-issues)
+* [Platform Support](/triplecanopy/b-ber/wiki/Platform-Support)
