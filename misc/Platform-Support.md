@@ -29,7 +29,7 @@ Below are tables for each of the **b-ber** formats that list the supported versi
 |Amazon Kindle|2019|??|JavaScript is not supported|
 
 **Note**  
-Browser-based builds are currently being pinned to "last 2 versions" of any given browser and "> 2%" of global usage. In the future, this will be updated to "> 1% of global usage", yielding: https://browserl.ist/?q=%3E1%25.
+Browser-based builds are currently being pinned to "last 2 versions" of any given browser and "> 2%" of global usage. In the future, this will be changed to "> 1% of global usage", yielding: https://browserl.ist/?q=%3E1%25.
 
 ### Web
 #### Mobile 
