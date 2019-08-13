@@ -17,7 +17,7 @@ Below please find an outline of the application and OS support for each b-ber [O
 |Books macOS|1.10+|✅||
 |Books iOS|4.2.3+|✅||
 |Marvin iOS|2.9.1+|✅||
-|Google Play Books iOS||👩‍💻||
+|Google Play Books iOS|5.2.3|⚠️|HTML5 Audio and Video elements do not render|
 |Google Play Books Android||👩‍💻||
 
 ### Reader
@@ -40,8 +40,8 @@ Below please find an outline of the application and OS support for each b-ber [O
 |Chrome macOS|74+|✅||
 |Safari macOS|12.0+|✅||
 |Firefox macOS|67+|⚠️|The `break-before` and `break-after` properties are not currently supported in Firefox.|
-|Firefox Windows|TK|⚠️|The `break-before` and `break-after` properties are not currently supported in Firefox.|
-|IE Windows|11+|👩‍💻||
+|Firefox Windows|67+|⚠️|The `break-before` and `break-after` properties are not currently supported in Firefox.|
+|IE Windows|<=11|🚫||
 |Edge Windows|17+|👩‍💻||
 
 ### Mobi
@@ -73,9 +73,9 @@ Below please find an outline of the application and OS support for each b-ber [O
 |---|---|---|---|
 |Chrome macOS|74+|✅||
 |Safari macOS|12.0+|✅||
-|Firefox macOS |67+|✅||
-|Firefox Windows |TK|👩‍💻||
-|IE Windows|11+|👩‍💻||
+|Firefox macOS|67+|✅||
+|Firefox Windows|67+|👩‍💻||
+|IE Windows|<=11|🚫||
 |Edge Windows|17+|👩‍💻||
 
 
