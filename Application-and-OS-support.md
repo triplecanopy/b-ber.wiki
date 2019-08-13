@@ -6,7 +6,7 @@ Below please find an outline of the application and OS support for each b-ber [O
 - ✅ Full support
 - ⚠️ Partial support
 - 🚫 Not supported
-- 🧪 Requires further testing
+- 👩‍💻 Requires further testing
 
 ## Output formats
 
@@ -17,8 +17,8 @@ Below please find an outline of the application and OS support for each b-ber [O
 |Books macOS|1.10+|✅||
 |Books iOS|4.2.3+|✅||
 |Marvin iOS|2.9.1+|✅||
-|Google Play Books iOS||🧪||
-|Google Play Books Android||🧪||
+|Google Play Books iOS||👩‍💻||
+|Google Play Books Android||👩‍💻||
 
 ### Reader
 
@@ -41,8 +41,8 @@ Below please find an outline of the application and OS support for each b-ber [O
 |Safari macOS|12.0+|✅||
 |Firefox macOS|67+|⚠️|The `break-before` and `break-after` properties are not currently supported in Firefox.|
 |Firefox Windows|TK|⚠️|The `break-before` and `break-after` properties are not currently supported in Firefox.|
-|IE Windows|11+|🧪||
-|Edge Windows|17+|🧪||
+|IE Windows|11+|👩‍💻||
+|Edge Windows|17+|👩‍💻||
 
 ### Mobi
 
@@ -50,9 +50,9 @@ Below please find an outline of the application and OS support for each b-ber [O
 |---|---|---|---|
 |Amazon Kindle macOS|1.26.1+|️⚠️|JavaScript is not fully supported by the Kindle application. Please see the [Amazon Kindle Publishing Guidelines](https://kindlegen.s3.amazonaws.com/AmazonKindlePublishingGuidelines.pdf) for more information.|
 |Amazon Kindle iOS|6.21+|⚠️|JavaScript is not fully supported by the Kindle application. Please see the [Amazon Kindle Publishing Guidelines](https://kindlegen.s3.amazonaws.com/AmazonKindlePublishingGuidelines.pdf) for more information.|
-|Amazon Kindle Android|Varies with device|🧪|JavaScript is not fully supported by the Kindle application. Please see the [Amazon Kindle Publishing Guidelines](https://kindlegen.s3.amazonaws.com/AmazonKindlePublishingGuidelines.pdf) for more information.|
+|Amazon Kindle Android|Varies with device|👩‍💻|JavaScript is not fully supported by the Kindle application. Please see the [Amazon Kindle Publishing Guidelines](https://kindlegen.s3.amazonaws.com/AmazonKindlePublishingGuidelines.pdf) for more information.|
 |Amazon Kindle Paperwhite|2016+|⚠️|JavaScript is not fully supported by the Kindle application. Please see the [Amazon Kindle Publishing Guidelines](https://kindlegen.s3.amazonaws.com/AmazonKindlePublishingGuidelines.pdf) for more information.|
-|Amazon Kindle Fire|2016+|🧪|JavaScript is not fully supported by the Kindle application. Please see the [Amazon Kindle Publishing Guidelines](https://kindlegen.s3.amazonaws.com/AmazonKindlePublishingGuidelines.pdf) for more information.|
+|Amazon Kindle Fire|2016+|👩‍💻|JavaScript is not fully supported by the Kindle application. Please see the [Amazon Kindle Publishing Guidelines](https://kindlegen.s3.amazonaws.com/AmazonKindlePublishingGuidelines.pdf) for more information.|
 
 ### Web
 
@@ -74,9 +74,9 @@ Below please find an outline of the application and OS support for each b-ber [O
 |Chrome macOS|74+|✅||
 |Safari macOS|12.0+|✅||
 |Firefox macOS |67+|✅||
-|Firefox Windows |TK|🧪||
-|IE Windows|11+|🧪||
-|Edge Windows|17+|🧪||
+|Firefox Windows |TK|👩‍💻||
+|IE Windows|11+|👩‍💻||
+|Edge Windows|17+|👩‍💻||
 
 
 ### PDF
