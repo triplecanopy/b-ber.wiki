@@ -41,6 +41,14 @@ The `dist` is the prefix for the name of the build directory. When building an E
 project
 ```
 
+## `cache`
+#### Description
+Define whether **b-ber-reader** should cache CSS in `localStorage`.
+#### Default Value
+```
+true
+```
+
 
 ## `ibooks_specified_fonts`
 #### Description
@@ -208,6 +216,9 @@ src: _project
 
 # Output directory for the compiled project
 dist: project
+
+# Cache assets for b-ber-reader
+cache: true
 
 # Ignored files or folders
 ignore:
