@@ -143,12 +143,17 @@ The `private` setting injects a `robots` meta tag into the XHTML `head` elements
 false
 ```
 
-## `builds`
+## `downloads`
 #### Description
-The `builds` defines the download types that are available in the Reader dropdown menu.
+The `downloads` key defines the downloads that are available in the Reader's dropdown menu. The dropdown menu will be populated from the following keys in each entry in the `downloads` array:
+
+- `url` 
+- `label` 
+- `description`
+
 #### Default Value
 ```
-['epub', 'mobi', 'pdf']
+[]
 ```
 
 
@@ -293,11 +298,13 @@ bucket_url: s3://my-bucket/my-object
 remote_url: https://example.com/
 
 # URLs for remote downloads. These are available to download in the web and reader interfaces
-builds:
+downloads:
   -
     url: https://s3.amazonaws.com/my-bucket/my-object/my-project.epub
     label: My Project (EPUB Version)
+    description: Download the EPUB here
   -
     url: https://s3.amazonaws.com/my-bucket/my-object/my-project.pdf
     label: My Project (PDF Version)
+    description: Download the PDF here
 ```
