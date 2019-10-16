@@ -15,7 +15,7 @@
 |---|---|
 | iOS, Desktop | Audio and video do not render and fallbacks are not displayed to the user. In addition, opening web inspector shows that the A/V elements are stripped entirely from the project. In 2018, Google Play support has confirmed that this will not be fixed. |
 
-## Books app (EPUB build type)
+## Apple Books app (EPUB build type)
 | Device | Issue |
 |---|---|
-| iOS, macOS | Outbound links do not function in footnote pop-up windows. Links are highlighted but do not respond to click events.   |
+| macOS | Outbound links do not function in footnote pop-up windows. Links are highlighted but do not respond to click events.   |
