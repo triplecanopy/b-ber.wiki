@@ -2,7 +2,7 @@
 
 A `cover.xhtml` file is created by b-ber and added to the output folder during the build.  An entry for the cover image page is also added to the `<type>.yml` file so that it appears in the project's flow.
 
-If there is no cover image specified, one will be generated automatically.
+If there is no cover image specified, one will be generated automatically based on the information in the [metadata file](triplecanopy/b-ber/wiki/adding-metadata). 
 
 To add a new cover image:
 
