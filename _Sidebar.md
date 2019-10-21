@@ -52,7 +52,6 @@
 ## Misc
 * [Glossary](/triplecanopy/b-ber/wiki/Glossary)
 * [Errors](/triplecanopy/b-ber/wiki/Build-errors)
-* [Known issues](/triplecanopy/b-ber/wiki/Known-issues)
 * [Application and OS support](/triplecanopy/b-ber/wiki/Application-and-OS-support)
 * [EPUB 3.0 validation](/triplecanopy/b-ber/wiki/Epub-validation)
 * [Image formatting guidelines](/triplecanopy/b-ber/wiki/Image-formatting-guidelines)
