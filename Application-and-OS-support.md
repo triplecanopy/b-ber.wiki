@@ -1,6 +1,6 @@
 # Application and OS support
 
-Below please find an outline of the application and OS support for each b-ber [Output format](https://github.com/triplecanopy/b-ber/wiki/Output-formats). The two output formats for the browser, the Reader and Web builds, are currently being pinned to last two browser versions and greater than 2% of global usage. In the future, this will be support will increase to [greater than 1% of global usage](https://browserl.ist/?q=%3E1%25).
+Below please find an outline of the application and OS support as well as [Known issues](#known-issues) for each b-ber [Output format](https://github.com/triplecanopy/b-ber/wiki/Output-formats). The two output formats for the browser, the Reader and Web builds, are currently being pinned to last two browser versions and greater than 2% of global usage. In the future, this will be support will increase to [greater than 1% of global usage](https://browserl.ist/?q=%3E1%25).
 
 **Legend**
 - ✅ Full support
