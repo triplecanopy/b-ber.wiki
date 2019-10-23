@@ -69,43 +69,44 @@ Audio directives also support a `poster` attribute, which will link an image to 
 <!-- chapter-one.xhtml  -->
 
 <div class="figure__small figure__small--landscape">
-    <figure id="refaudio-one">
-        <a href="figure-audio-one.xhtml#audio-one">
-            <img src="../images/square.jpg" alt="" />
-        </a>
-    </figure>
+  <figure id="refaudio-one">
+    <a href="figures-titlepage.xhtml#audio-one">
+      <img src="../images/square.jpg" alt="" />
+    </a>
+  </figure>
 </div>
 ```
 
 ```html
 <!-- figure-audio-one.xhtml  -->
 
-<figure id="audio-one">
+<div class="figure__large figure__large--media figure__inline--square">
+  <figure id="audio-one">
     <div class="figure__items">
-        <div class="audio">
-            <audio controls="controls">
-                <source src="../media/demo-audio.m4a" type="audio/mp4" />
-                <source src="../media/demo-audio.mp3" type="audio/mpeg" />
-                <source src="../media/demo-audio.ogg" type="audio/ogg" />
-                <div
-                    class="media__fallback__audio media__fallback--image figure__small--landscape figure__small">
-                    <figure>
-                        <img src="../images/square.jpg" alt="Media fallback image" />
-                    </figure>
-                </div>
-                <p class="media__fallback__audio media__fallback--text">Your device does not support the
-                    HTML5 audio API.</p>
-            </audio>
-        </div>
-        <div class="figcaption" style="max-width: 100%;">
-            <p class="small">
-                <em>Audio</em> caption.
-                <br />
-                <a href="audio.xhtml#refaudio-one">Return</a>
-            </p>
-        </div>
+      <div class="audio">
+        <audio controls="controls">
+          <source src="../media/demo-audio.m4a" type="audio/mp4" />
+          <source src="../media/demo-audio.mp3" type="audio/mpeg" />
+          <source src="../media/demo-audio.ogg" type="audio/ogg" />
+          <div class="media__fallback__audio media__fallback--image figure__small--landscape figure__small">
+            <figure>
+              <img src="../images/square.jpg" alt="Media fallback image" />
+            </figure>
+          </div>
+          <p class="media__fallback__audio media__fallback--text">Your device does not support the HTML5 audio API.
+          </p>
+        </audio>
+      </div>
+      <div class="figcaption">
+        <p class="small">
+          <em>Audio</em> caption.
+          <br />
+          <a href="audio.xhtml#refaudio-one">Return</a>
+        </p>
+      </div>
     </div>
-</figure>
+  </figure>
+</div>
 ```
 
 ## Adding Local Audio

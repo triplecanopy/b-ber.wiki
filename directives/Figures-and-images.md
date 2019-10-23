@@ -24,30 +24,33 @@ The `figure` directive will create new XHTML pages for each of the figures encou
 
 ### Output (inline)
 ```html
+<!-- START: figure:figure#figure-one; _markdown/my-project.md:6 -->
+
 <div class="figure__small figure__small--landscape">
-    <figure id="reffigure-one">
-        <a href="figurefigure-one.xhtml#figure-one">
-            <img src="../images/figure.jpg" alt="Image description" />
-        </a>
-    </figure>
+  <figure id="reffigure-one">
+    <a href="figurefigure-one.xhtml#figure-one">
+      <img src="../images/figure.jpg" alt="Image description" />
+    </a>
+  </figure>
 </div>
 ```
 
 ### Output (figures page)
 ```html
-<div class="figure__large">
-    <figure id="figure-one">
-        <div class="figure__items">
-            <a href="dialogue.xhtml#reffigure-one">
-                <img class="landscape" alt="Image description" src="../images/figure.jpg"
-                    style="max-width:100%;" />
-            </a>
-            <div class="figcaption" style="max-width:100%;">
-                <p class="small"> Figure Caption.
-                </p>
-            </div>
-        </div>
-    </figure>
+<div class="figure__large figure__large--landscape">
+  <figure id="figure-one">
+    <div class="figure__items">
+
+      <a href="my-project.xhtml#reffigure-one">
+        <img class="landscape" alt="Image description" src="../images/figure.jpg" />
+      </a>
+      <div class="figcaption">
+        <p class="small"> Figure Caption.
+        </p>
+      </div>
+
+    </div>
+  </figure>
 </div>
 ```
 
@@ -67,15 +70,19 @@ The `figure-inline` will render a full-size image directly in the HTML without c
 
 ```html
 <div class="figure__large figure__inline figure__inline--landscape">
-    <figure id="figure-one">
-        <div class="figure__items">
-            <img class="landscape" alt="figure.jpg" src="../images/figure.jpg" style="max-width:100%;" />
-            <div class="figcaption" style="max-width:100%;">
-                <p class="small"> Figure Caption.
-                </p>
-            </div>
-        </div>
-    </figure>
+  <figure id="figure-one">
+    <div class="figure__items">
+
+
+      <img class="landscape" alt="figure.jpg" src="../images/figure.jpg" />
+
+      <div class="figcaption">
+        <p class="small"> Figure Caption.
+        </p>
+      </div>
+
+    </div>
+  </figure>
 </div>
 ```
 
@@ -95,14 +102,18 @@ The `default-theme-serif` and `default-theme-sans` themes contain CSS to style f
 
 ```html
 <div class="figure__large figure__inline figure__inline--landscape figure__fullbleed">
-    <figure id="figure-one">
-        <div class="figure__items">
-            <img class="fullbleed" alt="figure.jpg" src="../images/figure.jpg" style="max-width:100%;" />
-            <div class="figcaption" style="max-width:100%;">
-                <p class="small"></p>
-            </div>
-        </div>
-    </figure>
+  <figure id="figure-one">
+    <div class="figure__items">
+
+
+      <img class="fullbleed" alt="figure.jpg" src="../images/figure.jpg" />
+
+      <div class="figcaption">
+        <p class="small"></p>
+      </div>
+
+    </div>
+  </figure>
 </div>
 ```
 

@@ -5,7 +5,7 @@ Footnotes should be placed at the end of the markdown file where the footnote ne
 ## Markdown (input)
 
 ```md
-<!-- chapter-one.md -->
+<!-- my-project.md -->
 
 Here is some text.[^1] Here is some more text.[^2]
 
@@ -16,24 +16,24 @@ Here is some text.[^1] Here is some more text.[^2]
 ## HTML (output)
 
 ```html
-<!-- chapter-one.xhtml -->
+<!-- my-project.xhtml -->
 
-<p>
-    Here is some text.<a epub:type="noteref" class="footnote-ref" href="notes.xhtml#fn1" id="fnref1">1</a>
-    Here is some more text.<a epub:type="noteref" class="footnote-ref" href="notes.xhtml#fn2" id="fnref2">2</a>
-</p>
+<p>Here is some text.<a epub:type="noteref" class="footnote-ref" href="notes.xhtml#fn1" id="fnref1">1</a> Here is some
+    more text.<a epub:type="noteref" class="footnote-ref" href="notes.xhtml#fn2" id="fnref2">2</a></p>
 ```
 
 ```html
 <!-- notes.xhtml -->
 
 <ol class="footnotes">
-    <li class="footnote" epub:type="footnote" id="fn1">
-        <p>Here is the text for footnote one.<span hidden="hidden" class="hidden-backlink"><a href="chapter-one.xhtml#fnref1">↵</a></span></p>
-    </li>
-    <li class="footnote" epub:type="footnote" id="fn2">
-        <p>Here is the text for footnote two.<span hidden="hidden" class="hidden-backlink"><a href="chapter-one.xhtml#fnref2">↵</a></span></p>
-    </li>
+  <li class="footnote" epub:type="footnote" id="fn1">
+    <p>Here is the text for footnote one.<span hidden="hidden" class="hidden-backlink"><a
+          href="my-project.xhtml#fnref1">↵</a></span></p>
+  </li>
+  <li class="footnote" epub:type="footnote" id="fn2">
+    <p>Here is the text for footnote two.<span hidden="hidden" class="hidden-backlink"><a
+          href="my-project.xhtml#fnref2">↵</a></span></p>
+  </li>
 </ol>
 ```
 

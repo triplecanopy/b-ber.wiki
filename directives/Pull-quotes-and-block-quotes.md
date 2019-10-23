@@ -16,10 +16,12 @@ Duis aute irure dolor in reprehenderit in voluptate.
 ### Output
 
 ```html
-<section class=" blockquote">
-    <p>Duis aute irure dolor in reprehenderit in voluptate.</p>
-    <cite>&#8212;&#160;First Last, <em>Publication Source</em></cite>
-</section>
+<!-- START: section:blockquote#my-unique-id -->
+<blockquote class=" blockquote">
+  <p>Duis aute irure dolor in reprehenderit in voluptate.</p>
+
+  <footer><cite>&#8212;&#160;First Last, <em>Publication Source</em></cite></footer>
+</blockquote><!-- END: section:blockquote#my-unique-id -->
 ```
 
 
@@ -37,8 +39,10 @@ Duis aute irure dolor in reprehenderit in voluptate.
 ### Output
 
 ```html
+<!-- START: section:pullquote#my-unique-id -->
 <section class="pullquote  chapter" epub:type=" chapter">
-    <p>Duis aute irure dolor in reprehenderit in voluptate.</p>
-    <cite>&#8212;&#160;First Last, <em>Publication Source</em></cite>
-</section>
+  <p>Duis aute irure dolor in reprehenderit in voluptate.</p>
+
+  <footer><cite>&#8212;&#160;First Last, <em>Publication Source</em></cite></footer>
+</section><!-- END: section:pullquote#my-unique-id -->
 ```

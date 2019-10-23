@@ -3,7 +3,7 @@
 To ensure best results for all build types, images should conform to the following rules.
 
 ## General
-- JPG, Maximum Quality, 150 DPI
+- JPG, Maximum Quality, 72 DPI
 - PNG or GIF if the image requires a transparent background
 - No greater than 4,000,000px area, with the maximum dimensions should be 2048px on an image's longest side
 

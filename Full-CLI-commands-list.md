@@ -33,28 +33,27 @@ $ bber build epub --log-level=1 # error
 $ bber build epub --log-level=2 # warn
 $ bber build epub --log-level=3 # info
 $ bber build epub --log-level=4 # verbose
+$ bber build epub --log-level=5 # debug
 ```
 
 b-ber also accepts some common aliases.
 
 ```
-$ bber build epub --verbose # same as --log-level=4
-$ bber build epub --quiet # same as --log-level=0
-```
-
-A summary can be printed out at the end of the build process by using the `summarize` flag. The summary contains information about the build time, metadata, and pagination.
-
-```
-$ bber build epub --summarize
-```
-
-Flags can also be used in combination with one another.
-
-```
-$ bber build epub --summarize --quiet
+$ bber build epub --verbose   # same as --log-level=4
+$ bber build epub --quiet     # same as --log-level=0
 ```
 
 ## Build flags
+
+### `--summary`
+
+A summary can be printed out at the end of the build process by using the `summary` flag. The summary contains information about the build time, metadata, and pagination.
+
+```
+$ bber build epub --summary
+```
+
+### `--no-compile`
 
 To build a project's output directory and omit compilation, pass the `--no-compile` flag.
 
@@ -62,6 +61,10 @@ To build a project's output directory and omit compilation, pass the `--no-compi
 $ bber build epub --no-compile
 ```
 
-## Under development
+### `--no-color`
 
-As b-ber is still in active development, some commands are not fully implemented or can't be run directly from the CLI, e.g., they depend on prior sequences of commands which are called internally.
+Log un-colored text to the console.
+
+```
+$ bber build epub --no-color
+```

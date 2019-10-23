@@ -1,6 +1,6 @@
 # Adding metadata
 
-A `metadata.yml` is created for each project after initializing a project with `bber new`. The metadata in this file is then embedded into each build.
+A `metadata.yml` file is created for each project after initializing a project with `bber new`. The metadata in this file is then embedded into each build.
 
 ## Editing metadata
 

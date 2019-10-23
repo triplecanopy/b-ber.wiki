@@ -11,6 +11,6 @@ The `publishers-logo` directive is designed to be used in the [colophon](https:/
 
 ```html
 <figure id="publishers-logo" class="logo">
-    <img style="width:120px;" src="../images/default-publishers-logo.jpg" alt="My Logo" />
+  <img style="width:120px;" src="../images/default-publishers-logo.png" alt="default-publishers-logo.png" />
 </figure>
 ```

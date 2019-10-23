@@ -1,8 +1,6 @@
 # Configuring the build
 
-The build configuration is set in the `config.yml` file in the project's root directory. Additionally, build-specific configuration files can be added to the project root to override specific settings if needed.
-
-Supported options are outlined below.
+The build configuration is set in the `config.yml` file in a project's root directory. Supported options are outlined below.
 
 ## `env`
 #### Description
@@ -52,7 +50,7 @@ true
 
 ## `ibooks_specified_fonts`
 #### Description
-The `ibooks:specified-fonts` option allows for custom fonts to be set as the default in applications that support this feature in the `content.opf`.
+The `ibooks_specified_fonts` option allows for custom fonts to be set as the default in applications that support this feature in the `content.opf`.
 
 #### Default Value
 ```
@@ -62,7 +60,7 @@ false
 
 ## `themes_directory`
 #### Description
-The `themes_directory` defines the location of the themes directory for user developed themes.
+The `themes_directory` defines the location of the themes directory for third-party themes.
 #### Default Value
 ```
 ./themes
@@ -95,7 +93,7 @@ The `ignore` provides an option to ignore specific files or folders, which can u
 The `base_url` is the URL to map assets to during the `web` build.
 #### Default Value
 ```
-/
+http://localhost:4000/
 ```
 
 
@@ -137,7 +135,9 @@ null
 
 ## `private`
 #### Description
-The `private` setting injects a `robots` meta tag into the XHTML `head` elements during build with `follow/`nofollow` and `index`/`noindex`.
+
+A `robots` meta tag is added to the XHTML during `web` and `reader` builds. Setting this option to `true` will set the this meta tags content to `nofollow,noidex`.
+
 #### Default Value
 ```
 false
@@ -155,16 +155,6 @@ The `downloads` key defines the downloads that are available in the Reader's dro
 ```
 []
 ```
-
-
-## `epub | mobi | pdf | reader | sample | web`
-#### Description
-The `epub | mobi | pdf | reader | sample | web` defines the custom build specific configuration settings and accepts all properties of the main configuration file.
-#### Default Value
-```
-null
-```
-
 
 ## `remote_javascripts`
 #### Description
@@ -186,7 +176,7 @@ null
 
 ## `ui_options`
 #### Description
-The `ui_options` define the UI display settings for `header` and `footer` navigation icons in the `reader` build. The object labels accept ##boolean values.
+The `ui_options` define the UI display settings for `header` and `footer` navigation icons in the `reader` build. The object labels accept boolean values.
 #### Default Value
 
 ```yaml
@@ -243,7 +233,7 @@ remote_stylesheets:
 # ------------------------------------------------------------------------------
 
 # Selected theme name. Show installed themes by running `bber theme list`
-theme: serif
+theme: b-ber-theme-serif
 
 # Directory where user themes are stored
 themes_directory: ./themes

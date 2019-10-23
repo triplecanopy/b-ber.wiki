@@ -1,7 +1,7 @@
 # Output formats
 
 ## EPUB
-The EPUB build produces an [EPUB 3.0](http://idpf.org/epub/30) file that is validated with the latest version of [Epubcheck](https://github.com/w3c/epubcheck). Epubcheck is bundled with the core b-ber library, so does not need to be installed separately.
+The EPUB build produces an [EPUB 3.0](http://idpf.org/epub/30) file that is validated with the latest version of [Epubcheck](https://github.com/w3c/epubcheck). Epubcheck is bundled with b-ber.
 
 ## Reader
 The Reader build is a deployment-ready website that renders content in a horizontally scrolling reading application.

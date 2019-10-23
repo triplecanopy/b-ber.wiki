@@ -1,26 +1,20 @@
 # Changing the reading order
 
-The reading order is the sequence in which files are arranged when viewing a project. The reading order can be set by updating `YAML` files by build type. This allows content to be structured differently for outputted formats. File names are included in the `YAML` in the desired reading order. You can also nest content.
+The reading order is the sequence in which files are arranged when viewing a project. File names are included in the `toc.yaml` file in the desired reading order, and chapters can also be nested. The reading order can be set for all builds by updating the entries in the `toc.yml`.
 
-The only exception to this is the figures section. Since b-ber creates figures pages during the build step, you only need to include a `figures-titlepage` entry in the `YAML` files to indicate where you'd like the figures section to be placed. Find more detailed information below.
+The only exception to this is the figures section. Since b-ber creates figures pages dynamically during the build, you only need to include a `figures-titlepage` entry in the `toc.yml` to indicate where you'd like the figures section to be placed. Find more detailed information below.
+
+The reading order can also be configured per-build basis by adding `<type>.yml` files to the `_project` directory, where `<type>` is the name of the build type (`epub`, `mobi`, `reader`, `web`, `pdf`, `sample` or `xml`). This allows content to be structured differently for different output formats. 
 
 ## YAML entries and the reading order
 
-b-ber makes a number of YAML files for you when starting a new project. Each file controls the reading order for each of the different output formats:
-
-- `_project/epub.yml`
-- `_project/mobi.yml`
-- `_project/pdf.yml`
-- `_project/sample.yml`
-- `_project/web.yml`
-
-When you add or remove Markdown files to your project, b-ber will automatically update the YAML files to keep everything in sync.
+When you add or remove Markdown files to your project, b-ber will automatically update the `toc.yml` to keep everything in sync. If using multiple YAML files, b-ber will ensure that the updates only occur in the file that relates to the current build. 
 
 ## Setting the desired reading order
 
-The reading order of the project will follow the order of the files listed in the YAML file.
+The reading order of the project will follow the order of the files listed in the `toc.yml` file.
 
-**Note**: Do not include the file extension when listing items here manually.
+**Note**: Do not include the file extension when changing items in the `toc.yml`.
 
 ```yaml
 - Cover
@@ -28,9 +22,9 @@ The reading order of the project will follow the order of the files listed in th
 - Chapter-Two
 ```
 
-## Setting the reading order of figures
+## Setting the reading order of the figures
 
-b-ber creates figures pages during the build process. Each `figure` directive it encounters will be added to a list of illustrations. You can set the order of the list of illustrations by adding the `figures-titlepage` property to the `<type>.yml` files.
+b-ber creates figures pages during the build process. Each `figure` directive it encounters will be added to a list of illustrations. You can set the order of the list of illustrations by adding the `figures-titlepage` property to the `toc.yml`.
 
 ```yaml
 - Cover
@@ -44,7 +38,7 @@ It is not possible to change the order of the figures as they appear in the figu
 
 ## Hiding content from the table of contents
 
-b-ber creates a table of contents with each project. To hide entries from the table of contents, add `in_toc: false` to that entry.
+b-ber creates an HTML table of contents `toc.xhtml` for each project during the build. To hide entries from the table of contents, add `in_toc: false` to that entry.
 
 **Note**: This does not remove the file from the project. It only prevents it from being listed in the table of contents.
 
@@ -57,21 +51,34 @@ b-ber creates a table of contents with each project. To hide entries from the ta
 
 ## Naming entries in the table of contents
 
-Add a name to a chapter in the table of contents by editing that Markdown file's front matter. No changes need to be made to the `<type>.yml` files.
+Add a name to a chapter in the `toc.xhtml` by editing the front matter in the Markdown. No changes need to be made to the `toc.yml`.
+
+### Input
 
 ```md
+<!-- Chapter-one.md -->
 ---
-title: Chapter One Title
+title: Chapter One
 ---
 
-# Chapter One Title
+```
+
+### Output
+
+```html
+<!-- toc.xhtml -->
+<nav id="toc" epub:type="toc">
+  <h2>Table of Contents</h2>
+  <ol>
+    <li>
+      <a href="text/Chapter-one.xhtml">Chapter One</a>
+    </li>
+
 ```
 
 ## Nesting entries
 
-Nest chapters by wrapping them in a `section`:
-
-__`epub.yml`__
+Nest chapters by wrapping them in a `section` in the `toc.yml`:
 
 ```yaml
 - part-1
@@ -92,20 +99,17 @@ Chapters can be deeply nested:
     - chapter-1-1
     - section:
         - chapter-1-1-1
-        - section:
-            - chapter-1-1-1-1
 ```
 
 
 ## EPUB: creating non-linear content
 
-EPUB 3.0 allows for the inclusion of non-linear pages, which means they are hidden from the TOC. To create this, assign `linear: false` to the file name. This does not remove the files from the project; it only hides them in the final output in the TOC.
+EPUB 3.0 allows for the inclusion of non-linear pages, which means they are hidden from the Epub Reader's table of contents. To accomplish this, assign `linear: false` to entries in the `toc.yml`. This does not remove the files from the project, it only hides them in the final output.
 
 ```yaml
 - chapter-1
-- hidden-page:
+- chapter-2:
     linear: false
-- chapter-2
 - chapter-3
 ```
 
@@ -113,9 +117,8 @@ The `in_toc` and `linear` properties can also be combined.
 
 ```yaml
 - chapter-1
-- hidden-page:
+- chapter-2:
     linear: false
     in_toc: false
-- chapter-2
 - chapter-3
 ```

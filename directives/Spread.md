@@ -23,10 +23,13 @@ This text will span the both columns in the reader view.
 ## Output
 
 ```html
+<!-- START: section:chapter#spread-example; _markdown/audio.md:11 -->
 <section id="spread-example" epub:type="bodymatter chapter" class="bodymatter chapter">
-    <section id="spread-one" class=" spread">
-        <h1>Spread One</h1>
-        <p>This text will span the both columns in the reader view.</p>
-    </section>
+  <section id="spread-one" class=" spread">
+    <h1>Spread One</h1>
+    <p>This text will span the both columns in the reader view.</p>
+  </section>
+  <!-- END: section:exit#spread-one -->
 </section>
+<!-- END: section:exit#spread-example -->
 ```

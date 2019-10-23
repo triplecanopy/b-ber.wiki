@@ -20,16 +20,18 @@ The example below assumes that both the image and video assets exist in the appr
 
 ```html
 <section id="my-gallery" class=" gallery">
-    <div class="gallery__item" data-gallery-item="one"><img data-image="figure-jpg" src="../images/figure.jpg" alt="figure.jpg" />
-        <div class="figcaption" data-caption="figure-jpg">
-            <p class="small">Figure Caption.</p>
-        </div>
+  <div class="gallery__item" data-gallery-item="one"><img data-image="figure-jpg" src="../images/figure.jpg"
+      alt="figure.jpg" />
+    <div class="figcaption" data-caption="figure-jpg">
+      <p class="small">Figure Caption.</p>
     </div>
-    <div class="gallery__item" data-gallery-item="two">
-        <section class="video"><video data-video="my-video"></video><button data-media-type="video" data-media-controls="my-video" class="media__controls media__controls--play" /></section>
-        <div class="figcaption" data-caption="my-video">
-            <p class="small">Video Caption.</p>
-        </div>
+  </div>
+  <div class="gallery__item" data-gallery-item="two">
+    <section class="video"><video data-video="my-video"></video><button data-media-type="video"
+        data-media-controls="my-video" class="media__controls media__controls--play" /></section>
+    <div class="figcaption" data-caption="my-video">
+      <p class="small">Video Caption.</p>
     </div>
+  </div>
 </section>
 ```

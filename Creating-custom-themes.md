@@ -36,9 +36,9 @@ $black: #222;
 $white: #fff;
 ```
 
-## 2. Add the core theme styles
+## 2. Create `application.scss`
 
-Create an entry-point SCSS file for the styles.  You can `import` other files or libraries as you like and b-ber will include these during compilation.
+Create an entry-point SCSS file and add the core theme styles.  You can `import` other files or libraries as you like and b-ber will include these during compilation.
 
 ```scss
 // application.scss
@@ -57,16 +57,22 @@ body {
 You can copy, paste, and modify the code below for your own `index.js` file:
 
 ```js
+// index.js
+
+const path = require('path')
+
 module.exports = {
-    name: 'b-ber-theme-custom',               // Required, must be a unique name
-    entry: './application.scss',    // A relative or absolute path to the main SCSS file
-    fonts: [                        // An array of the fonts used in the theme or an empty array
-        'my-font.otf',
-        'my-font.ttf',
-    ]
-    images: [                       // An array of the images used in the theme or an empty array
-        'my-image.jpg'
-    ],
+    // Required, must be a unique name
+    name: 'b-ber-theme-custom',        
+
+    // An absolute path to the main SCSS file
+    entry: path.resolve('themes', 'b-ber-theme-custom', 'application.scss'),
+
+    // An array of the fonts used in the theme or an empty array
+    fonts: ['my-font.otf', 'my-font.ttf'],
+
+    // An array of the images used in the theme or an empty array
+    images: ['my-image.jpg']
 }
 ```
 

@@ -28,18 +28,18 @@ $ xcode-select --install
 Click **Install**.
 
 ### Dependencies
-b-ber is dependent on [Node.js](https://nodejs.org/) and the [Calibre CLI](https://calibre-ebook.com/).
+b-ber requires [Node.js](https://nodejs.org/) and the [Calibre CLI](https://calibre-ebook.com/).
 
 #### Install on macOS, Linux, Windows
 1. Download and install [Node.js](https://nodejs.org/en/download/).
 1. Download and install [Calibre](https://calibre-ebook.com/download).
 
-b-ber is dependent on a [Calibre CLI](https://manual.calibre-ebook.com/generated/en/cli-index.html) command, `ebook-convert`. 
+Add the [Calibre CLI](https://manual.calibre-ebook.com/generated/en/cli-index.html) tool called `ebook-convert`. 
 
 Calibre must be added to your system path in order to enable its usage. 
 
 For example:
 
 ```bash
-export PATH=$PATH:/Applications/calibre.app/Contents/MacOS
+export PATH="$PATH:/Applications/calibre.app/Contents/MacOS"
 ```

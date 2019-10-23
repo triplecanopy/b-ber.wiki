@@ -33,7 +33,7 @@ Images for the project are stored here. b-ber does not support external image li
 
 ### \_project/\_javascripts/
 
-b-ber initiates new projects with a base `application.js` that normalizes some behavior for e-readers. Additional JavaScript files can be added here or `application.js` can be customized. b-ber does not guarantee in what order the JavaScripts will be injected into the XHTML files after build.
+b-ber initiates new projects with a base `application.js` that normalizes some behavior for e-readers. Additional JavaScript files can be added here or `application.js` can be customized. b-ber does not guarantee in what order the JavaScripts will be injected into the XHTML files during the build. Refer to the [Custom JavaScript](https://github.com/triplecanopy/b-ber/wiki/Custom-JavaScript) page of the [Wiki](https://github.com/triplecanopy/b-ber/wiki/) for more information.
 
 ### \_project/\_stylesheets/
 
@@ -41,7 +41,7 @@ b-ber includes a set of default styles via a [theme](https://github.com/tripleca
 
 When creating a new project, b-ber will copy over the active theme's `_settings.scss` file to the `_project/_stylesheets/<theme name>/` directory and create a blank `_overrides.scss` in the same directory. This also occurs when a user switches themes on the command line using `$ bber set <theme name>`.
 
-The base styles (font-family, colors, etc.) can be overridden in `_project/_stylesheets/_settings.scss`, and additional custom styles can be added to `_project/_stylesheets/_overrides.scss`.
+The base styles (font-family, colors, etc.) can be set in `_project/_stylesheets/_settings.scss`, and additional custom styles can be added to `_project/_stylesheets/_overrides.scss`.
 
 When b-ber compiles the SCSS during `bber build`, the files will be included in the following order:
 
