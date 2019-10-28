@@ -104,7 +104,7 @@ Chapters can be deeply nested:
 
 ## EPUB: creating non-linear content
 
-EPUB 3.0 allows for the inclusion of non-linear pages, which means they are hidden from the Epub Reader's table of contents. To accomplish this, assign `linear: false` to entries in the `toc.yml`. This does not remove the files from the project, it only hides them in the final output.
+EPUB 3.0 allows for the inclusion of non-linear pages, which means they are hidden from the EPUB's table of contents. To accomplish this, assign `linear: false` to entries in the `toc.yml`. This does not remove the files from the project, it only hides them in the final output.
 
 ```yaml
 - chapter-1
