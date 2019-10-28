@@ -26,7 +26,7 @@ $ bber
     bber new        Start a new project
     bber generate   Create a new chapter. Accepts arguments for metadata.
     bber serve      Preview the publication's contents in a browser
-    bber build      Create an ePub, mobi, PDF, or all file formats
+    bber build      Create an EPUB, mobi, PDF, or all file formats
 
     For more information on a command, enter bber <command> --help
 
