@@ -88,7 +88,7 @@ $ surge --domain b-ber-all-directives-demo.surge.sh ./project-reader
 
 ## Hosting b-ber projects as Dat archives on Hashbase.io
 
-View the demo [here](dat://b-ber-all-directives-demo.hashbase.io) (requires [Beaker Browser](https://beakerbrowser.com/)).
+View the demo here: dat://b-ber-all-directives-demo.hashbase.io (requires [Beaker Browser](https://beakerbrowser.com/)).
 
 Open Beaker Browser and select **Website** from the **Create New** option in the menu. 
 
