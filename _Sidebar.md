@@ -21,6 +21,7 @@
 * [Output formats](/triplecanopy/b-ber/wiki/Output-formats)
 * [Building the project](/triplecanopy/b-ber/wiki/Building-a-project)
 * [Deployment](/triplecanopy/b-ber/wiki/Deployment)
+* [Remote Hosting](/triplecanopy/b-ber/wiki/Remote-Hosting)
 * [Full CLI command list](/triplecanopy/b-ber/wiki/Full-CLI-commands-list)
 
 ## Directives
