@@ -6,7 +6,7 @@ Find instructions below on how to upload b-ber projects to remote hosts.
 
 Install an FTP manager like [FileZilla](https://filezilla-project.org/) if you haven't already. 
 
-Update the **config.yml** file to point at the your domain which will be passed in later. Note that the filenames for the Epub and Mobile builds will be the value of the `identifier` field in **metadata.yml**
+Update the **config.yml** file to point at the your domain which will be passed in later. Note that the filenames for the Epub and Mobi builds will be the value of the `identifier` field in **metadata.yml**
 
 ```yaml
 # config.yml
@@ -32,15 +32,15 @@ $ bber build reader epub mobi
 
 Open your FTP manager and login to your remote host. 
 
-Navigate to your public folder. Usually this will be called `public_html`. 
+Navigate to your public folder. Usually this will be called **public_html**. 
 
 Upload the contents of the **project-reader** directory to the public folder. 
 
 Upload the builds that you would like to make available for download to the same folder. 
 
-## Hosting b-ber projects on surge.sh
+## Hosting b-ber projects on Surge.sh
 
-[Surge.sh](https://surge.sh/) allows offers free hosting and uploading via the command line. 
+[Surge.sh](https://surge.sh/) offers free hosting and the ability to upload files on the command line. 
 
 View the demo [here](http://b-ber-all-directives-demo.surge.sh/).
 
@@ -50,7 +50,7 @@ Install the Surge CLI tool
 $ npm i --global surge
 ```
 
-Update the **config.yml** file to point at the Surge domain which will be passed in later. Note that the filenames for the Epub and Mobile builds will be the value of the `identifier` field in **metadata.yml**
+Update the **config.yml** file to point at the Surge domain which will be passed in later. Note that the filenames for the Epub and Mobi builds will be the value of the `identifier` field in **metadata.yml**
 
 ```yaml
 # config.yml
