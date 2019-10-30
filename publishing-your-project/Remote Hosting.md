@@ -108,11 +108,11 @@ downloads:
   - label: Download as Epub
     title: b-ber All Directives Demo
     url: >-
-      dat://d557868647d5332c484ff1f49399b17ab5b66ad8d9dd7b02d7c2204c198c84a1//a16c595e6b08d4d86bf3854b982cd8d6acf74c5a.epub
+      dat://d557868647d5332c484ff1f49399b17ab5b66ad8d9dd7b02d7c2204c198c84a1/a16c595e6b08d4d86bf3854b982cd8d6acf74c5a.epub
   - label: Download as Mobi
     title: b-ber All Directives Demo
     url: >-
-      dat://d557868647d5332c484ff1f49399b17ab5b66ad8d9dd7b02d7c2204c198c84a1//a16c595e6b08d4d86bf3854b982cd8d6acf74c5a.mobi
+      dat://d557868647d5332c484ff1f49399b17ab5b66ad8d9dd7b02d7c2204c198c84a1/a16c595e6b08d4d86bf3854b982cd8d6acf74c5a.mobi
 ```
 
 
