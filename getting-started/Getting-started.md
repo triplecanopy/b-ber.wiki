@@ -3,6 +3,7 @@
 ## Prerequisites and dependencies
 
 ### Prerequisites for macOS
+
 To begin using b-ber you must have [Command Line Tools for Xcode](https://developer.apple.com/downloads/) installed.
 
 1. Open Terminal.app and verify that Xcode is not already installed.
@@ -28,11 +29,13 @@ $ xcode-select --install
 Click **Install**.
 
 ### Dependencies
-b-ber requires [Node.js](https://nodejs.org/) and the [Calibre CLI](https://calibre-ebook.com/).
+
+b-ber requires [Node.js](https://nodejs.org/) versions >= 10 and [Calibre](https://calibre-ebook.com/) versions < 4.
 
 #### Install on macOS, Linux, Windows
+
 1. Download and install [Node.js](https://nodejs.org/en/download/).
-1. Download and install [Calibre](https://calibre-ebook.com/download).
+1. Download and install [Calibre](https://download.calibre-ebook.com/3.html).
 
 Add the [Calibre CLI](https://manual.calibre-ebook.com/generated/en/cli-index.html) tool called `ebook-convert`. 
 
