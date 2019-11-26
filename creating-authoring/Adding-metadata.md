@@ -56,7 +56,7 @@ A simple sample follows. Please note the duplicated output in the XML, which use
 </metadata>
 ```
 
-### Metafile created when creating a new project
+### Metadata file created when creating a new project
 
 ```yaml
 # ==============================================================================
