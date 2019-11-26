@@ -56,7 +56,7 @@ The content of the XML file is now visible in the document:
 
 ![import-6](https://github.com/triplecanopy/b-ber-demos/blob/master/xml-indesign/wiki-images/b-ber-xml-import-7.jpg?raw=true)
 
-## Scrips functionality
+## Scripts functionality
 
 Detailed documentation for all scripts can be found inline in the files. Below is a brief overview of each file:
 
