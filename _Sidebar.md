@@ -4,15 +4,14 @@
 
 * [Getting started](/triplecanopy/b-ber/wiki/getting-started)
 * [Installing b-ber](/triplecanopy/b-ber/wiki/Installing-b-ber)
-* [Installing b-ber for development](/triplecanopy/b-ber/wiki/Installing-b-ber-for-Development)
-* [Developer quick start](/triplecanopy/b-ber/wiki/Developer-Quick-Start)
+* [b-ber quick start](/triplecanopy/b-ber/wiki/b-ber-quick-start)
 
 ## Creating and authoring content
 
+* [Adding metadata](/triplecanopy/b-ber/wiki/adding-metadata)
 * [Creating content](/triplecanopy/b-ber/wiki/creating-content)
 * [Generating new content](/triplecanopy/b-ber/wiki/generating-new-content)
 * [Authoring and editing content](/triplecanopy/b-ber/wiki/Authoring-and-editing-content)
-* [Adding metadata](/triplecanopy/b-ber/wiki/adding-metadata)
 * [Changing the reading order (Table of Contents)](/triplecanopy/b-ber/wiki/Changing-the-reading-order)
 * [Configuring the build](/triplecanopy/b-ber/wiki/Configuring-the-build)
 * [Adding a cover image](/triplecanopy/b-ber/wiki/adding-a-cover-image)
@@ -58,4 +57,8 @@
 * [Image formatting guidelines](/triplecanopy/b-ber/wiki/Image-formatting-guidelines)
 * [Custom Javascript](/triplecanopy/b-ber/wiki/Custom-JavaScript)
 * [XML and InDesign import instructions](triplecanopy/b-ber/wiki/XML-and-InDesign-import-instructions)
+
+## b-ber development
+* [Installing b-ber for development](/triplecanopy/b-ber/wiki/Installing-b-ber-for-Development)
+* [Developer quick start](/triplecanopy/b-ber/wiki/Developer-Quick-Start)
 
