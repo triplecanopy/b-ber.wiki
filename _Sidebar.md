@@ -57,4 +57,5 @@
 * [Build errors](/triplecanopy/b-ber/wiki/Build-errors)
 * [Image formatting guidelines](/triplecanopy/b-ber/wiki/Image-formatting-guidelines)
 * [Custom Javascript](/triplecanopy/b-ber/wiki/Custom-JavaScript)
+* [XML and InDesign import instructions](triplecanopy/b-ber/wiki/XML-and-InDesign-import-instructions)
 
