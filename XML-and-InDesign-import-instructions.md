@@ -56,3 +56,13 @@ The content of the XML file is now visible in the document:
 
 ![import-6](https://github.com/triplecanopy/b-ber-demos/blob/master/xml-indesign/wiki-images/b-ber-xml-import-7.jpg?raw=true)
 
+## Scrips functionality
+
+Detailed documentation for all scripts can be found inline in the files. Below is a brief overview of each file:
+
+- The **serif-master.js** script runs each script required for the b-ber-theme-serif theme.
+- The **pagebreak.js** script replaces HTML `<pagebreak>` and `<br>` characters with InDesign specific `framebreak` and `line break` characters.
+- The **img-resize.js** script programmatically resizes all images. A dialog window will prompt the user to enter how many columns wide the inline figures should formatted. The default is set to 8.5 columns. 
+- The **serif-adjustments.js** script programmatically applies text indentation to `<p>` elements and formats special-case `<h1>` tags.
+- The **nested-style-override.js** script programmatically applies style specifications to nested child elements which are not natively supported by InDesign character and paragraph styles.
+
