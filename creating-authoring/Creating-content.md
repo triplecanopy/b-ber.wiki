@@ -15,6 +15,14 @@ b-ber will create a "my-project" directory with some basic assets:
 1. `config.yml` containing the configuration that b-ber references during the `build` process
 1. The `_project` directory containing all of the source files for the new project, each of which is described below
 
+### \_project/metadata.yml
+
+A `metadata.yml` file is created for each project after initializing a project with bber new. The metadata in this file is then embedded into each build. For more information, see [Adding metadata](https://github.com/triplecanopy/b-ber/wiki/adding-metadata).
+
+### \_project/toc.yml
+
+The reading order is the sequence in which files are arranged when viewing a project. File names are included in the `toc.yml` file in the desired reading order, and chapters can also be nested. The reading order can be set for all builds by updating the entries in the `toc.yml`. For more information, see [Changing the reading order](https://github.com/triplecanopy/b-ber/wiki/Changing-the-reading-order).
+
 ### \_project/\_markdown
 
 This folder will contain all of the text of the project. When initiating a new b-ber project, it will generate three files:
