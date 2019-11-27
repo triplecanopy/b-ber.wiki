@@ -16,7 +16,7 @@ This will generate all the files to start your project. Find out more in the [Cr
 $ cd my-project
 ```
 
-3. Open up the folder in an editor like [Atom](https://atom.io/).
+3. Open up the folder in an editor like [Sublime Text](https://www.sublimetext.com/) or [Atom](https://atom.io/).
 
 4. Add some information to your [metadata file](https://github.com/triplecanopy/b-ber/wiki/Adding-metadata). This is recommended as a first step since the metadata file is used to generate a [cover image](https://github.com/triplecanopy/b-ber/wiki/adding-a-cover-image) if none is present, and makes working with your projects easier to preview and organize.
 
