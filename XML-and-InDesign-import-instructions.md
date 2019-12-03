@@ -10,7 +10,7 @@ These instructions are for installing several extend scripts and importing the [
 
 Ensure the Scripts Panel is visible:
 
-![install-1](https://raw.githubusercontent.com/triplecanopy/b-ber-demos/master/xml-indesign/wiki-images/b-ber-xml-install-1.jpg)
+![install-1](https://raw.githubusercontent.com/triplecanopy/b-ber-demos/master/xml-indesign/wiki-images/b-ber-xml-install-1.jpg?token=AAHO6UCD3OCSCDHWYKKA3GC54Z4HS)
 
 Open the Scripts Panel, right-click on the User directory, and select Reveal in Finder:
 
