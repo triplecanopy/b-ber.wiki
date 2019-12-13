@@ -10,15 +10,15 @@ These instructions are for installing several extend scripts and importing the [
 
 Ensure the Scripts Panel is visible:
 
-![install-1](https://raw.githubusercontent.com/triplecanopy/b-ber-demos/master/xml-indesign/wiki-images/b-ber-xml-install-1.jpg?token=AAHO6UCD3OCSCDHWYKKA3GC54Z4HS)
+![install-1](https://raw.githubusercontent.com/triplecanopy/b-ber-demos/master/xml-indesign/wiki-images/b-ber-xml-install-1.jpg?token=AAHO6UDEAQBZLRRHFYDT4YK57S6NM)
 
 Open the Scripts Panel, right-click on the User directory, and select Reveal in Finder:
 
-![install-2](https://raw.githubusercontent.com/triplecanopy/b-ber-demos/master/xml-indesign/wiki-images/b-ber-xml-install-2.jpg?token=AAHO6UBVRJSQOQYORCT5UQ254Z4L6)
+![install-2](https://raw.githubusercontent.com/triplecanopy/b-ber-demos/master/xml-indesign/wiki-images/b-ber-xml-install-2.jpg?token=AAHO6UFOALHPVPLJOF4UGCC57S6PG)
 
 Copy the scripts from the b-ber-IDML repository into the Scripts/User directory. The newly installed scripts should now appear in InDesign's Scripts Panel.
 
-![install-3](https://raw.githubusercontent.com/triplecanopy/b-ber-demos/master/xml-indesign/wiki-images/b-ber-xml-install-3.jpg?token=AAHO6UBXRBVWP3NP54GIH5C54Z4NE)
+![install-3](https://raw.githubusercontent.com/triplecanopy/b-ber-demos/master/xml-indesign/wiki-images/b-ber-xml-install-3.jpg?token=AAHO6UBDUUQDLQYDEARF7ES57S6QI)
 
 ## Importing XML Documents to InDesign
 
@@ -30,7 +30,7 @@ $ bber build xml
 
 2. Open a [b-ber template](https://github.com/triplecanopy/b-ber-demos/tree/master/xml-indesign/templates) in InDesign:
 
-![import-1](https://raw.githubusercontent.com/triplecanopy/b-ber-demos/master/xml-indesign/wiki-images/b-ber-xml-import-1.jpg?token=AAHO6UACVRCPRCX6HX2C5W254Z4X2)
+![import-1](https://raw.githubusercontent.com/triplecanopy/b-ber-demos/master/xml-indesign/wiki-images/b-ber-xml-import-1.jpg?token=AAHO6UAAEZ3UNRK3E2V6CDC57S6RM)
 
 3. Import the XML file into InDesign by selecting **File > Import XML...**:
 
