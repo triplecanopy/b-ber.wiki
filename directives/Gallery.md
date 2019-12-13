@@ -9,9 +9,11 @@ The example below assumes that both the image and video assets exist in the appr
 ```md
 ::: gallery:my-gallery
 
-:: item:one type:image source:figure.jpg caption:"Figure Caption." ::
+:: item:one type:image source:portrait.jpg caption:"Caption for item one" ::
 
-:: item:two type:video source:my-video caption:"Video Caption." ::
+:: item:two type:image source:landscape.jpg caption:"Caption for item two" ::
+
+:: item:three type:image source:square.jpg caption:"Caption for item three" ::
 
 ::: exit:my-gallery
 ```
@@ -20,18 +22,25 @@ The example below assumes that both the image and video assets exist in the appr
 
 ```html
 <section id="my-gallery" class=" gallery">
-  <div class="gallery__item" data-gallery-item="one"><img data-image="figure-jpg" src="../images/figure.jpg"
-      alt="figure.jpg" />
-    <div class="figcaption" data-caption="figure-jpg">
-      <p class="small">Figure Caption.</p>
+  <div class="figure__items">
+    <div class="gallery__item" data-gallery-item="one">
+       <img data-image="portrait-jpg" src=".../images/portrait.jpg" alt="portrait.jpg">
+         <div class="figcaption" data-caption="portrait-jpg">
+           <p class="small">Caption for item one</p>
+         </div>
+     </div>
+     <div class="gallery__item" data-gallery-item="two">
+       <img data-image="landscape-jpg" src=".../images/landscape.jpg" alt="landscape.jpg">
+          <div class="figcaption" data-caption="landscape-jpg">
+            <p class="small">Caption for item two</p>
+          </div>
+      </div>
+    <div class="gallery__item" data-gallery-item="three">
+      <img data-image="square-jpg" src=".../images/square.jpg" alt="square.jpg">
+        <div class="figcaption" data-caption="square-jpg">
+          <p class="small">Caption for item three</p>
+        </div>
     </div>
-  </div>
-  <div class="gallery__item" data-gallery-item="two">
-    <section class="video"><video data-video="my-video"></video><button data-media-type="video"
-        data-media-controls="my-video" class="media__controls media__controls--play" /></section>
-    <div class="figcaption" data-caption="my-video">
-      <p class="small">Video Caption.</p>
-    </div>
-  </div>
+   </div>
 </section>
 ```
