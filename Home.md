@@ -5,7 +5,7 @@
 [![npm Version](https://img.shields.io/npm/v/@canopycanopycanopy/b-ber-cli.svg)](https://www.npmjs.com/search?q=@canopycanopycanopy)
 [![Maintained with Lerna](https://img.shields.io/badge/maintained%20with-lerna-cc00ff.svg)](https://lernajs.io/)
 
-b-ber a framework that produces a variety of formats—EPUB 3, Mobi/KF8, static websites, PDFs, and XML files (that can be imported into Adobe InDesign)—as well as a browser-based EPUB reader (hence the name “b-ber”). These files and formats are generated from a single source of plaintext files and other assets.
+b-ber is both a method and an application for producing publications in a variety of formats—EPUB 3, Mobi/KF8, static website, PDF, and XML file, which can be imported into InDesign for print layouts—from a single source that consists of plain-text files and other assets. b-ber also functions as a browser-based EPUB reader, which explains the name.
 
 To begin using b-ber, please visit the [Getting started](https://github.com/triplecanopy/b-ber/wiki/getting-started) page. To see projects produced with b-ber, please visit our [b-ber demo repository](https://github.com/triplecanopy/b-ber-demos) or [view projects online](https://www.canopycanopycanopy.com/browse?page=1&types=bber_project&sort=published_at_desc) at Triple Canopy. If you've installed b-ber and want a simple walk through of how to use the system, see the [b-ber quick start](https://github.com/triplecanopy/b-ber/wiki/b-ber-quick-start).
 
