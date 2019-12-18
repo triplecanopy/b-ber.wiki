@@ -7,8 +7,7 @@
 
 b-ber is both a method and an application for producing publications in a variety of formats—EPUB 3, Mobi/KF8, static website, PDF, and XML file, which can be imported into InDesign for print layouts—from a single source that consists of plain-text files and other assets. b-ber also functions as a browser-based EPUB reader, which explains the name.
 
-To begin using b-ber, please visit the [Getting started](https://github.com/triplecanopy/b-ber/wiki/getting-started) page. To see projects produced with b-ber, please visit our [b-ber demo repository](https://github.com/triplecanopy/b-ber-demos) or [view projects online](https://www.canopycanopycanopy.com/browse?page=1&types=bber_project&sort=published_at_desc) at Triple Canopy. If you've installed b-ber and want a simple walk through of how to use the system, see the [b-ber quick start](https://github.com/triplecanopy/b-ber/wiki/b-ber-quick-start).
-
+To begin using b-ber, please visit the [Getting started](https://github.com/triplecanopy/b-ber/wiki/getting-started) page. For more on the rationale behind b-ber, read “[Working on Our Thoughts](https://www.canopycanopycanopy.com/series/did_you_get_the_l/contents/working-on-our-thoughts),” by Triple Canopy’s creative director, Caleb Waldorf. To see example projects produced with b-ber, please visit our [b-ber demo repository](https://github.com/triplecanopy/b-ber-demos) or [view projects online](https://www.canopycanopycanopy.com/browse?page=1&types=bber_project&sort=published_at_desc) at Triple Canopy. If you've installed b-ber and want a simple walk through of how to use the system, see the [b-ber quick start](https://github.com/triplecanopy/b-ber/wiki/b-ber-quick-start).
 ## b-ber wiki
 
 ### Getting started
