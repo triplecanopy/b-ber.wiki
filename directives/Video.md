@@ -117,7 +117,7 @@ b-ber additionally supports embedding videos from YouTube and Vimeo. Reader supp
 
 # My Third-Party Video
 
-::: video:my-unique-id source:'https://https://player.vimeo.com/video/1234567890?api=1&player_id=my_iframe_id' poster:poster-image.jpg
+::: video:my-unique-id source:'https://player.vimeo.com/video/1234567890?api=1&player_id=my_iframe_id' poster:poster-image.jpg
 ```
 
 **Note**: The Books app on macOS and iOS does not require .m4v files when videos are hosted remotely.
