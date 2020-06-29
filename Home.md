@@ -43,7 +43,9 @@ To begin using b-ber, please visit the [Getting started](https://github.com/trip
  * Media
    * [Figures and images](/triplecanopy/b-ber/wiki/Figures-and-images)
    * [Video](/triplecanopy/b-ber/wiki/Video)
+   * [Vimeo](/triplecanopy/b-ber/wiki/Vimeo)
    * [Audio](/triplecanopy/b-ber/wiki/Audio)
+   * [Media](/triplecanopy/b-ber/wiki/Media-directive)
    * [Gallery](/triplecanopy/b-ber/wiki/Gallery)
 * Misc
    * [Spread](/triplecanopy/b-ber/wiki/Spread)
