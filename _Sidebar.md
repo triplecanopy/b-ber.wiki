@@ -35,7 +35,7 @@
    * [Video](/triplecanopy/b-ber/wiki/Video)
    * [Vimeo](/triplecanopy/b-ber/wiki/Vimeo)
    * [Audio](/triplecanopy/b-ber/wiki/Audio)
-   * [Media directives](/triplecanopy/b-ber/wiki/Media-directive)
+   * [Media directives](/triplecanopy/b-ber/wiki/Media)
    * [Gallery](/triplecanopy/b-ber/wiki/Gallery)
 * Misc
    * [Spread](/triplecanopy/b-ber/wiki/Spread)
