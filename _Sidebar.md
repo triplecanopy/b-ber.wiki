@@ -33,6 +33,7 @@
  * Media
    * [Figures and images](/triplecanopy/b-ber/wiki/Figures-and-images)
    * [Video](/triplecanopy/b-ber/wiki/Video)
+   * [Vimeo](/triplecanopy/b-ber/wiki/Vimeo)
    * [Audio](/triplecanopy/b-ber/wiki/Audio)
    * [Gallery](/triplecanopy/b-ber/wiki/Gallery)
 * Misc

@@ -32,6 +32,28 @@ Some of the available mixins include:
 
 Detailed information about each of the mixins and variables can be found on the [`serif`](/triplecanopy/b-ber/wiki/Serif) page or in the [source code](https://github.com/triplecanopy/b-ber/blob/master/packages/b-ber-themes/b-ber-theme-serif/_mixins.scss).
 
+## Adding classes to directives and styles in `_overrides.scss`
+
+Custom classes can be added to b-ber [directives](/triplecanopy/b-ber/wiki/all-directives) with the corrsponding styles placed in the  `_overrides.scss` file.
+
+### Markdown
+
+```
+::: chapter:chapter-ID classes:"class-one class-two"
+```
+
+### CSS in `_overrides.scss`
+
+```
+.class-one  {
+// styles
+}
+
+.class-two  {
+// styles
+}
+```
+
 ## Customizing styles for specific builds
 
 It may be necessary to include or omit some styles depending on the [output format](/triplecanopy/b-ber/wiki/Output-Formats). Format-specific styles can be managed by wrapping SCSS in a conditional statement that tests the global `$build` variable against the current build type:
