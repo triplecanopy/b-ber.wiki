@@ -6,7 +6,7 @@ The b-ber vimeo element must be declared with an `id` and `source` attribute. Th
 
 ## Vimeo directive
 
-The `vimeo` directive, when rendered into HTML, will add the designated poster image to the body of the project, which, when clicked, links to the corresponding vimeo player in the [Figures](/triplecanopy/b-ber/wiki/Figures-and-Images) section of the project. *If there is no  poster image set, the figures section will not be generated and the Vimeo video will not be accessible.*
+The `vimeo` directive, when rendered into HTML, will add the designated poster image to the body of the project, which, when clicked, links to the corresponding vimeo player in the [Figures](/triplecanopy/b-ber/wiki/Figures-and-Images) section of the project. Please note if there is no  poster image set, the figures section will not be generated and the Vimeo video will not be accessible.
 
 ### Input
 ```
@@ -73,7 +73,7 @@ The `vimeo` directive, when rendered into HTML, will add the designated poster i
 
 #### Figures section
 
-*Please note: since EPUBs and Mobi files do not support external resources, a  message is generated. Since embedded media (iframes) are not widely supported, it is advisable to use a [`media`](/triplecanopy/b-ber/wiki/Media-directive) or [`media-inline`](/triplecanopy/b-ber/wiki/Media-directive) directive with the [`media.yml`](/triplecanopy/b-ber/wiki/Media-directive) file. This will allow alternative media to be built into the project.*
+Please note since EPUBs and Mobi files do not support external resources, a  message is generated. Since embedded media (iframes) are not widely supported, it is advisable to use a [`media`](/triplecanopy/b-ber/wiki/Media-directive) or [`media-inline`](/triplecanopy/b-ber/wiki/Media-directive) directive with the [`media.yml`](/triplecanopy/b-ber/wiki/Media-directive) file. This will allow alternative media to be built into the project.
 
 ```
 <div class="figure__large figure__large--landscape">
@@ -126,7 +126,7 @@ The `vimeo-inline` directive, when rendered into HTML, will add the Vimeo player
 
 ### Output (EPUB/Mobi)
 
-*Please note: since EPUBs and Mobi files do not support external resources, a  message is generated. Since embedded media (iframes) are not widely supported, it is advisable to use the [`media`](/triplecanopy/b-ber/wiki/Media-directive) or [`media-inline`](/triplecanopy/b-ber/wiki/Media-directive) directive with the media.yml file. This will allow alternative media to be built into the project.*
+Please note since EPUBs and Mobi files do not support external resources, a  message is generated. Since embedded media (iframes) are not widely supported, it is advisable to use the [`media`](/triplecanopy/b-ber/wiki/Media-directive) or [`media-inline`](/triplecanopy/b-ber/wiki/Media-directive) directive with the media.yml file. This will allow alternative media to be built into the project.
 
 #### Project body
 
