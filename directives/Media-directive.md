@@ -2,7 +2,7 @@
 
 ## `media` directives and `media.yml`
 
-The `media` and `media-inline` directives are used with the `media.yml` file to pto designate which type of media will be rendered in each build-type (EPUB, Reader, Mobi, etc). With other b-ber [directives'](/triplecanopy/b-ber/wiki/all-directives), attributes are added inline to the directive in the Markdown files. The `media` and `media-inline` directives are distinct as they function as placeholders for other directives added in the `media.yml` file. A media directive **only** requires a unique ID attribute when adding it to a Markdown file.
+The `media` and `media-inline` directives are used with the `media.yml` file to to designate which type of media will be rendered in each build-type (EPUB, Reader, Mobi, etc). With other b-ber [directives](/triplecanopy/b-ber/wiki/all-directives), attributes are added inline to the directive in the Markdown files. The `media` and `media-inline` directives are distinct as they function as placeholders for other directives added in the `media.yml` file. A media directive **only** requires a unique ID attribute when adding it to a Markdown file.
 
 ```markdown
 <!-- chapter-one.md -->
@@ -23,7 +23,7 @@ my-unique-id:
 
 When running `bber build epub`, the `media` directive in the Markdown above will be replaced by a `figure` directive. 
 
-As with other media directives--Figures, Video, Vimeo, Audio--the `media` directive will create a new XHTML pages for each of the elements encountered in the Markdown and add these new pages to the `<type>.yml` files automatically during build. The `media-inline` will render the media directly in the HTML without creating a link to the figures section of the publication. Please note that the `-inline` suffix should only be used in the directive found in the markdown, not the `media.yml` file.
+As with other media directives--[Figures](/triplecanopy/b-ber/wiki/Figures-and-images), [Video](/triplecanopy/b-ber/wiki/Video), [Vimeo](/triplecanopy/b-ber/wiki/Vimeo), [Audio](/triplecanopy/b-ber/wiki/Audio)--the `media` directive will create a new XHTML pages for each of the elements encountered in the Markdown and add these new pages to the `<type>.yml` files automatically during build. The `media-inline` will render the media directly in the HTML without creating a link to the figures section of the publication. Please note that the `-inline` suffix should only be used in the directive found in the markdown, not the `media.yml` file.
  
 ### Basic usage (Markdown)
 
@@ -35,7 +35,7 @@ As with other media directives--Figures, Video, Vimeo, Audio--the `media` direct
 ::: media-inline:my-unique-id-2
 ```
 
-### Rules for `media.yml`
+### Basic usage (`media.yml`)
 
 1. Each `media` and `media-inline` directive's ID must be listed at the top level; 
 1. IDs must be unique;
