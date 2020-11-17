@@ -22,7 +22,7 @@ To use to the b-ber CLI, use either [`npm link`](#npm-link-method) or [create an
 $ cd path/to/b-ber/packages/b-ber-cli
 $ npm unlink
 $ cd path/to/b-ber
-$ git pull origin master
+$ git pull origin main
 $ npm i
 $ npm run bootstrap
 $ cd path/to/b-ber/packages/b-ber-cli
@@ -39,7 +39,7 @@ This method allows you to run `bber` commands without having to re-link the pack
 
 ```
 $ cd path/to/b-ber
-$ git pull origin master
+$ git pull origin main
 $ npm i
 $ npm run bootstrap
 $ echo "alias _bber=\"$(pwd)/packages/b-ber-cli/dist/index.js\"" >> ~/.bash_profile
@@ -60,7 +60,7 @@ $ _bber --version
 ## Updating b-ber
 
 ```
-$ git pull origin master
+$ git pull origin main
 $ npm run bootstrap
 $ npm run build
 ```
