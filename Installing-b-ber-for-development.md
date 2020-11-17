@@ -43,7 +43,7 @@ $ echo "alias _bber=\"$(pwd)/packages/b-ber-cli/dist/index.js\"" >> ~/.zshrc
 2. Reload the shell.
 
 ```
-$ source ~/.bash_profile
+$ source ~/.zshrc
 ```
 
 3. Test that everything is working.
@@ -68,6 +68,8 @@ The b-ber-reader can be tested out independently of the rest of the application.
 $ cd packages/b-ber-reader
 $ npm start
 ```
+
+This will open the contents of the `packages/b-ber-reader/epub` in a web browser.
 
 The b-ber-reader will need to be re-built to function with the rest of the application once development is finished.
 
