@@ -6,7 +6,9 @@ The b-ber repository is a monorepo that is managed with [Lerna](https://lerna.js
 
 ```
 $ git clone https://github.com/triplecanopy/b-ber.git
-$ cd b-ber
+$ cd b-ber/packages/b-ber-reader
+$ npm i
+$ cd ../../
 $ npm i
 $ npm run bootstrap
 $ npm run build
@@ -14,18 +16,15 @@ $ npm run build
 
 ## Link the b-ber command line tools
 
-To use to the b-ber CLI, use either [`npm link`](#npm-link-method) or [create an alias](#bash-alias-method) to the `b-ber-cli` package.
+To use to the b-ber CLI, use either [`npm link`](#npm-link-method) or [create an alias](#bash-alias-method) to the `b-ber-cli` package. Ensure the repo is up-to-date before running the following from the b-ber repository.
 
 ### Linking with npm
 
 ```
-$ cd path/to/b-ber/packages/b-ber-cli
-$ npm unlink
-$ cd path/to/b-ber
-$ git pull origin main
-$ npm i
 $ npm run bootstrap
-$ cd path/to/b-ber/packages/b-ber-cli
+$ npm run build
+$ cd packages/b-ber-cli
+$ npm unlink
 $ npm link
 ```
 
@@ -38,11 +37,7 @@ This method allows you to run `bber` commands without having to re-link the pack
 **Note**: Take notice of the leading underscore in the alias `_bber`.
 
 ```
-$ cd path/to/b-ber
-$ git pull origin main
-$ npm i
-$ npm run bootstrap
-$ echo "alias _bber=\"$(pwd)/packages/b-ber-cli/dist/index.js\"" >> ~/.bash_profile
+$ echo "alias _bber=\"$(pwd)/packages/b-ber-cli/dist/index.js\"" >> ~/.zshrc
 ```
 
 2. Reload the shell.
@@ -63,4 +58,19 @@ $ _bber --version
 $ git pull origin main
 $ npm run bootstrap
 $ npm run build
+```
+
+## Developing the b-ber Reader
+
+The b-ber-reader can be tested out independently of the rest of the application. Add unzipped Epubs to the `packages/b-ber-reader/epub` directory and run the following.
+
+```
+$ cd packages/b-ber-reader
+$ npm start
+```
+
+The b-ber-reader will need to be re-built to function with the rest of the application once development is finished.
+
+```
+npm run lerna run build -- --scope=@canopycanopycanopy/b-ber-reader
 ```
