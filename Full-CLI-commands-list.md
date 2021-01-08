@@ -43,6 +43,21 @@ $ bber build epub --verbose   # same as --log-level=4
 $ bber build epub --quiet     # same as --log-level=0
 ```
 
+## Previewing Content
+
+The web and reader builds can be previewed in a browser by running the `serve` command. Pass in the name of the build to preview - `reader` or `web`. Passing in no argument will default to previewing the `reader` build.
+
+```
+$ bber serve web
+```
+
+Previewing can be done on external devices by passing in the `--external` flag.
+
+```
+$ bber serve reader --external
+```
+
+
 ## Build flags
 
 ### `--summary`
