@@ -34,9 +34,9 @@ Check finished with errors
 
 ## Ebook-convert errors
 
-b-ber requires Calibre version 3.x. 
+b-ber requires Calibre version 3.x.
 
-If using Calibre 3.x and `ebook-convert` throws errors, it's likely due to an improperly installed version of Calibre or an un-linked or improperly linked version of Calibre's `ebook-convert`. 
+If using Calibre 3.x and `ebook-convert` throws errors, it's likely due to an improperly installed version of Calibre or an un-linked or improperly linked version of Calibre's `ebook-convert`.
 
 Ensure that Calibre is [installed](/triplecanopy/b-ber/wiki/getting-started#dependencies) and the `ebook-convert` command is available in the console:
 
@@ -49,4 +49,4 @@ If you receive `command not found` after running `ebook-convert`
 1. Ensure Calibre is installed.
 1. Ensure the command line tools are installed either by:
      * In the Calibre, Select **Calibre > Misc > Install Command Line Tool**.
-     * Or, if you are using macOS, create a symlink to Calibre's `ebook-convert`.
+     * If you are using macOS, create a symlink to Calibre's `ebook-convert`.
