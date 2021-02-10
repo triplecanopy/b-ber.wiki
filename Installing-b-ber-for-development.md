@@ -6,10 +6,10 @@ The b-ber repository is a monorepo that is managed with [Lerna](https://lerna.js
 
 ```
 $ git clone https://github.com/triplecanopy/b-ber.git
+$ npm i
 $ cd b-ber/packages/b-ber-reader
 $ npm i
 $ cd ../../
-$ npm i
 $ npm run bootstrap
 $ npm run build
 ```
