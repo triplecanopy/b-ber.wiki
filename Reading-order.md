@@ -1,4 +1,4 @@
-# Changing the reading order
+# Reading order
 
 The reading order is the sequence in which files are arranged when viewing a project. File names are included in the `toc.yaml` file in the desired reading order, and chapters can also be nested. The reading order can be set for all builds by updating the entries in the `toc.yml`.
 
@@ -122,3 +122,25 @@ The `in_toc` and `linear` properties can also be combined.
     in_toc: false
 - chapter-3
 ```
+
+## Reader navigation
+
+The b-ber Reader allows a user to navigate through the project by using keyboard forward and back arrows; by the previous and next spread (left and right-pointing arrows); and previous and next chapter (left and right-pointing chevrons). 
+
+The location in the project is cached as a user navigates and will be retained if the browser is closed. If a URL containing a `slug` parameter in the query string is included, the b-ber Reader will navigate to that chapter automatically, overriding any saved position. A chapter's `slug` parameter will be the title of the chapter as declared in that chapter's YAML frontmatter, which is located in the chapter's markdown file. 
+
+```
+<!-- chapter-one.md -->
+
+---
+title: Chapter One
+---
+
+# Chapter One Title
+```
+
+In the previous example, the URL to take a user directly to "Chapter One" would appear as follows:
+
+<pre>
+http://mysite.com?<b>slug=chapter-one</b>
+</pre>
