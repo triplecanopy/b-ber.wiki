@@ -59,6 +59,7 @@
 * [Image formatting guidelines](/triplecanopy/b-ber/wiki/Image-formatting-guidelines)
 * [Custom Javascript](/triplecanopy/b-ber/wiki/Custom-JavaScript)
 * [XML and InDesign import instructions](/triplecanopy/b-ber/wiki/XML-and-InDesign-import-instructions)
+* [PDF options](/triplecanopy/b-ber/wiki/PDF-options)
 
 ## b-ber development
 * [Installing b-ber for development](/triplecanopy/b-ber/wiki/Installing-b-ber-for-Development)
