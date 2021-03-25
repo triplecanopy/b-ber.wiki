@@ -75,11 +75,13 @@ Inline directives are for presentational data like images, audio, and video. The
 ```
 figure
 figure-inline
-logo
 video
-audio
 video-inline
+audio
 audio-inline
+iframe
+iframe-inline
+logo
 ```
 
 ### Attributes
@@ -91,13 +93,6 @@ audio-inline
 | alt | Content for the image's alt attribute |
 | caption | The image caption. Supports markdown |
 | classes | A list of HTML classes |
-| source | The relative path to the image |
-
-#### Logo
-
-| Attribute | Description |
-| -- | -- |
-| alt | Content for the image's alt attribute |
 | source | The relative path to the image |
 
 #### Audio, video, audio-inline and video-inline
@@ -117,6 +112,25 @@ audio-inline
 | played | See the HTML5 media attribute <sup><a href="#note-1">*</a></sup> |
 | volume | See the HTML5 media attribute <sup><a href="#note-1">*</a></sup> |
 | crossorigin | See the HTML5 media attribute <sup><a href="#note-1">*</a></sup> |
+
+#### iframe, iframe-inline
+
+| Attribute | Description |
+| -- | -- |
+| title | Content for the iframe's alt attribute |
+| caption | The iframe caption. Supports markdown |
+| classes | A list of HTML classes |
+| source | The online path to the iframe |
+| poster | The relative path to the poster image |
+| height | The height of the iframe |
+| width | The width of the iframe |
+
+#### Logo
+
+| Attribute | Description |
+| -- | -- |
+| alt | Content for the image's alt attribute |
+| source | The relative path to the image |
 
 ### Example
 
