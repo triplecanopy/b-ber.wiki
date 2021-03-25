@@ -76,5 +76,10 @@ It may be necessary to include or omit some styles depending on the [output form
         color: blue;
     }
 }
+@if $build == 'pdf' {
+    body {
+        color: blue;
+    }
+}
 ```
 In the above example, the EPUB body font color would be `black`, the Reader body font color would be `purple`, and the Web body font color would be `blue`.
