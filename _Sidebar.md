@@ -12,7 +12,7 @@
 * [Creating content](/triplecanopy/b-ber/wiki/creating-content)
 * [Generating new content](/triplecanopy/b-ber/wiki/generating-new-content)
 * [Authoring and editing content](/triplecanopy/b-ber/wiki/Authoring-and-editing-content)
-* [Changing the reading order (Table of Contents)](/triplecanopy/b-ber/wiki/Changing-the-reading-order)
+* [Reading order (Table of Contents)](/triplecanopy/b-ber/wiki/Reading-order)
 * [Configuring the build](/triplecanopy/b-ber/wiki/Configuring-the-build)
 * [Adding a cover image](/triplecanopy/b-ber/wiki/adding-a-cover-image)
 
