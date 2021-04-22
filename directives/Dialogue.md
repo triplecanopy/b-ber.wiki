@@ -6,11 +6,11 @@ A `dialogue` directive can be used to create sections with multiple speakers. Th
 ```md
 ::: dialogue:interview-part-one
 
-::Speaker One:: Fusce imperdiet ullamcorper risus, eget tincidunt mi posuere ac.
+:: Speaker One :: Fusce imperdiet ullamcorper risus, eget tincidunt mi posuere ac.
 
-::Speaker Two:: Ut tortor urna, consequat a libero eget, tincidunt venenatis dui.
+:: Speaker Two :: Ut tortor urna, consequat a libero eget, tincidunt venenatis dui.
 
-::Speaker One:: Proin tempor suscipit nisi nec faucibus.
+:: Speaker One :: Proin tempor suscipit nisi nec faucibus.
 
 ::: exit:interview-part-one
 ```
