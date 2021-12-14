@@ -56,7 +56,7 @@
 * [Application and OS support](/triplecanopy/b-ber/wiki/Application-and-OS-support)
 * [EPUB 3.0 validation](/triplecanopy/b-ber/wiki/Epub-validation)
 * [Build errors](/triplecanopy/b-ber/wiki/Build-errors)
-* [Image formatting guidelines](/triplecanopy/b-ber/wiki/Image-formatting-guidelines)
+* [Editing images for web](/triplecanopy/b-ber/wiki/Image-formatting-guidelines)
 * [Custom Javascript](/triplecanopy/b-ber/wiki/Custom-JavaScript)
 * [XML and InDesign import instructions](/triplecanopy/b-ber/wiki/XML-and-InDesign-import-instructions)
 * [PDF options](/triplecanopy/b-ber/wiki/PDF-options)
