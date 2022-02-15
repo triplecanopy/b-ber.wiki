@@ -30,7 +30,7 @@ Click **Install**.
 
 ### Dependencies
 
-b-ber requires [Node.js](https://nodejs.org/) version 12, and [Calibre](https://calibre-ebook.com/) versions < 4.
+b-ber requires [Node.js](https://nodejs.org/) version 12, and [Calibre](https://calibre-ebook.com/).
 
 #### Install on macOS, Linux, Windows
 
