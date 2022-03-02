@@ -1,6 +1,6 @@
 # Reading order
 
-The reading order is the sequence in which files are arranged when viewing a project. File names are included in the `toc.yaml` file in the desired reading order, and chapters can also be nested. The reading order can be set for all builds by updating the entries in the `toc.yml`.
+The reading order is the sequence in which files are arranged when viewing a project. File names are included in the `toc.yml` file in the desired reading order, and chapters can also be nested. The reading order can be set for all builds by updating the entries in the `toc.yml`.
 
 The only exception to this is the figures section. Since b-ber creates figures pages dynamically during the build, you only need to include a `figures-titlepage` entry in the `toc.yml` to indicate where you'd like the figures section to be placed. Find more detailed information below.
 
