@@ -61,7 +61,7 @@ The `figure-inline` will render a full-size image directly in the HTML without c
 ### Input
 
 ```md
-::: figure-inline:figure-one source:figure.jpg
+::: figure-inline:figure-one source:figure.jpg alt:"Image description"
 :: Figure Caption.
 ::
 ```
@@ -74,7 +74,7 @@ The `figure-inline` will render a full-size image directly in the HTML without c
     <div class="figure__items">
 
 
-      <img class="landscape" alt="figure.jpg" src="../images/figure.jpg" />
+      <img class="landscape" alt="Image description" src="../images/figure.jpg" />
 
       <div class="figcaption">
         <p class="small"> Figure Caption.
