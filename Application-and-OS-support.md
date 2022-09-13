@@ -19,6 +19,7 @@ Below please find an outline of the application and OS support as well as [Known
 |Marvin iOS|2.9.1+|✅||
 |Google Play Books iOS|5.2.3|⚠️|HTML5 Audio and Video elements do not render|
 |Google Play Books Android||👩‍💻||
+|Kobo|4.33|⚠️|When sideloading an EPUB, "To trigger the Kobo WebKit, change the file extension to '.kepub.epub'." Find out more [here](https://github.com/kobolabs/epub-spec#kobo-recommends-initial-epub-check).|
 
 ### Reader
 
