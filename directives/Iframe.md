@@ -14,7 +14,7 @@ The b-ber `iframe` element must be declared with an `id` and `source` attribute.
 
 ### Iframe-inline
 
-The `iframe-inline` directive, when rendered into XHTML, will add the video directly into the flow of the project.
+The `iframe-inline` directive, when rendered into XHTML, will add the iframe directly into the flow of the project.
 
 ```
 ::: iframe-inline:my-id source:https://example.com
