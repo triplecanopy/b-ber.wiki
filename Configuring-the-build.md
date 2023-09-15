@@ -147,8 +147,8 @@ false
 #### Description
 The `downloads` key defines the downloads that are available in the Reader's dropdown menu. The dropdown menu will be populated from the following keys in each entry in the `downloads` array:
 
-- `url` 
-- `label` 
+- `url`
+- `label`
 - `description`
 
 #### Default Value
@@ -189,6 +189,14 @@ navigation:
   footer_icons:
     page : true
     chapter : true
+```
+
+## `group_footnotes`
+#### Description
+The `group_footnotes` option will control if the footnotes counter is reset for each chapter. Defaults to `true`, which causes the footnote numbers to be reset for each chapter. Setting it to `false` will not reset the counter on each chapter.
+#### Default Value
+```
+true
 ```
 
 
@@ -259,6 +267,8 @@ ui_options:
     footer_icons:
       page : true
       chapter : true
+
+group_footnotes: true
 
 # ------------------------------------------------------------------------------
 # Deployment Settings

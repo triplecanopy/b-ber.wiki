@@ -50,6 +50,10 @@ This is a[^1] sentence
 - in `This is a[^1] sentence`, `[^1]` is the **reference**
 - in `[^1]: ibid`, `[^1]:` is the **footnote**
 
+### Options
+
+Footnotes rendering can be controlled by using the `group_footnotes` option in the **config.yml**. The default setting `group_footnotes: false` will create a new section for each chapter, and the numbering will restart at 1. `group_footnotes: true` will not reset the footnote counter on every chapter.
+
 ### Rules
 
 - Footnotes must be in the same document as their references.
